@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T12:43:35-08:00",
- "checked": "2026-12-06T12:43:35-08:00",
+ "updated": "2026-12-07T18:18:14-08:00",
+ "checked": "2026-12-07T18:18:14-08:00",
  "timezone": "America/Los_Angeles",
  "categories": [
   "Family & kids",
@@ -21,15 +21,15 @@
  "status": {
   "google": {
    "ok": true,
-   "category": "Family & kids + Local sports",
+   "category": "Car shows + Live music",
    "searches_used": 3,
-   "found": 25,
-   "searches_left_before": 202
+   "found": 47,
+   "searches_left_before": 199
   },
   "ticketmaster": {
    "ok": true,
-   "found": 115,
-   "dropped_no_interest": 132
+   "found": 112,
+   "dropped_no_interest": 127
   },
   "padres": {
    "ok": true,
@@ -40,7 +40,7 @@
    "found": 3,
    "calendar": 4,
    "ryan_news": {
-    "posts": 6,
+    "posts": 5,
     "events": 0
    },
    "pool": 1,
@@ -48,682 +48,6 @@
   }
  },
  "events": [
-  {
-   "id": "d316e11714d8",
-   "title": "Breakfast with Santa",
-   "date": "2026-12-06",
-   "time": "09:00",
-   "end_date": null,
-   "venue": "Dave & Buster's San Diego",
-   "where": "Dave & Buster's San Diego, San Diego, CA",
-   "url": "https://www.prekindle.com/events/daveandbusters-sandiego",
-   "tags": [
-    "Family & kids"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Family & kids"
-   ],
-   "first_seen": "2026-11-18T12:41:57-08:00",
-   "last_seen": "2026-11-18T12:41:57-08:00"
-  },
-  {
-   "id": "9d3b44b6299b",
-   "title": "Sensory Friendly Mornings",
-   "date": "2026-12-06",
-   "time": "09:00",
-   "end_date": null,
-   "venue": "Children's Museum of Discovery",
-   "where": "Children's Museum of Discovery, Escondido, CA",
-   "url": null,
-   "tags": [
-    "Family & kids"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Family & kids"
-   ],
-   "first_seen": "2026-11-30T18:36:59-08:00",
-   "last_seen": "2026-11-30T18:36:59-08:00"
-  },
-  {
-   "id": "8a7927ca2798",
-   "title": "Wild Winter Festival",
-   "date": "2026-12-06",
-   "time": "09:00",
-   "end_date": null,
-   "venue": "Humane Education Campus",
-   "where": "Humane Education Campus, Rancho Santa Fe, CA",
-   "url": "https://www.facebook.com/events/education-at-helen-woodward-animal-center/wild-winter-festival/1120650097624177/",
-   "tags": [
-    "Family & kids"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Family & kids"
-   ],
-   "first_seen": "2026-11-24T14:36:05-08:00",
-   "last_seen": "2026-11-30T18:36:59-08:00"
-  },
-  {
-   "id": "39246a3eabcb",
-   "title": "Friendzy Holiday Coffee Crawl | Meet New Friends | 30s & 40s",
-   "date": "2026-12-06",
-   "time": "09:30",
-   "end_date": null,
-   "venue": "TBD San Diego",
-   "where": "TBD San Diego, San Diego, CA",
-   "url": "https://www.facebook.com/events/tbd-san-diego-4937-market-street-san-diego-ca-92102-us/friendzy-holiday-coffee-crawl-meet-new-friends-in-san-diego-30s-40s/1783763032739189/",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-04T12:59:24-08:00",
-   "last_seen": "2026-12-05T12:41:40-08:00"
-  },
-  {
-   "id": "36100018f9a6",
-   "title": "Sensory-Friendly Santa Experience",
-   "date": "2026-12-06",
-   "time": "09:30",
-   "end_date": null,
-   "venue": "Plaza Bonita",
-   "where": "Plaza Bonita, National City, CA",
-   "url": "https://www.facebook.com/events/3030-plaza-bonita-rd-ste-2075-national-city-ca-91950/sensory-friendly-santa-experience-at-plaza-bonita/1112264361424616/",
-   "tags": [
-    "Family & kids"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Family & kids"
-   ],
-   "first_seen": "2026-11-30T18:36:59-08:00",
-   "last_seen": "2026-11-30T18:36:59-08:00"
-  },
-  {
-   "id": "dd5e7a3cfb1e",
-   "title": "Artisan Fair",
-   "date": "2026-12-06",
-   "time": "10:00",
-   "end_date": null,
-   "venue": "Sikes Adobe Historic Farmstead",
-   "where": "Sikes Adobe Historic Farmstead, Escondido, CA",
-   "url": null,
-   "tags": [
-    "Makers & knives"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Makers & knives"
-   ],
-   "first_seen": "2026-11-23T16:03:54-08:00",
-   "last_seen": "2026-12-05T12:41:40-08:00"
-  },
-  {
-   "id": "0aa6b5417b2a",
-   "title": "Harney Street Market",
-   "date": "2026-12-06",
-   "time": "10:00",
-   "end_date": null,
-   "venue": "Harney Sushi",
-   "where": "Harney Sushi, San Diego, CA",
-   "url": "https://www.outgoing.world/activity/harney-street-market-2026-c6a617c242f0",
-   "tags": [
-    "Makers & knives"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Makers & knives"
-   ],
-   "first_seen": "2026-11-23T16:03:54-08:00",
-   "last_seen": "2026-12-05T12:41:40-08:00"
-  },
-  {
-   "id": "c31a27caa309",
-   "title": "San Diego Harbor: 2-Hour Cruise with Live Guide Tickets",
-   "date": "2026-12-06",
-   "time": "10:00",
-   "end_date": null,
-   "venue": "San Diego Harbor",
-   "where": "San Diego Harbor, San Diego, CA",
-   "url": "https://www.facebook.com/events/san-diego-harbor-990-n-harbor-dr-san-diego-92132-san-diego-us/san-diego-harbor-2-hour-cruise-with-live-guide-tickets/1699177148437450/",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-11-30T18:36:59-08:00"
-  },
-  {
-   "id": "f831ece167f1",
-   "title": "ASCENDtials Climate Cares Black's Beach Cleanup",
-   "date": "2026-12-06",
-   "time": "10:15",
-   "end_date": null,
-   "venue": "Torrey Pines Gliderport",
-   "where": "Torrey Pines Gliderport, San Diego, CA",
-   "url": null,
-   "tags": [
-    "Beach & outdoors",
-    "Beach cleanups"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Beach cleanups"
-   ],
-   "first_seen": "2026-12-04T12:59:24-08:00",
-   "last_seen": "2026-12-04T12:59:24-08:00"
-  },
-  {
-   "id": "e546e4dfe891",
-   "title": "Urban Oasis Presentation",
-   "date": "2026-12-06",
-   "time": "10:30",
-   "end_date": null,
-   "venue": "Living Coast Discovery Center",
-   "where": "Living Coast Discovery Center, Chula Vista, CA",
-   "url": "https://www.thelivingcoast.org/programs-events-upcoming-events/urban-oasis-presentation/2026-12-06/",
-   "tags": [
-    "Family & kids"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Family & kids"
-   ],
-   "first_seen": "2026-11-30T18:36:59-08:00",
-   "last_seen": "2026-11-30T18:36:59-08:00"
-  },
-  {
-   "id": "72ce8d61f359",
-   "title": "Art in Conversation",
-   "date": "2026-12-06",
-   "time": "11:00",
-   "end_date": null,
-   "venue": "Timken Museum of Art",
-   "where": "Timken Museum of Art, San Diego, CA",
-   "url": "https://www.timkenmuseum.org/event/art-in-conversation-9",
-   "tags": [
-    "Balboa Park",
-    "Arts & museums"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Arts & museums",
-    "Balboa Park"
-   ],
-   "first_seen": "2026-12-03T07:08:39-08:00",
-   "last_seen": "2026-12-04T12:59:24-08:00"
-  },
-  {
-   "id": "420b4c4e8fca",
-   "title": "Booze 'n' Brains Interactive Drinking Games",
-   "date": "2026-12-06",
-   "time": "11:00",
-   "end_date": null,
-   "venue": "Panama 66",
-   "where": "Panama 66, San Diego, CA",
-   "url": null,
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-11-27T13:27:45-08:00"
-  },
-  {
-   "id": "73e4c44f96b5",
-   "title": "LATIN SUNDAYS - Glamzon 2.0",
-   "date": "2026-12-06",
-   "time": "11:00",
-   "end_date": null,
-   "venue": "Mixed Grounds Coffee",
-   "where": "Mixed Grounds Coffee, San Diego, CA",
-   "url": "https://partiful.com/e/tKroSz7N9Gg01hgWl0tR",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-11-24T14:36:05-08:00",
-   "last_seen": "2026-11-25T13:49:53-08:00"
-  },
-  {
-   "id": "2d32f7b0fc21",
-   "title": "Santa's Holiday Celebration",
-   "date": "2026-12-06",
-   "time": "11:00",
-   "end_date": null,
-   "venue": "La Valle Coastal Club",
-   "where": "La Valle Coastal Club, Rancho Santa Fe, CA",
-   "url": "https://lavallecoastalclub.com/events/santas-holiday-celebration/",
-   "tags": [
-    "Family & kids"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Family & kids"
-   ],
-   "first_seen": "2026-11-30T18:36:59-08:00",
-   "last_seen": "2026-11-30T18:36:59-08:00"
-  },
-  {
-   "id": "96e7fb459bde",
-   "title": "SoNo Fest & Chili Cook-Off",
-   "date": "2026-12-06",
-   "time": "11:00",
-   "end_date": null,
-   "venue": "SoNo Fest & Chili Cook-Off",
-   "where": "SoNo Fest & Chili Cook-Off, San Diego, CA",
-   "url": "https://sonofestchilicookoff.com/tickets/",
-   "tags": [
-    "Food & beer"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-11-08T09:58:19-08:00",
-   "last_seen": "2026-11-29T12:41:35-08:00"
-  },
-  {
-   "id": "73250a401049",
-   "title": "The Market",
-   "date": "2026-12-06",
-   "time": "11:00",
-   "end_date": null,
-   "venue": "Museum of Contemporary Art San Diego",
-   "where": "Museum of Contemporary Art San Diego, San Diego, CA",
-   "url": null,
-   "tags": [
-    "Makers & knives"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Makers & knives"
-   ],
-   "first_seen": "2026-11-23T16:03:54-08:00",
-   "last_seen": "2026-11-23T16:03:54-08:00"
-  },
-  {
-   "id": "d471eb7fcb4d",
-   "title": "Winter Carnival",
-   "date": "2026-12-06",
-   "time": "11:30",
-   "end_date": null,
-   "venue": "Park De La Cruz Park",
-   "where": "Park De La Cruz Park, San Diego, CA",
-   "url": "https://www.yelp.com/events/san-diego-winter-carnival-5",
-   "tags": [
-    "Family & kids"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Family & kids"
-   ],
-   "first_seen": "2026-11-30T18:36:59-08:00",
-   "last_seen": "2026-11-30T18:36:59-08:00"
-  },
-  {
-   "id": "2a5acab9325d",
-   "title": "Random Acts of Kindness Spree",
-   "date": "2026-12-06",
-   "time": "13:00",
-   "end_date": null,
-   "venue": "Waterfront Park",
-   "where": "Waterfront Park, San Diego, CA",
-   "url": "https://www.eventbrite.com/e/1996852933879?aff=ebdiglgoogleliveevents",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-02T02:59:20-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
-  },
-  {
-   "id": "b5f5c24758ab",
-   "title": "San Diego Swing Dance Club Dance",
-   "date": "2026-12-06",
-   "time": "13:00",
-   "end_date": null,
-   "venue": "San Diego Dance Headquarters",
-   "where": "San Diego Dance Headquarters, San Diego, CA",
-   "url": "https://activescene.org/us/event/sunday-west-coast-swing-dance-2026-08-09-xc38pi-2026-12-06",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-02T02:59:20-08:00",
-   "last_seen": "2026-12-02T02:59:20-08:00"
-  },
-  {
-   "id": "0e9e84df1f98",
-   "title": "San Diego Swing Dance Club Sunday Dance",
-   "date": "2026-12-06",
-   "time": "13:00",
-   "end_date": null,
-   "venue": "San Diego Dance Headquarters",
-   "where": "San Diego Dance Headquarters, San Diego, CA",
-   "url": "https://activescene.org/us/event/sunday-west-coast-swing-dance-2026-08-09-xc38pi-2026-12-06",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-11-26T13:43:36-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
-  },
-  {
-   "id": "63c70b32d97b",
-   "title": "Hanukkah by the Sea: Tidepooling Adventure",
-   "date": "2026-12-06",
-   "time": "13:30",
-   "end_date": null,
-   "venue": "Bird Rock Waterfront",
-   "where": "Bird Rock Waterfront, San Diego, CA",
-   "url": "https://www.eventbrite.com/e/2004905025903?aff=ebdiglgoogleliveevents",
-   "tags": [
-    "Family & kids",
-    "Beach & outdoors"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Beach & outdoors",
-    "Family & kids"
-   ],
-   "first_seen": "2026-11-30T18:36:59-08:00",
-   "last_seen": "2026-12-03T07:08:39-08:00"
-  },
-  {
-   "id": "2a23a39a8e31",
-   "title": "Spreckels Organ Society Concert",
-   "date": "2026-12-06",
-   "time": "14:00",
-   "end_date": null,
-   "venue": "Spreckels Organ Pavilion",
-   "where": "Spreckels Organ Pavilion, San Diego, CA",
-   "url": null,
-   "tags": [
-    "Balboa Park"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Balboa Park"
-   ],
-   "first_seen": "2026-12-03T07:08:39-08:00",
-   "last_seen": "2026-12-03T07:08:39-08:00"
-  },
-  {
-   "id": "aedaaf5d8d7e",
-   "title": "Family Night - Holiday Festivities",
-   "date": "2026-12-06",
-   "time": "15:00",
-   "end_date": null,
-   "venue": "The Village at Pacific Highlands Ranch",
-   "where": "The Village at Pacific Highlands Ranch, San Diego, CA",
-   "url": "https://www.facebook.com/events/13490-pacific-highlands-ranch-pkwy-san-diego-ca-united-states-california-92130/family-night-holiday-festivities-the-village-at-pacific-highlands-ranch/1646444250560072/",
-   "tags": [
-    "Family & kids"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Family & kids"
-   ],
-   "first_seen": "2026-11-24T14:36:05-08:00",
-   "last_seen": "2026-11-30T18:36:59-08:00"
-  },
-  {
-   "id": "716c3c7bc697",
-   "title": "Painting Party with Art Scene West",
-   "date": "2026-12-06",
-   "time": "15:00",
-   "end_date": null,
-   "venue": "Art Scene West",
-   "where": "Art Scene West, San Diego, CA",
-   "url": "https://www.eventbrite.com/e/2003474681705?aff=ebdiglgoogleliveevents",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-12-04T12:59:24-08:00"
-  },
-  {
-   "id": "f68bab9712d4",
-   "title": "Sunday Hike at San Dieguito",
-   "date": "2026-12-06",
-   "time": "16:00",
-   "end_date": null,
-   "venue": "San Dieguito County Park",
-   "where": "San Dieguito County Park, Del Mar, CA",
-   "url": "https://myeggsplorer.com/event/e0969ea4-7df5-44c3-b95a-a4ea4f118d1f/sunday-hike-at-san-dieguito",
-   "tags": [
-    "Beach & outdoors"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Beach & outdoors"
-   ],
-   "first_seen": "2026-11-03T05:29:11-08:00",
-   "last_seen": "2026-11-21T11:28:46-08:00"
-  },
-  {
-   "id": "a98c64231525",
-   "title": "The Beat Farmers",
-   "date": "2026-12-06",
-   "time": "16:00",
-   "end_date": null,
-   "venue": "Casbah",
-   "where": "Casbah, San Diego, CA",
-   "url": null,
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-11-25T13:49:53-08:00",
-   "last_seen": "2026-11-25T13:49:53-08:00"
-  },
-  {
-   "id": "31af9e833025",
-   "title": "How the Grinch Stole Christmas",
-   "date": "2026-12-06",
-   "time": "17:00",
-   "end_date": null,
-   "venue": "Old Globe Theatre",
-   "where": "Old Globe Theatre, San Diego",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7z0A",
-   "tags": [
-    "Balboa Park",
-    "Arts & museums"
-   ],
-   "source": "Ticketmaster",
-   "text": "Arts & Theatre",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-11-15T10:57:49-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
-  },
-  {
-   "id": "e8d76ae29baa",
-   "title": "insideOUT Sparkle Nights- Kids Night- One Night ONLY!",
-   "date": "2026-12-06",
-   "time": "17:00",
-   "end_date": null,
-   "venue": "insideOUT",
-   "where": "insideOUT, San Diego, CA",
-   "url": "https://www.eventbrite.com/e/2004612941270?aff=ebdiglgoogleliveevents",
-   "tags": [
-    "Family & kids"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Family & kids"
-   ],
-   "first_seen": "2026-11-24T14:36:05-08:00",
-   "last_seen": "2026-11-24T14:36:05-08:00"
-  },
-  {
-   "id": "6e58f6b0c1b7",
-   "title": "Lovers & Friends: The Sunday Social | Sunday Singalongs",
-   "date": "2026-12-06",
-   "time": "18:00",
-   "end_date": null,
-   "venue": "Bang San Diego",
-   "where": "Bang San Diego, San Diego, CA",
-   "url": "https://www.facebook.com/events/bang-san-diego-762-fifth-avenue-san-diego-ca-92101-us/lovers-friends-the-sunday-social-sunday-singalongs/1488753640119349/",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-11-30T18:36:59-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
-  },
-  {
-   "id": "e2eb156b2ccc",
-   "title": "Candlelight: Coldplay & Imagine Dragons",
-   "date": "2026-12-06",
-   "time": "18:15",
-   "end_date": null,
-   "venue": "San Diego Natural History Museum",
-   "where": "San Diego Natural History Museum, San Diego, CA",
-   "url": "https://feverup.com/m/262154?utm_source=google&utm_medium=live_events-&utm_campaign=262154_san&channel_id=FVR_MKT&session_id=462328391&date=2026-12-06&bf=itemised",
-   "tags": [
-    "Balboa Park"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Balboa Park"
-   ],
-   "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-11-21T11:28:46-08:00"
-  },
-  {
-   "id": "ec6844da2d0b",
-   "title": "The Hip Hop Nutcracker (Touring)",
-   "date": "2026-12-06",
-   "time": "18:30",
-   "end_date": null,
-   "venue": "Balboa Theatre",
-   "where": "Balboa Theatre, San Diego",
-   "url": "https://www.ticketmaster.com/the-hip-hop-nutcracker-touring-san-diego-california-12-06-2026/event/0A006512E64D63E1",
-   "tags": [
-    "Arts & museums"
-   ],
-   "source": "Ticketmaster",
-   "text": "Arts & Theatre Dance Dance",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-11-15T20:37:15-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
-  },
-  {
-   "id": "9ecaf6871e86",
-   "title": "Sunday Comedy Showcase",
-   "date": "2026-12-06",
-   "time": "19:00",
-   "end_date": null,
-   "venue": "The Comedy Store - La Jolla",
-   "where": "The Comedy Store - La Jolla, San Diego, CA",
-   "url": "https://www.viagogo.com/E-162673366?pcid=PSUSAEVECONALLEF426C5CF9E&ps_p=8&ps_placement=eventfeed&ps=vn-36864%7Cev-162673366%7Ccy-6206&ps_ev=162673366&efp=34.1&eft=1796301253",
-   "tags": [
-    "Arts & museums"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-11-30T18:36:59-08:00",
-   "last_seen": "2026-12-03T07:08:39-08:00"
-  },
-  {
-   "id": "ea9ff1e4e030",
-   "title": "Supper Club",
-   "date": "2026-12-06",
-   "time": "19:00",
-   "end_date": null,
-   "venue": "Gossip Grill",
-   "where": "Gossip Grill, San Diego, CA",
-   "url": "https://gossipgrill.com/events/",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-12-02T02:59:20-08:00"
-  },
-  {
-   "id": "fc362156f412",
-   "title": "The Pineapple Thief",
-   "date": "2026-12-06",
-   "time": "19:00",
-   "end_date": null,
-   "venue": "The Observatory North Park",
-   "where": "The Observatory North Park, San Diego",
-   "url": "https://www.ticketmaster.com/the-pineapple-thief-san-diego-california-12-06-2026/event/0B006488BD7F4B3B",
-   "tags": [
-    "Live music"
-   ],
-   "source": "Ticketmaster",
-   "text": "Music Rock Alternative Rock",
-   "hint": [],
-   "first_seen": "2026-11-15T20:37:15-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
-  },
-  {
-   "id": "d0550220357f",
-   "title": "Melomano Salsa & Bachata Social",
-   "date": "2026-12-06",
-   "time": "19:30",
-   "end_date": null,
-   "venue": "Tango Del Rey",
-   "where": "Tango Del Rey, San Diego, CA",
-   "url": "https://www.danceus.org/event/16541908292038/melomano-salsa-bachata-social-at-tango-del-rey-san-diego-ca/",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-02T02:59:20-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
-  },
   {
    "id": "cbe7464e5a55",
    "title": "Board Game Night",
@@ -806,24 +130,6 @@
    "last_seen": "2026-12-05T12:41:40-08:00"
   },
   {
-   "id": "4490b3aaafc7",
-   "title": "Randi Driscoll's Jingle Jam",
-   "date": "2026-12-07",
-   "time": "18:00",
-   "end_date": null,
-   "venue": "Humphreys Backstage Live",
-   "where": "Humphreys Backstage Live, San Diego",
-   "url": "https://www.ticketmaster.com/randi-driscolls-jingle-jam-san-diego-california-12-07-2026/event/0A00656BE42B2FF9",
-   "tags": [
-    "Live music"
-   ],
-   "source": "Ticketmaster",
-   "text": "Music Rock Alternative Rock",
-   "hint": [],
-   "first_seen": "2026-11-17T13:05:03-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
-  },
-  {
    "id": "5bd3eb1a2569",
    "title": "Laurel & Hardy Triple Feature with Russ Peck",
    "date": "2026-12-07",
@@ -841,7 +147,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-17T13:05:03-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "89a98970a52a",
@@ -900,24 +206,6 @@
    ],
    "first_seen": "2026-12-05T12:41:40-08:00",
    "last_seen": "2026-12-05T12:41:40-08:00"
-  },
-  {
-   "id": "000060b2f2d1",
-   "title": "Young the Giant",
-   "date": "2026-12-08",
-   "time": "17:00",
-   "end_date": null,
-   "venue": "The Sound",
-   "where": "The Sound, Del Mar, CA",
-   "url": "https://www.ticketmaster.com/young-the-giant-presented-by-alt-del-mar-california-12-08-2026/event/0A006539D271A34D?utm_medium=affiliate&utm_source=5128861-Google%20Events",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-11-25T13:49:53-08:00",
-   "last_seen": "2026-11-25T13:49:53-08:00"
   },
   {
    "id": "f6ec37a23352",
@@ -1018,7 +306,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-18T12:41:57-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "9d45dee92ddd",
@@ -1036,7 +324,7 @@
    "text": "Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-11-18T12:41:57-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "5b0394b18c6a",
@@ -1117,6 +405,24 @@
    "last_seen": "2026-12-05T12:41:40-08:00"
   },
   {
+   "id": "c864e058ce1f",
+   "title": "Curbside Bites Food Truck Markets - Lunch",
+   "date": "2026-12-09",
+   "time": "11:00",
+   "end_date": null,
+   "venue": "Front St & B St",
+   "where": "Front St & B St, San Diego, CA",
+   "url": "https://www.outgoing.world/activity/curbside-bites-food-truck-markets-downtown-lunch-a53155fe5c7e",
+   "tags": [
+    "Food & beer"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
    "id": "0d58bb8a84f9",
    "title": "Music Game Night",
    "date": "2026-12-09",
@@ -1191,7 +497,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-19T12:47:51-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "4d27eba25441",
@@ -1209,7 +515,25 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-11-19T12:47:51-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
+   "id": "4af37a379be5",
+   "title": "Sleepwalk, Sledges, Yearn",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "end_date": null,
+   "venue": "Soda Bar",
+   "where": "Soda Bar, San Diego, CA",
+   "url": "https://link.dice.fm/fb94490dd66a?dice_id=fb94490dd66a",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "d393e2c25c48",
@@ -1227,7 +551,7 @@
    "text": "Music Rock Punk",
    "hint": [],
    "first_seen": "2026-12-04T12:59:24-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "7f99f97e381b",
@@ -1245,7 +569,25 @@
    "text": "Music Alternative Indie Pop",
    "hint": [],
    "first_seen": "2026-11-19T12:47:51-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
+   "id": "a40571ef74b7",
+   "title": "Mercury Girl, The Night Blooms, and A Subtle Control",
+   "date": "2026-12-09",
+   "time": "20:30",
+   "end_date": null,
+   "venue": "The Banshee Bar",
+   "where": "The Banshee Bar, San Diego, CA",
+   "url": "https://link.dice.fm/K4befe18bfb4?dice_id=K4befe18bfb4",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "c49f377b1d93",
@@ -1408,7 +750,25 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-20T12:31:52-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
+   "id": "af2a70a93f4b",
+   "title": "Fat, Evil Children w/ Cut Loose",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "end_date": null,
+   "venue": "Soda Bar",
+   "where": "Soda Bar, San Diego, CA",
+   "url": null,
+   "tags": [
+    "Family & kids"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "73e7958f66ee",
@@ -1429,7 +789,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-20T12:31:52-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "7941e0c543a6",
@@ -1449,7 +809,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-20T12:31:52-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "b8f93c5a52d4",
@@ -1470,6 +830,25 @@
    "last_seen": "2026-11-27T13:27:45-08:00"
   },
   {
+   "id": "83a9c0a717d1",
+   "title": "Holidays at the Museum",
+   "date": "2026-12-11",
+   "time": "10:00",
+   "end_date": null,
+   "venue": "The San Diego Museum of Art",
+   "where": "The San Diego Museum of Art, San Diego, CA",
+   "url": "https://oazis.app/en/event/holidays-at-the-museum-san-diego-2026-12-12",
+   "tags": [
+    "Balboa Park",
+    "Arts & museums"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
    "id": "e8dcb6aeca2d",
    "title": "The San Diego Shuffle Scavenger Hunt",
    "date": "2026-12-11",
@@ -1485,7 +864,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-11-26T13:43:36-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "a96e150d4abb",
@@ -1541,7 +920,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-05T12:41:40-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "652c9e047e11",
@@ -1579,7 +958,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "f4a379510a6f",
@@ -1620,7 +999,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "90292b3f12c7",
@@ -1638,7 +1017,7 @@
    "text": "Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "afb2221b9456",
@@ -1656,7 +1035,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-05T12:41:40-08:00",
-   "last_seen": "2026-12-05T12:41:40-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "93c0b3a77fd8",
@@ -1692,7 +1071,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-05T12:41:40-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "a8a083c5dc51",
@@ -1710,7 +1089,7 @@
    "text": "Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "4b3948cfe7e4",
@@ -1728,7 +1107,43 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-05T12:41:40-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
+   "id": "2d59d265ba25",
+   "title": "The Jayhawks",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "end_date": null,
+   "venue": "Music Box",
+   "where": "Music Box, San Diego, CA",
+   "url": "https://www.xnow.com/events/the-jayhawks-tickets/december-11-2026-4080679?eventId=4080679",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
+   "id": "fe0fbbc6344e",
+   "title": "Salsa & bachata social with a class",
+   "date": "2026-12-11",
+   "time": "20:30",
+   "end_date": null,
+   "venue": "Tango Del Rey",
+   "where": "Tango Del Rey, San Diego, CA",
+   "url": "https://www.bachataworld.com/events/fridays-salsa-bachata-and-1-more-san-diego-2026-12-11",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "523de9c2d920",
@@ -1800,7 +1215,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-05T12:41:40-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "dc1fa204713e",
@@ -1818,7 +1233,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-11-22T11:50:53-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "390d01861a87",
@@ -1836,7 +1251,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-06T12:43:35-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "5b1daf40d6d0",
@@ -1872,7 +1287,7 @@
    "text": "Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "beb174836bf3",
@@ -2131,7 +1546,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-11-26T13:43:36-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "bc2495cef805",
@@ -2152,6 +1567,24 @@
    ],
    "first_seen": "2026-12-05T12:41:40-08:00",
    "last_seen": "2026-12-05T12:41:40-08:00"
+  },
+  {
+   "id": "d0695de75d92",
+   "title": "Random Acts of Kindness Spree",
+   "date": "2026-12-12",
+   "time": "11:00",
+   "end_date": null,
+   "venue": "Waterfront Park",
+   "where": "Waterfront Park, San Diego, CA",
+   "url": "https://www.eventbrite.com/e/1996852944912?aff=ebdiglgoogleliveevents",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "49ab9a553ca1",
@@ -2285,7 +1718,43 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-11-27T13:27:45-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
+   "id": "ce9f5b0864a7",
+   "title": "Saturday 12/12 at 1pm",
+   "date": "2026-12-12",
+   "time": "13:00",
+   "end_date": null,
+   "venue": "Art Scene West",
+   "where": "Art Scene West, San Diego, CA",
+   "url": null,
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
+   "id": "67ca857025ca",
+   "title": "Pizza Wars! Little Italy Food Crawl",
+   "date": "2026-12-12",
+   "time": "13:30",
+   "end_date": null,
+   "venue": "Sorrento Ristorante e Pizzeria",
+   "where": "Sorrento Ristorante e Pizzeria, San Diego, CA",
+   "url": "https://www.eventbrite.com/e/2004017411023?aff=ebdiglgoogleliveevents",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "24c367238600",
@@ -2324,7 +1793,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "f9de9b609ea6",
@@ -2364,7 +1833,7 @@
     "YMCA"
    ],
    "first_seen": "2026-11-15T20:37:15-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "6991a9bda8da",
@@ -2382,7 +1851,43 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-11-25T13:49:53-08:00",
-   "last_seen": "2026-11-25T13:49:53-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
+   "id": "a7d86f78fb3a",
+   "title": "Death Cab For Karaoke with Last Night Ride",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "end_date": null,
+   "venue": "Soda Bar",
+   "where": "Soda Bar, San Diego, CA",
+   "url": null,
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
+   "id": "e6f47d0c7f38",
+   "title": "Strung Out",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "end_date": null,
+   "venue": "The Holding Company",
+   "where": "The Holding Company, San Diego, CA",
+   "url": "https://www.bandsintown.com/e/108920834?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "49624b26e409",
@@ -2400,7 +1905,7 @@
    "text": "Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-11-22T11:50:53-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "e020fcf2febd",
@@ -2420,7 +1925,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-22T11:50:53-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "90e86f183ad6",
@@ -2440,7 +1945,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-22T11:50:53-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "668240528cc3",
@@ -2458,7 +1963,7 @@
    "text": "Music Rock Pop",
    "hint": [],
    "first_seen": "2026-11-22T11:50:53-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "0c14c1d2c988",
@@ -2496,7 +2001,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-11-25T13:49:53-08:00",
-   "last_seen": "2026-11-25T13:49:53-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "39e3fad7e585",
@@ -2535,6 +2040,24 @@
    "last_seen": "2026-12-04T12:59:24-08:00"
   },
   {
+   "id": "2519479f6b65",
+   "title": "Magnum Saturdays",
+   "date": "2026-12-12",
+   "time": "21:30",
+   "end_date": null,
+   "venue": "F6ix",
+   "where": "F6ix, San Diego, CA",
+   "url": "https://www.eventbrite.com/e/2004157076767?aff=ebdiglgoogleliveevents",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
    "id": "8d0704a6e5d7",
    "title": "Party",
    "date": "2026-12-12",
@@ -2553,6 +2076,24 @@
    "last_seen": "2026-12-06T12:43:35-08:00"
   },
   {
+   "id": "69455dbadcce",
+   "title": "Party at Urban India",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "end_date": null,
+   "venue": "Urban India | Restaurant & Bar",
+   "where": "Urban India | Restaurant & Bar, San Diego, CA",
+   "url": "https://www.facebook.com/events/urban-india-restaurant-bar-750-fifth-avenue-san-diego-ca-92101-us/party-at-urban-india-saturday-nights/1757872592172832/",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
    "id": "05cf6d57cf6a",
    "title": "Sevilla Saturdays",
    "date": "2026-12-12",
@@ -2568,7 +2109,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-06T12:43:35-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "00df5573f08e",
@@ -2683,7 +2224,25 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-11-30T18:36:59-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
+   "id": "4cec4d43077e",
+   "title": "SD Can Jump Double Dutch Event",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "end_date": null,
+   "venue": "Seaport Basketball Courts",
+   "where": "Seaport Basketball Courts, San Diego, CA",
+   "url": "https://www.facebook.com/events/seaport-basketball-courts-200-marina-park-way-san-diego-ca-92101-us/sd-can-jump-double-dutch-event/1943762366588891/",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "c0aa42ee178e",
@@ -2744,7 +2303,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-22T11:50:53-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "7c4a423ad37e",
@@ -2792,7 +2351,7 @@
    "end_date": null,
    "venue": "Bang San Diego",
    "where": "Bang San Diego, San Diego, CA",
-   "url": null,
+   "url": "https://www.facebook.com/events/bang-san-diego-762-fifth-avenue-san-diego-ca-92101-us/lovers-friends-the-sunday-social-rb-game-night/1677377103929809/",
    "tags": [
     "Around town"
    ],
@@ -2800,7 +2359,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-06T12:43:35-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "fc2edf63cb90",
@@ -2818,7 +2377,7 @@
    "text": "Music Rock Garage Rock Music Rock Pop Punk Music Alternative Post-Punk",
    "hint": [],
    "first_seen": "2026-11-23T16:03:54-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "a18c6de3038a",
@@ -2837,7 +2396,7 @@
    "text": "Music Rock Punk Music Alternative Alternative",
    "hint": [],
    "first_seen": "2026-12-04T12:59:24-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "0c86f7702ee2",
@@ -2895,7 +2454,7 @@
    "text": "Music Rock Punk",
    "hint": [],
    "first_seen": "2026-11-23T16:03:54-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "42115927dc9b",
@@ -2960,6 +2519,24 @@
    "last_seen": "2026-12-05T12:41:40-08:00"
   },
   {
+   "id": "e70a358164db",
+   "title": "Suzie's Casket",
+   "date": "2026-12-14",
+   "time": "20:30",
+   "end_date": null,
+   "venue": "Casbah",
+   "where": "Casbah, San Diego, CA",
+   "url": null,
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
    "id": "d1151d2e3400",
    "title": "Ryan YMCA pool closed",
    "date": "2026-12-14",
@@ -2977,7 +2554,7 @@
     "YMCA"
    ],
    "first_seen": "2026-11-15T20:37:15-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "426d43e6f6b1",
@@ -3076,7 +2653,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-25T13:49:53-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "2db5057a486a",
@@ -3117,7 +2694,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-25T13:49:53-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "ce102e639506",
@@ -3135,7 +2712,7 @@
    "text": "Music Alternative Alternative Rock",
    "hint": [],
    "first_seen": "2026-11-25T13:49:53-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "200d1390bbdc",
@@ -3195,7 +2772,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-26T13:43:36-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "2299eb5ab688",
@@ -3237,7 +2814,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-26T13:43:36-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "231ee521c9ed",
@@ -3338,7 +2915,27 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-27T13:27:45-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
+   "id": "193a07abf01e",
+   "title": "Rudolf's Riot: Punk Rock Ugly Sweater Christmas Party",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "end_date": null,
+   "venue": "Good bar",
+   "where": "Good bar, San Diego, CA",
+   "url": "https://www.bandsintown.com/e/109158992?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event",
+   "tags": [
+    "Live music"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [
+    "Live music"
+   ],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "aeb05d4ed41e",
@@ -3379,7 +2976,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-27T13:27:45-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "94ca6ad02e53",
@@ -3398,7 +2995,7 @@
    "text": "Music Alternative Americana Music Other",
    "hint": [],
    "first_seen": "2026-11-27T13:27:45-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "d00b4ef1b946",
@@ -3519,7 +3116,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "ba64fe8fad92",
@@ -3557,7 +3154,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "301798f07afe",
@@ -3575,7 +3172,7 @@
    "text": "Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-11-25T13:49:53-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "38c9f22d1a36",
@@ -3595,7 +3192,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "ba286280fb1a",
@@ -3615,7 +3212,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "d1cd503fdbe8",
@@ -3635,7 +3232,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "e80aaba9a36c",
@@ -3653,7 +3250,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-11-25T13:49:53-08:00",
-   "last_seen": "2026-11-25T13:49:53-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "11873b2c24e7",
@@ -3671,7 +3268,7 @@
    "text": "Music Alternative Alternative Rock",
    "hint": [],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "6ada8950061e",
@@ -3853,7 +3450,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "799cd89aa47b",
@@ -3874,7 +3471,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "63461906adfc",
@@ -3912,7 +3509,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "9369e8517c56",
@@ -3932,7 +3529,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "ed4471afbe1a",
@@ -3986,7 +3583,7 @@
    "text": "Music Alternative Alternative Rock Music Rock",
    "hint": [],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "b2a1ef5e7d42",
@@ -4085,7 +3682,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "59faa7a83fe5",
@@ -4182,7 +3779,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "29aa54450142",
@@ -4202,7 +3799,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-30T18:36:59-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "37d54c1b24a2",
@@ -4238,7 +3835,7 @@
    "text": "Music Rock Jazz-Rock Music Alternative Indie Rock Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-11-30T18:36:59-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "34840eec771b",
@@ -4316,7 +3913,7 @@
    "text": "Music Folk Americana Music Alternative Music Alternative",
    "hint": [],
    "first_seen": "2026-12-02T02:59:20-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "8de2559c4180",
@@ -4337,7 +3934,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-02T02:59:20-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "8acbaa71f04b",
@@ -4357,7 +3954,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-02T02:59:20-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "1f4a54fbd7b5",
@@ -4375,7 +3972,7 @@
    "text": "Music Alternative Alternative Rock",
    "hint": [],
    "first_seen": "2026-12-02T02:59:20-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "0ae56be33ac8",
@@ -4396,7 +3993,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-03T07:08:39-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "347a176c317f",
@@ -4416,7 +4013,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-03T07:08:39-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "7dfbee511ebb",
@@ -4437,7 +4034,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-04T12:59:24-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "1f8f3d724654",
@@ -4521,7 +4118,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-06T12:43:35-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "ef7273789aad",
@@ -4541,7 +4138,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "a05977a290db",
@@ -4603,44 +4200,63 @@
   },
   {
    "id": "95f2806093dd",
-   "title": "How the Grinch Stole Christmas (Touring)",
+   "title": "How the Grinch Stole Christmas",
    "date": "2026-12-27",
-   "time": "10:30",
+   "time": "14:00",
    "end_date": null,
    "venue": "Old Globe Theatre",
    "where": "Old Globe Theatre, San Diego",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvSGZ",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAZeK",
    "tags": [
     "Balboa Park",
     "Arts & museums"
    ],
    "source": "Ticketmaster",
-   "text": "Arts & Theatre Theatre Musical",
+   "text": "Arts & Theatre",
    "hint": [
     "Arts & museums"
    ],
    "first_seen": "2026-12-06T12:43:35-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
-   "id": "771833afdb29",
-   "title": "Tucson Roadrunners at San Diego Gulls",
+   "id": "3f98c1cc2dd1",
+   "title": "San Diego Gulls vs. Tucson Roadrunners",
    "date": "2026-12-27",
    "time": "17:00",
    "end_date": null,
    "venue": "Pechanga Arena San Diego",
-   "where": "Pechanga Arena San Diego, San Diego, CA",
-   "url": null,
+   "where": "Pechanga Arena San Diego, San Diego",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JFGM",
    "tags": [
     "Local sports"
    ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Local sports"
+   "source": "Ticketmaster",
+   "text": "Sports Hockey Minor League",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
+   "id": "7a44835ab6db",
+   "title": "How the Grinch Stole Christmas",
+   "date": "2026-12-28",
+   "time": "17:00",
+   "end_date": null,
+   "venue": "Old Globe Theatre",
+   "where": "Old Globe Theatre, San Diego",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAZef",
+   "tags": [
+    "Balboa Park",
+    "Arts & museums"
    ],
-   "first_seen": "2026-11-24T14:36:05-08:00",
-   "last_seen": "2026-11-30T18:36:59-08:00"
+   "source": "Ticketmaster",
+   "text": "Arts & Theatre",
+   "hint": [
+    "Arts & museums"
+   ],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "2c4173b76f3d",
@@ -4813,7 +4429,7 @@
    "end_date": null,
    "venue": "Casbah",
    "where": "Casbah, San Diego, CA",
-   "url": null,
+   "url": "https://www.bandsintown.com/e/109116404?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event",
    "tags": [
     "Around town"
    ],
@@ -4821,7 +4437,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-11-25T13:49:53-08:00",
-   "last_seen": "2026-11-25T13:49:53-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "ccabb009b4f7",
@@ -5016,6 +4632,24 @@
    "last_seen": "2026-11-30T18:36:59-08:00"
   },
   {
+   "id": "4aff6e0c9e6e",
+   "title": "Black Flag",
+   "date": "2027-01-10",
+   "time": "19:00",
+   "end_date": null,
+   "venue": "House of Blues San Diego",
+   "where": "House of Blues San Diego, San Diego, CA",
+   "url": null,
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
    "id": "657408b63424",
    "title": "Candlelight: Peaky Blinders",
    "date": "2027-01-10",
@@ -5036,6 +4670,24 @@
    "last_seen": "2026-11-27T13:27:45-08:00"
   },
   {
+   "id": "76fc98fb32a6",
+   "title": "Hypno Toads with VURV",
+   "date": "2027-01-11",
+   "time": "20:00",
+   "end_date": null,
+   "venue": "Casbah",
+   "where": "Casbah, San Diego, CA",
+   "url": null,
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
    "id": "dd0dc2b996be",
    "title": "Trivia Tuesdays",
    "date": "2027-01-12",
@@ -5051,7 +4703,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-04T12:59:24-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "f5b95af8d8bd",
@@ -5071,7 +4723,7 @@
     "YMCA"
    ],
    "first_seen": "2026-12-02T02:59:20-08:00",
-   "last_seen": "2026-12-06T12:43:35-08:00"
+   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "3524218ddcb6",
@@ -5114,6 +4766,60 @@
    "last_seen": "2026-12-04T12:59:24-08:00"
   },
   {
+   "id": "a5abb66b4209",
+   "title": "Pepper",
+   "date": "2027-01-17",
+   "time": "20:00",
+   "end_date": null,
+   "venue": "Belly Up Tavern",
+   "where": "Belly Up Tavern, Solana Beach, CA",
+   "url": null,
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
+   "id": "40126d794331",
+   "title": "Teenage Bottlerocket, Brendan Kelly, Sorry Baby",
+   "date": "2027-01-17",
+   "time": "20:00",
+   "end_date": null,
+   "venue": "Casbah",
+   "where": "Casbah, San Diego, CA",
+   "url": null,
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
+   "id": "ac90c3239a14",
+   "title": "Dogs",
+   "date": "2027-01-17",
+   "time": null,
+   "end_date": null,
+   "venue": "Belly Up Tavern",
+   "where": "Belly Up Tavern, Solana Beach, CA",
+   "url": "https://eventseeker.com/solana-beach/555203226-dogs?page=1",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
    "id": "9ec6f4fe880f",
    "title": "Startup Founders, Innovators & Investors Networking Night",
    "date": "2027-01-19",
@@ -5132,6 +4838,24 @@
    ],
    "first_seen": "2026-12-05T12:41:40-08:00",
    "last_seen": "2026-12-05T12:41:40-08:00"
+  },
+  {
+   "id": "b043f47d92c9",
+   "title": "The Drowns",
+   "date": "2027-01-21",
+   "time": "19:00",
+   "end_date": null,
+   "venue": "Soda Bar",
+   "where": "Soda Bar, San Diego, CA",
+   "url": null,
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-07T18:18:14-08:00",
+   "last_seen": "2026-12-07T18:18:14-08:00"
   }
  ]
 }
