@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T19:20:36-08:00",
- "checked": "2026-12-09T19:20:36-08:00",
+ "updated": "2026-12-09T21:35:33-08:00",
+ "checked": "2026-12-09T21:35:33-08:00",
  "timezone": "America/Los_Angeles",
  "categories": [
   "Family & kids",
@@ -23,12 +23,12 @@
    "ok": true,
    "category": "Balboa Park + Beach & outdoors",
    "searches_used": 3,
-   "found": 58,
-   "searches_left_before": 193
+   "found": 22,
+   "searches_left_before": 190
   },
   "ticketmaster": {
    "ok": true,
-   "found": 115,
+   "found": 113,
    "dropped_no_interest": 119
   },
   "padres": {
@@ -45,6 +45,10 @@
    },
    "pool": 1,
    "complete": true
+  },
+  "picks": {
+   "ok": false,
+   "error": "no OPENROUTER_API_KEY"
   }
  },
  "events": [
@@ -373,42 +377,6 @@
    "last_seen": "2026-12-08T15:38:16-08:00"
   },
   {
-   "id": "d393e2c25c48",
-   "title": "Cannons - presented by Alt 94.9's December 2 Remember",
-   "date": "2026-12-09",
-   "time": "20:00",
-   "end_date": null,
-   "venue": "The Sound",
-   "where": "The Sound, Del Mar",
-   "url": "https://www.ticketmaster.com/cannons-presented-by-alt-949s-december-del-mar-california-12-09-2026/event/0A006539A15FEB12",
-   "tags": [
-    "Live music"
-   ],
-   "source": "Ticketmaster",
-   "text": "Music Rock Punk",
-   "hint": [],
-   "first_seen": "2026-12-04T12:59:24-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
-  },
-  {
-   "id": "7f99f97e381b",
-   "title": "Cannons - Presented by Alt 94.9's December to Remember",
-   "date": "2026-12-09",
-   "time": "20:00",
-   "end_date": null,
-   "venue": "The Sound",
-   "where": "The Sound, Del Mar",
-   "url": "https://www.ticketweb.com/event/cannons-presented-by-the-sound-tickets/14339904",
-   "tags": [
-    "Live music"
-   ],
-   "source": "Ticketmaster",
-   "text": "Music Alternative Indie Pop",
-   "hint": [],
-   "first_seen": "2026-11-19T12:47:51-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
-  },
-  {
    "id": "a40571ef74b7",
    "title": "Mercury Girl, The Night Blooms, and A Subtle Control",
    "date": "2026-12-09",
@@ -569,6 +537,24 @@
    "last_seen": "2026-12-04T12:59:24-08:00"
   },
   {
+   "id": "ee28c944b9c6",
+   "title": "Ramen Festival",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "end_date": null,
+   "venue": "Handlery Hotel San Diego",
+   "where": "Handlery Hotel San Diego, San Diego, CA",
+   "url": "https://www.eventbrite.com/e/1999620334248?aff=ebdiglgoogleliveevents",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-09T21:35:33-08:00",
+   "last_seen": "2026-12-09T21:35:33-08:00"
+  },
+  {
    "id": "2fc361d16749",
    "title": "Uptown Rhythm Makers",
    "date": "2026-12-10",
@@ -604,7 +590,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-20T12:31:52-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "af2a70a93f4b",
@@ -643,7 +629,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-20T12:31:52-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "7941e0c543a6",
@@ -663,7 +649,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-20T12:31:52-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "b8f93c5a52d4",
@@ -736,7 +722,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-05T12:41:40-08:00",
-   "last_seen": "2026-12-05T12:41:40-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "6838ebe3826d",
@@ -792,7 +778,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-05T12:41:40-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "72862177f057",
@@ -812,7 +798,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "f4a379510a6f",
@@ -853,7 +839,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "90292b3f12c7",
@@ -871,7 +857,7 @@
    "text": "Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "afb2221b9456",
@@ -925,7 +911,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-05T12:41:40-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "a8a083c5dc51",
@@ -943,7 +929,7 @@
    "text": "Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "4b3948cfe7e4",
@@ -997,7 +983,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-08T15:38:16-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "fe0fbbc6344e",
@@ -1015,7 +1001,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "523de9c2d920",
@@ -1105,7 +1091,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-08T15:38:16-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "a3c1bac4f76e",
@@ -1141,7 +1127,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-11-22T11:50:53-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "390d01861a87",
@@ -1195,7 +1181,7 @@
    "text": "Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "beb174836bf3",
@@ -1717,7 +1703,7 @@
    "end_date": null,
    "venue": "Mic Drop Comedy",
    "where": "Mic Drop Comedy, San Diego, CA",
-   "url": "https://www.stubhub.com/E-162634994?pcid=PSUSAEVECONALLEF426C5CF9E&ps_p=8&ps_placement=eventfeed&ps=vn-150084896%7Cev-162634994%7Ccy-6206&ps_ev=162634994&efp=31.3&efl=15031812987&eft=1796861679",
+   "url": "https://nightify.me/fr/event/650476/die-hard-a-christmas-brunch",
    "tags": [
     "Around town"
    ],
@@ -1725,7 +1711,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-11-27T13:27:45-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "ce9f5b0864a7",
@@ -1735,7 +1721,7 @@
    "end_date": null,
    "venue": "Art Scene West",
    "where": "Art Scene West, San Diego, CA",
-   "url": null,
+   "url": "https://www.artscenewest.com/painting-events-san-diego/p/paintingparty/san-diego-painting",
    "tags": [
     "Around town"
    ],
@@ -1743,7 +1729,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-07T18:18:14-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "67ca857025ca",
@@ -1797,7 +1783,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "412ac2d6531c",
@@ -1838,7 +1824,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "f9de9b609ea6",
@@ -1878,7 +1864,7 @@
     "YMCA"
    ],
    "first_seen": "2026-11-15T20:37:15-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "6991a9bda8da",
@@ -1968,7 +1954,7 @@
    "text": "Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-11-22T11:50:53-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "e020fcf2febd",
@@ -1988,7 +1974,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-22T11:50:53-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "90e86f183ad6",
@@ -2008,7 +1994,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-22T11:50:53-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "668240528cc3",
@@ -2026,7 +2012,7 @@
    "text": "Music Rock Pop",
    "hint": [],
    "first_seen": "2026-11-22T11:50:53-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "0c14c1d2c988",
@@ -2118,7 +2104,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "8d0704a6e5d7",
@@ -2172,7 +2158,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-06T12:43:35-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "00df5573f08e",
@@ -2220,7 +2206,7 @@
    "end_date": null,
    "venue": "The San Diego Museum of Art",
    "where": "The San Diego Museum of Art, San Diego, CA",
-   "url": "https://coolsandiegosights.com/",
+   "url": "https://www.sdmart.org/museum-event-rentals/",
    "tags": [
     "Balboa Park",
     "Arts & museums"
@@ -2231,7 +2217,7 @@
     "Balboa Park"
    ],
    "first_seen": "2026-12-08T15:38:16-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "d793fe51ade6",
@@ -2321,7 +2307,7 @@
    "end_date": null,
    "venue": "San Diego Dance Headquarters",
    "where": "San Diego Dance Headquarters, San Diego, CA",
-   "url": "https://www.sandiegoswingdance.com/",
+   "url": "https://www.instagram.com/dancehqsd/",
    "tags": [
     "Around town"
    ],
@@ -2329,7 +2315,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-08T15:38:16-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "7f3427af7d85",
@@ -2426,7 +2412,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-22T11:50:53-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "7c4a423ad37e",
@@ -2482,7 +2468,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-06T12:43:35-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "e59031b06e11",
@@ -2500,7 +2486,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "fc2edf63cb90",
@@ -2518,7 +2504,7 @@
    "text": "Music Rock Garage Rock Music Rock Pop Punk Music Alternative Post-Punk",
    "hint": [],
    "first_seen": "2026-11-23T16:03:54-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "a18c6de3038a",
@@ -2537,7 +2523,7 @@
    "text": "Music Rock Punk Music Alternative Alternative",
    "hint": [],
    "first_seen": "2026-12-04T12:59:24-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "0c86f7702ee2",
@@ -2595,7 +2581,7 @@
    "text": "Music Rock Punk",
    "hint": [],
    "first_seen": "2026-11-23T16:03:54-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "42115927dc9b",
@@ -2695,7 +2681,7 @@
     "YMCA"
    ],
    "first_seen": "2026-11-15T20:37:15-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "426d43e6f6b1",
@@ -2794,7 +2780,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-25T13:49:53-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "2db5057a486a",
@@ -2835,7 +2821,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-25T13:49:53-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "ce102e639506",
@@ -2853,7 +2839,7 @@
    "text": "Music Alternative Alternative Rock",
    "hint": [],
    "first_seen": "2026-11-25T13:49:53-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "200d1390bbdc",
@@ -2913,7 +2899,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-26T13:43:36-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "2299eb5ab688",
@@ -2955,7 +2941,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-26T13:43:36-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "231ee521c9ed",
@@ -3076,7 +3062,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-27T13:27:45-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "193a07abf01e",
@@ -3137,7 +3123,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-27T13:27:45-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "94ca6ad02e53",
@@ -3156,7 +3142,7 @@
    "text": "Music Alternative Americana Music Other",
    "hint": [],
    "first_seen": "2026-11-27T13:27:45-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "d00b4ef1b946",
@@ -3297,7 +3283,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "ba64fe8fad92",
@@ -3335,7 +3321,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "301798f07afe",
@@ -3353,7 +3339,7 @@
    "text": "Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-11-25T13:49:53-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "38c9f22d1a36",
@@ -3373,7 +3359,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "ba286280fb1a",
@@ -3393,7 +3379,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "d1cd503fdbe8",
@@ -3413,7 +3399,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "e80aaba9a36c",
@@ -3449,7 +3435,7 @@
    "text": "Music Alternative Alternative Rock",
    "hint": [],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "6ada8950061e",
@@ -3652,7 +3638,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "799cd89aa47b",
@@ -3673,7 +3659,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "63461906adfc",
@@ -3711,7 +3697,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "9369e8517c56",
@@ -3731,7 +3717,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "ed4471afbe1a",
@@ -3785,7 +3771,7 @@
    "text": "Music Alternative Alternative Rock Music Rock",
    "hint": [],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "b2a1ef5e7d42",
@@ -3904,7 +3890,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "59faa7a83fe5",
@@ -4001,7 +3987,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "29aa54450142",
@@ -4021,7 +4007,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-30T18:36:59-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "37d54c1b24a2",
@@ -4057,7 +4043,7 @@
    "text": "Music Rock Jazz-Rock Music Alternative Indie Rock Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-11-30T18:36:59-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "34840eec771b",
@@ -4135,7 +4121,7 @@
    "text": "Music Folk Americana Music Alternative Music Alternative",
    "hint": [],
    "first_seen": "2026-12-02T02:59:20-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "8de2559c4180",
@@ -4156,7 +4142,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-02T02:59:20-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "8acbaa71f04b",
@@ -4176,7 +4162,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-02T02:59:20-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "1f4a54fbd7b5",
@@ -4194,7 +4180,7 @@
    "text": "Music Alternative Alternative Rock",
    "hint": [],
    "first_seen": "2026-12-02T02:59:20-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "ee510d80309e",
@@ -4235,7 +4221,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-03T07:08:39-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "347a176c317f",
@@ -4255,7 +4241,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-03T07:08:39-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "7dfbee511ebb",
@@ -4276,7 +4262,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-04T12:59:24-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "1f8f3d724654",
@@ -4400,7 +4386,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-06T12:43:35-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "ef7273789aad",
@@ -4420,7 +4406,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "a05977a290db",
@@ -4499,7 +4485,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-06T12:43:35-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "3f98c1cc2dd1",
@@ -4517,7 +4503,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "7a44835ab6db",
@@ -4538,7 +4524,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "c2e0b4927c33",
@@ -4559,7 +4545,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "2c4173b76f3d",
@@ -4600,7 +4586,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "b34ee44253a4",
@@ -4620,7 +4606,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "8286671290f9",
@@ -4661,7 +4647,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "6c69360b5dbb",
@@ -4681,7 +4667,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "105627e2ddf6",
@@ -4699,7 +4685,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "c996f624f837",
@@ -5031,7 +5017,7 @@
     "Food & beer"
    ],
    "first_seen": "2026-11-26T13:43:36-08:00",
-   "last_seen": "2026-11-26T13:43:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "ac905cd0b3f8",
@@ -5125,7 +5111,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-04T12:59:24-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "f5b95af8d8bd",
@@ -5145,7 +5131,7 @@
     "YMCA"
    ],
    "first_seen": "2026-12-02T02:59:20-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-09T21:35:33-08:00"
   },
   {
    "id": "3524218ddcb6",
