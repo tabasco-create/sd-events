@@ -1115,6 +1115,116 @@ def todays_categories(today):
     return [names[(first + i) % n] for i in range(min(SERPAPI_CATEGORIES_PER_DAY, n))]
 
 
+# ---- The week's picks (a free model on OpenRouter) ----------------------------
+# Once a day a free model reads this week's list and picks the handful most worth going to, with a short summary,
+# shown at the top of the homepage's events section. Free models only (":free"), so it never costs anything; one
+# request a day against OpenRouter's 50 free a day. Only the public event list and our interests go out. If it
+# fails, yesterday's picks stay up (dropping any that are over) and the event list is unaffected.
+OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
+OPENROUTER_MODELS = "google/gemma-4-31b-it:free,nvidia/nemotron-3.5-lightning:free"
+DIGEST_DAYS = 7          # this week, as the homepage shows it
+DIGEST_MAX_EVENTS = 160  # events sent to the model (soonest first)
+DIGEST_PICKS = 6
+
+DIGEST_TASTE = """Our tastes, in order of how much we care:
+- Family and kid outings (kids around middle-school age), YMCA family events
+- Padres, San Diego Gulls and San Diego FC home games
+- Car shows and cars-and-coffee meets; maker and craft fairs, knife shows
+- Live music, but only ska, punk and alternative rock (skip other genres)
+- Brewery events, beer and food festivals, trivia nights
+- Balboa Park events, museums, beach and outdoor events, beach cleanups
+- Tech meetups and workshops
+Prefer things that are one-time or seasonal over every-week regulars, free or cheap over pricey, and weekends and
+evenings over weekday mornings."""
+
+DIGEST_PROMPT = """You pick the best public events in San Diego for one family's week.
+
+{taste}
+
+Below is this week's list, one event per line: id | day and time | title | venue | categories.
+Pick up to {n} events most worth going to, spread over different days and kinds where you can. Then write a
+summary of the week in one or two short, friendly sentences (no more than 45 words) mentioning the standouts.
+
+Answer with JSON only, no other text:
+{{"summary": "...", "picks": [{{"id": "...", "why": "a few words on why, under 12 words"}}]}}
+Use ids exactly as given. Don't invent events."""
+
+
+def _digest_line(e):
+    d = date.fromisoformat(e["date"])
+    when = d.strftime("%a %b ") + str(d.day) + (f" {e['time']}" if e.get("time") else "")
+    if e.get("end_date"):
+        when += f" (through {e['end_date']})"
+    return " | ".join([e["id"], when, clean(e.get("title"), 120) or "",
+                       clean(e.get("venue"), 60) or "", ", ".join(e.get("tags") or [])])
+
+
+def week_picks(events, previous, today, now_iso, fixtures=None):
+    """Returns (digest or None, status)."""
+    st = {"ok": False}
+    last = today + timedelta(days=DIGEST_DAYS - 1)
+    week = [e for e in events if e["date"] <= last.isoformat() and (e.get("end_date") or e["date"]) >= today.isoformat()]
+    ids = {e["id"]: e for e in week}
+    old = previous.get("digest") if isinstance(previous.get("digest"), dict) else None
+
+    def keep_old(why):
+        st["error"] = why
+        if not old:
+            return None, st
+        picks = [p for p in old.get("picks", []) if p.get("id") in ids]
+        st["kept_from"] = old.get("day")
+        return ({**old, "picks": picks} if picks else None), st
+
+    if old and old.get("day") == today.isoformat() and old.get("picks"):
+        st.update(ok=True, note="already picked today")
+        return keep_old("")[0], st
+    key = os.environ.get("OPENROUTER_API_KEY", "")
+    if fixtures or not key:
+        return keep_old("no OPENROUTER_API_KEY" if not fixtures else "fixtures run")
+    if len(week) < 3:
+        return keep_old("too few events this week")
+
+    lines = "\n".join(_digest_line(e) for e in week[:DIGEST_MAX_EVENTS])
+    models = [m.strip() for m in (os.environ.get("OPENROUTER_MODELS") or OPENROUTER_MODELS).split(",")
+              if m.strip().endswith(":free")][:3]
+    body = {"models": models, "max_tokens": 900, "messages": [
+        {"role": "system", "content": DIGEST_PROMPT.format(taste=DIGEST_TASTE, n=DIGEST_PICKS)},
+        {"role": "user", "content": f"Today is {today.strftime('%A %B')} {today.day}.\n\n{lines}"}]}
+    req = urllib.request.Request(OPENROUTER_URL, data=json.dumps(body).encode(), method="POST", headers={
+        "Authorization": f"Bearer {key}", "Content-Type": "application/json", "User-Agent": UA,
+        "X-Title": "tabasco.dev events"})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            answer = json.loads(r.read().decode())
+        if answer.get("error"):
+            raise RuntimeError(str(answer["error"])[:200])
+        text = (answer["choices"][0]["message"].get("content") or "").strip()
+        m = re.search(r"\{.*\}", text, re.S)
+        got = json.loads(m.group(0) if m else text)
+    except urllib.error.HTTPError as e:
+        why = {402: "OpenRouter balance is below zero (blocks free models too)",
+               429: "free-model limit reached or the free provider is busy",
+               404: "no free model would take it (check openrouter.ai > Settings > Privacy)"}.get(e.code, "")
+        return keep_old(f"HTTP {e.code} from OpenRouter{': ' + why if why else ''}")
+    except Exception as e:
+        return keep_old(f"OpenRouter: {str(e)[:200]}")
+
+    picks, seen = [], set()
+    for p in got.get("picks") or []:
+        pid = str((p or {}).get("id", "")).strip()
+        if pid in ids and pid not in seen:
+            seen.add(pid)
+            picks.append({"id": pid, "why": clean(str(p.get("why") or ""), 90) or ""})
+        if len(picks) >= DIGEST_PICKS:
+            break
+    summary = clean(str(got.get("summary") or ""), 320) or ""
+    if not picks:
+        return keep_old("the model's picks didn't match any event")
+    st.update(ok=True, picks=len(picks), model=answer.get("model", ""))
+    return {"day": today.isoformat(), "made": now_iso, "summary": summary, "picks": picks,
+            "model": answer.get("model", "")}, st
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--fixtures", help="read API responses from this folder instead of the internet")
@@ -1233,6 +1343,7 @@ def main(argv=None):
                    ymca_ok=y.get("complete", False))
     ordered = sorted(events.values(), key=lambda e: (e["date"], e["time"] or "99", e["title"].lower()))
     categories = list(INTERESTS) + ([OTHER_CATEGORY] if OTHER_CATEGORY else [])
+    digest, status["picks"] = week_picks(ordered, previous, today, now_iso, args.fixtures)
 
     any_ok = status["google"]["ok"] or status["ticketmaster"]["ok"]
     out = {
@@ -1243,6 +1354,8 @@ def main(argv=None):
         "status": status,
         "events": ordered,
     }
+    if digest:
+        out["digest"] = digest
 
     if args.dry_run:
         print(json.dumps(out, indent=2)[:6000])
@@ -1250,7 +1363,7 @@ def main(argv=None):
     else:
         SITE.mkdir(exist_ok=True)
         OUTPUT.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
-        print(f"Wrote {len(ordered)} events. Google: {status['google']}. Ticketmaster: {status['ticketmaster']}. YMCA: {status['ymca']}")
+        print(f"Wrote {len(ordered)} events. Picks: {status['picks']}. Google: {status['google']}. Ticketmaster: {status['ticketmaster']}. YMCA: {status['ymca']}")
 
     # Fail the workflow run (so the watchdog notices) only when every source failed.
     if not any_ok and (serp_key or tm_key):

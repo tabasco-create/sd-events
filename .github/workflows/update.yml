@@ -29,6 +29,7 @@ jobs:
         env:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           TICKETMASTER_KEY: ${{ secrets.TICKETMASTER_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           CATEGORY: ${{ github.event.inputs.category }}
         run: |
           if [ -n "$CATEGORY" ]; then

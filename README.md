@@ -25,6 +25,12 @@ day. Sources:
     section of each post.
   - Ryan YMCA pool closures, read from the swim-calendar repo's `pool.json`.
 
+**The week's picks:** after the pull, one request a day to a free model on OpenRouter (`:free` models
+only, so it never costs anything) picks up to 6 events for this week with a one- or two-sentence summary, saved
+as `digest` in `events.json` and shown at the top of the homepage's events section. Only the public event list
+and our interests (`DIGEST_TASTE`) are sent. If it fails, the previous picks stay up and the list is unaffected;
+the reason is in `status.picks`.
+
 Events are kept in `docs/events.json` until they're over, so the list builds up across
 the week's rotation.
 
@@ -33,6 +39,8 @@ the week's rotation.
 1. Repo **Settings > Secrets and variables > Actions > New repository secret**:
    - `SERPAPI_KEY` from serpapi.com > Dashboard > Your Private API Key
    - `TICKETMASTER_KEY` from developer.ticketmaster.com > My Apps > Consumer Key
+   - `OPENROUTER_API_KEY` (optional, for the week's picks): an openrouter.ai API key; free models need
+     "Allow free endpoints that train on request data" on under Settings > Privacy
 2. **Settings > Pages**: Deploy from a branch, `main`, folder `/docs`.
 3. **Actions > Update San Diego events > Run workflow** for the first fill.
 
