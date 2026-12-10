@@ -1127,6 +1127,7 @@ OPENROUTER_MODELS = "meta/muse-ember-1.1:free,google/gemma-4-31b-it:free"
 DIGEST_DAYS = 7          # this week, as the homepage shows it
 DIGEST_MAX_EVENTS = 160  # events sent to the model (soonest first)
 DIGEST_PICKS = 6
+DIGEST_VERSION = 2       # bump when the instructions change, so the same day's picks are redone with the new ones
 
 DIGEST_TASTE = """Our tastes, in order of how much we care:
 - Family and kid outings (kids around middle-school age), YMCA family events
@@ -1143,13 +1144,27 @@ DIGEST_PROMPT = """You pick the best public events in San Diego for one family's
 
 {taste}
 
-Below is this week's list, one event per line: id | day and time | title | venue | categories.
-Pick up to {n} events most worth going to, spread over different days and kinds where you can. Then write a
-summary of the week in one or two short, friendly sentences (no more than 45 words) mentioning the standouts.
+Below is this week's list, one event per line: id | day and time | title | venue | categories | details (if any).
+Pick up to {n} events most worth going to, spread over different days and kinds where you can.
+
+For each pick, write "why" as one or two lively sentences (up to 30 words): what it actually is (who's playing,
+what kind of show, fair or meet), what makes it worth it for us, and anything practical you can tell from the
+listing (good for the kids, evening or morning, seasonal or one-time, indoor or outdoors). Only say what the listing
+supports or what's widely known about that act or place; never make up prices, ages or details.
+
+Then write "summary": two or three friendly sentences (up to 70 words) on the week's shape: the standouts, which
+day looks best, and anything that's a once-a-year thing.
 
 Answer with JSON only, no other text:
-{{"summary": "...", "picks": [{{"id": "...", "why": "a few words on why, under 12 words"}}]}}
+{{"summary": "...", "picks": [{{"id": "...", "why": "..."}}]}}
 Use ids exactly as given. Don't invent events."""
+
+
+def _trim(s, limit):
+    s = clean(s)
+    if len(s) <= limit:
+        return s
+    return s[:limit].rsplit(" ", 1)[0].rstrip(",;:-") + "…"
 
 
 def _digest_line(e):
@@ -1157,8 +1172,12 @@ def _digest_line(e):
     when = d.strftime("%a %b ") + str(d.day) + (f" {e['time']}" if e.get("time") else "")
     if e.get("end_date"):
         when += f" (through {e['end_date']})"
+    tags = ", ".join(e.get("tags") or [])
+    details = clean(e.get("text"), 160) or ""
+    if details.lower() in tags.lower():
+        details = ""
     return " | ".join([e["id"], when, clean(e.get("title"), 120) or "",
-                       clean(e.get("venue"), 60) or "", ", ".join(e.get("tags") or [])])
+                       clean(e.get("venue"), 60) or "", tags, details]).rstrip(" |")
 
 
 def week_picks(events, previous, today, now_iso, fixtures=None):
@@ -1177,7 +1196,7 @@ def week_picks(events, previous, today, now_iso, fixtures=None):
         st["kept_from"] = old.get("day")
         return ({**old, "picks": picks} if picks else None), st
 
-    if old and old.get("day") == today.isoformat() and old.get("picks"):
+    if old and old.get("day") == today.isoformat() and old.get("picks") and old.get("v") == DIGEST_VERSION:
         st.update(ok=True, note="already picked today")
         return keep_old("")[0], st
     key = os.environ.get("OPENROUTER_API_KEY", "")
@@ -1233,14 +1252,14 @@ def week_picks(events, previous, today, now_iso, fixtures=None):
         pid = str((p or {}).get("id", "")).strip()
         if pid in ids and pid not in seen:
             seen.add(pid)
-            picks.append({"id": pid, "why": clean(str(p.get("why") or ""), 90) or ""})
+            picks.append({"id": pid, "why": _trim(str(p.get("why") or ""), 240)})
         if len(picks) >= DIGEST_PICKS:
             break
-    summary = clean(str(got.get("summary") or ""), 320) or ""
+    summary = _trim(str(got.get("summary") or ""), 520)
     if not picks:
         return keep_old("the model's picks didn't match any event")
     st.update(ok=True, picks=len(picks), model=answer.get("model", ""), **({"retried": tries} if tries else {}))
-    return {"day": today.isoformat(), "made": now_iso, "summary": summary, "picks": picks,
+    return {"day": today.isoformat(), "v": DIGEST_VERSION, "made": now_iso, "summary": summary, "picks": picks,
             "model": answer.get("model", "")}, st
 
 
