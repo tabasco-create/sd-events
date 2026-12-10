@@ -1121,7 +1121,9 @@ def todays_categories(today):
 # request a day against OpenRouter's 50 free a day. Only the public event list and our interests go out. If it
 # fails, yesterday's picks stay up (dropping any that are over) and the event list is unaffected.
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
-OPENROUTER_MODELS = "google/gemma-4-31b-it:free,nvidia/nemotron-3.5-lightning:free"
+# First choice supports JSON mode and a reasoning-effort setting; the second is a plain fallback (no extra settings,
+# since it refused them on Dec 9).
+OPENROUTER_MODELS = "meta/muse-ember-1.1:free,google/gemma-4-31b-it:free"
 DIGEST_DAYS = 7          # this week, as the homepage shows it
 DIGEST_MAX_EVENTS = 160  # events sent to the model (soonest first)
 DIGEST_PICKS = 6
@@ -1192,9 +1194,10 @@ def week_picks(events, previous, today, now_iso, fixtures=None):
     got, answer, tries = None, {}, []
     # One model per request, at most two requests a day: if the first answer isn't usable JSON, ask the next model.
     for model in models:
-        body = {"model": model, "max_tokens": 4000, "messages": messages,
-                # thinking models: keep it short and leave the thinking out of the answer
-                "reasoning": {"effort": "low", "exclude": True}}
+        body = {"model": model, "max_tokens": 4000, "messages": messages}
+        if model == models[0]:
+            # JSON mode, and only a little thinking (left out of the answer) so the tokens go to the picks
+            body.update(response_format={"type": "json_object"}, reasoning={"effort": "low", "exclude": True})
         req = urllib.request.Request(OPENROUTER_URL, data=json.dumps(body).encode(), method="POST", headers={
             "Authorization": f"Bearer {key}", "Content-Type": "application/json", "User-Agent": UA,
             "X-Title": "tabasco.dev events"})
@@ -1212,10 +1215,14 @@ def week_picks(events, previous, today, now_iso, fixtures=None):
             got = json.loads(m.group(0))
             break
         except urllib.error.HTTPError as e:
+            try:
+                detail = e.read().decode()[:160]
+            except Exception:
+                detail = ""
             why = {402: "OpenRouter balance is below zero (blocks free models too)",
                    429: "free-model limit reached or the free provider is busy",
                    404: "no free endpoint (check openrouter.ai > Settings > Privacy)"}.get(e.code, "")
-            tries.append(f"{model}: HTTP {e.code}{' ' + why if why else ''}")
+            tries.append(f"{model}: HTTP {e.code}{' ' + why if why else ''} {detail}".strip())
         except Exception as e:
             tries.append(f"{model}: {str(e)[:200]}")
     if got is None:
