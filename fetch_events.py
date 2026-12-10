@@ -1127,10 +1127,10 @@ OPENROUTER_MODELS = "meta/muse-ember-1.1:free,google/gemma-4-31b-it:free"
 DIGEST_DAYS = 7          # this week, as the homepage shows it
 DIGEST_MAX_EVENTS = 160  # events sent to the model (soonest first)
 DIGEST_PICKS = 6
-DIGEST_VERSION = 2       # bump when the instructions change, so the same day's picks are redone with the new ones
+DIGEST_VERSION = 3       # bump when the instructions change, so the same day's picks are redone with the new ones
 
 DIGEST_TASTE = """Our tastes, in order of how much we care:
-- Family and kid outings (kids around middle-school age), YMCA family events
+- Family and kid outings (kids around middle-school age), YMCA family events (not galas or fundraisers)
 - Padres, San Diego Gulls and San Diego FC home games
 - Car shows and cars-and-coffee meets; maker and craft fairs, knife shows
 - Live music, but only ska, punk and alternative rock (skip other genres)
@@ -1138,7 +1138,11 @@ DIGEST_TASTE = """Our tastes, in order of how much we care:
 - Balboa Park events, museums, beach and outdoor events, beach cleanups
 - Tech meetups and workshops
 Prefer things that are one-time or seasonal over every-week regulars, free or cheap over pricey, and weekends and
-evenings over weekday mornings."""
+evenings over weekday mornings.
+Skip galas, fundraiser dinners, benefit balls, conferences and trainings.
+We live in Pacific Beach: prefer central San Diego (the beaches, downtown, Balboa Park, Mission Valley, nearby
+neighborhoods) over far-off places like Encinitas, Carlsbad, Escondido, El Cajon or Chula Vista, unless it's a
+truly big once-a-year event."""
 
 DIGEST_PROMPT = """You pick the best public events in San Diego for one family's week.
 
@@ -1151,9 +1155,11 @@ For each pick, write "why" as one or two lively sentences (up to 30 words): what
 what kind of show, fair or meet), what makes it worth it for us, and anything practical you can tell from the
 listing (good for the kids, evening or morning, seasonal or one-time, indoor or outdoors). Only say what the listing
 supports or what's widely known about that act or place; never make up prices, ages or details.
+These notes are shown publicly on a website, so describe the events themselves: never mention "our" or "your"
+tastes, priorities, preferences or genres, and never say why the list was made.
 
 Then write "summary": two or three friendly sentences (up to 70 words) on the week's shape: the standouts, which
-day looks best, and anything that's a once-a-year thing.
+day looks best, and anything that's a once-a-year thing. Same rule: about the events, never about anyone's tastes.
 
 Answer with JSON only, no other text:
 {{"summary": "...", "picks": [{{"id": "...", "why": "..."}}]}}
