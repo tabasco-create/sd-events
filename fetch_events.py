@@ -1186,28 +1186,40 @@ def week_picks(events, previous, today, now_iso, fixtures=None):
 
     lines = "\n".join(_digest_line(e) for e in week[:DIGEST_MAX_EVENTS])
     models = [m.strip() for m in (os.environ.get("OPENROUTER_MODELS") or OPENROUTER_MODELS).split(",")
-              if m.strip().endswith(":free")][:3]
-    body = {"models": models, "max_tokens": 900, "messages": [
-        {"role": "system", "content": DIGEST_PROMPT.format(taste=DIGEST_TASTE, n=DIGEST_PICKS)},
-        {"role": "user", "content": f"Today is {today.strftime('%A %B')} {today.day}.\n\n{lines}"}]}
-    req = urllib.request.Request(OPENROUTER_URL, data=json.dumps(body).encode(), method="POST", headers={
-        "Authorization": f"Bearer {key}", "Content-Type": "application/json", "User-Agent": UA,
-        "X-Title": "tabasco.dev events"})
-    try:
-        with urllib.request.urlopen(req, timeout=120) as r:
-            answer = json.loads(r.read().decode())
-        if answer.get("error"):
-            raise RuntimeError(str(answer["error"])[:200])
-        text = (answer["choices"][0]["message"].get("content") or "").strip()
-        m = re.search(r"\{.*\}", text, re.S)
-        got = json.loads(m.group(0) if m else text)
-    except urllib.error.HTTPError as e:
-        why = {402: "OpenRouter balance is below zero (blocks free models too)",
-               429: "free-model limit reached or the free provider is busy",
-               404: "no free model would take it (check openrouter.ai > Settings > Privacy)"}.get(e.code, "")
-        return keep_old(f"HTTP {e.code} from OpenRouter{': ' + why if why else ''}")
-    except Exception as e:
-        return keep_old(f"OpenRouter: {str(e)[:200]}")
+              if m.strip().endswith(":free")][:2]
+    messages = [{"role": "system", "content": DIGEST_PROMPT.format(taste=DIGEST_TASTE, n=DIGEST_PICKS)},
+                {"role": "user", "content": f"Today is {today.strftime('%A %B')} {today.day}.\n\n{lines}"}]
+    got, answer, tries = None, {}, []
+    # One model per request, at most two requests a day: if the first answer isn't usable JSON, ask the next model.
+    for model in models:
+        body = {"model": model, "max_tokens": 4000, "messages": messages,
+                # thinking models: keep it short and leave the thinking out of the answer
+                "reasoning": {"effort": "low", "exclude": True}}
+        req = urllib.request.Request(OPENROUTER_URL, data=json.dumps(body).encode(), method="POST", headers={
+            "Authorization": f"Bearer {key}", "Content-Type": "application/json", "User-Agent": UA,
+            "X-Title": "tabasco.dev events"})
+        try:
+            with urllib.request.urlopen(req, timeout=150) as r:
+                answer = json.loads(r.read().decode())
+            if answer.get("error"):
+                raise RuntimeError(str(answer["error"])[:160])
+            msg = answer["choices"][0]["message"]
+            text = (msg.get("content") or "").strip()
+            m = re.search(r"\{.*\}", text, re.S)
+            if not m:
+                finish = answer["choices"][0].get("finish_reason")
+                raise RuntimeError(f"no JSON in the answer (finish: {finish}; starts: {text[:80]!r})")
+            got = json.loads(m.group(0))
+            break
+        except urllib.error.HTTPError as e:
+            why = {402: "OpenRouter balance is below zero (blocks free models too)",
+                   429: "free-model limit reached or the free provider is busy",
+                   404: "no free endpoint (check openrouter.ai > Settings > Privacy)"}.get(e.code, "")
+            tries.append(f"{model}: HTTP {e.code}{' ' + why if why else ''}")
+        except Exception as e:
+            tries.append(f"{model}: {str(e)[:200]}")
+    if got is None:
+        return keep_old("OpenRouter: " + " / ".join(tries))
 
     picks, seen = [], set()
     for p in got.get("picks") or []:
@@ -1220,7 +1232,7 @@ def week_picks(events, previous, today, now_iso, fixtures=None):
     summary = clean(str(got.get("summary") or ""), 320) or ""
     if not picks:
         return keep_old("the model's picks didn't match any event")
-    st.update(ok=True, picks=len(picks), model=answer.get("model", ""))
+    st.update(ok=True, picks=len(picks), model=answer.get("model", ""), **({"retried": tries} if tries else {}))
     return {"day": today.isoformat(), "made": now_iso, "summary": summary, "picks": picks,
             "model": answer.get("model", "")}, st
 
