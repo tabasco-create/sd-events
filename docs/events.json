@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T02:10:08-08:00",
- "checked": "2026-12-15T02:10:08-08:00",
+ "updated": "2026-12-15T22:00:09-08:00",
+ "checked": "2026-12-15T22:00:09-08:00",
  "timezone": "America/Los_Angeles",
  "categories": [
   "Family & kids",
@@ -23,13 +23,13 @@
    "ok": true,
    "category": "Balboa Park + Beach & outdoors",
    "searches_used": 3,
-   "found": 38,
-   "searches_left_before": 175
+   "found": 39,
+   "searches_left_before": 172
   },
   "ticketmaster": {
    "ok": true,
-   "found": 96,
-   "dropped_no_interest": 94
+   "found": 90,
+   "dropped_no_interest": 92
   },
   "padres": {
    "ok": true,
@@ -48,8 +48,9 @@
   },
   "picks": {
    "ok": true,
-   "picks": 6,
-   "model": "meta/muse-ember-1.1:free"
+   "note": "already picked today",
+   "error": "",
+   "kept_from": "2026-12-15"
   }
  },
  "events": [
@@ -71,7 +72,7 @@
     "YMCA"
    ],
    "first_seen": "2026-11-15T20:37:15-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "0d134763aa20",
@@ -272,26 +273,6 @@
    "last_seen": "2026-12-05T12:41:40-08:00"
   },
   {
-   "id": "a3f70923989e",
-   "title": "NUTCRACKER! Magical Christmas Ballet",
-   "date": "2026-12-15",
-   "time": "19:00",
-   "end_date": null,
-   "venue": "Jacobs Music Center",
-   "where": "Jacobs Music Center, San Diego",
-   "url": "https://www.ticketmaster.com/nutcracker-magical-christmas-ballet-san-diego-california-12-15-2026/event/0A006475100E0C42",
-   "tags": [
-    "Arts & museums"
-   ],
-   "source": "Ticketmaster",
-   "text": "Arts & Theatre Dance Dance",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-11-25T13:49:53-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
-  },
-  {
    "id": "31d7b9e57108",
    "title": "San Diego Tech Startups, Investors, Experts Networking & Pitch Event",
    "date": "2026-12-15",
@@ -307,45 +288,6 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-15T02:10:08-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
-  },
-  {
-   "id": "bc076728f817",
-   "title": "How the Grinch Stole Christmas",
-   "date": "2026-12-15",
-   "time": "19:30",
-   "end_date": null,
-   "venue": "Old Globe Theatre",
-   "where": "Old Globe Theatre, San Diego",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7z0b",
-   "tags": [
-    "Balboa Park",
-    "Arts & museums"
-   ],
-   "source": "Ticketmaster",
-   "text": "Arts & Theatre",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-11-25T13:49:53-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
-  },
-  {
-   "id": "ce102e639506",
-   "title": "feeble little horse",
-   "date": "2026-12-15",
-   "time": "20:00",
-   "end_date": null,
-   "venue": "Music Box - San Diego",
-   "where": "Music Box - San Diego, San Diego",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JoOa",
-   "tags": [
-    "Live music"
-   ],
-   "source": "Ticketmaster",
-   "text": "Music Alternative Alternative Rock",
-   "hint": [],
-   "first_seen": "2026-11-25T13:49:53-08:00",
    "last_seen": "2026-12-15T02:10:08-08:00"
   },
   {
@@ -376,17 +318,39 @@
    "end_date": null,
    "venue": "San Diego Natural History Museum",
    "where": "San Diego Natural History Museum, San Diego, CA",
-   "url": null,
+   "url": "https://dosd.com/events/2026/12/16/sweetwater-park-sweetwater-park-trail-new-midweek-tickets",
    "tags": [
-    "Balboa Park"
+    "Balboa Park",
+    "Beach & outdoors"
    ],
    "source": "Google",
    "text": "",
    "hint": [
-    "Balboa Park"
+    "Balboa Park",
+    "Beach & outdoors"
    ],
    "first_seen": "2026-12-03T07:08:39-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
+  },
+  {
+   "id": "35b6b0fb62b8",
+   "title": "Guided Nature Walk",
+   "date": "2026-12-16",
+   "time": "09:30",
+   "end_date": null,
+   "venue": "Mission Trails Regional Park Visitor and Interpretive Center",
+   "where": "Mission Trails Regional Park Visitor and Interpretive Center, San Diego, CA",
+   "url": "https://mtrp.org/visitor-center/",
+   "tags": [
+    "Beach & outdoors"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [
+    "Beach & outdoors"
+   ],
+   "first_seen": "2026-12-15T22:00:09-08:00",
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "a2b2baee3123",
@@ -504,7 +468,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-26T13:43:36-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "0da2c4081cbb",
@@ -564,7 +528,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-26T13:43:36-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "231ee521c9ed",
@@ -805,7 +769,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-27T13:27:45-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "426bcf66a1bb",
@@ -904,7 +868,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-27T13:27:45-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "94ca6ad02e53",
@@ -923,7 +887,7 @@
    "text": "Music Alternative Americana Music Other",
    "hint": [],
    "first_seen": "2026-11-27T13:27:45-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "097be0ef84b2",
@@ -944,6 +908,26 @@
    ],
    "first_seen": "2026-12-12T20:40:59-08:00",
    "last_seen": "2026-12-12T20:40:59-08:00"
+  },
+  {
+   "id": "d9eb86c354f0",
+   "title": "Beach Yoga Experience",
+   "date": "2026-12-18",
+   "time": "09:00",
+   "end_date": null,
+   "venue": "La Jolla Shores Park",
+   "where": "La Jolla Shores Park, San Diego, CA",
+   "url": "https://www.yelp.com/events/san-diego-san-diego-beach-yoga-experience-97",
+   "tags": [
+    "Beach & outdoors"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [
+    "Beach & outdoors"
+   ],
+   "first_seen": "2026-12-15T22:00:09-08:00",
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "3761dc3cbde4",
@@ -1063,7 +1047,7 @@
     "Beach & outdoors"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "95cd5a3de47e",
@@ -1182,7 +1166,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "ba64fe8fad92",
@@ -1205,6 +1189,24 @@
    "last_seen": "2026-12-15T02:10:08-08:00"
   },
   {
+   "id": "8e650d40e11c",
+   "title": "Pub Event: Two Scientists Walk into a Bar",
+   "date": "2026-12-18",
+   "time": "17:00",
+   "end_date": null,
+   "venue": "Barley & Sword Brewing Company",
+   "where": "Barley & Sword Brewing Company, San Diego, CA",
+   "url": "https://barleyandswordbrewingcompany.squarespace.com/events/pub-event-two-scientists-walk-into-a-bar-1",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-15T22:00:09-08:00",
+   "last_seen": "2026-12-15T22:00:09-08:00"
+  },
+  {
    "id": "2f6b7fa61b14",
    "title": "On The Spot Dating Holiday Show",
    "date": "2026-12-18",
@@ -1220,7 +1222,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "301798f07afe",
@@ -1238,7 +1240,7 @@
    "text": "Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-11-25T13:49:53-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "38c9f22d1a36",
@@ -1258,7 +1260,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "ef2f58f3c82a",
@@ -1276,7 +1278,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-15T02:10:08-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "ba286280fb1a",
@@ -1296,7 +1298,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "d1cd503fdbe8",
@@ -1316,7 +1318,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "e80aaba9a36c",
@@ -1352,7 +1354,7 @@
    "text": "Music Alternative Alternative Rock",
    "hint": [],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "217e911cc3dc",
@@ -1395,6 +1397,26 @@
    "last_seen": "2026-12-12T20:40:59-08:00"
   },
   {
+   "id": "f4518810f56d",
+   "title": "Yoga at the beach",
+   "date": "2026-12-19",
+   "time": "09:00",
+   "end_date": null,
+   "venue": "Kate Sessions Memorial Park",
+   "where": "Kate Sessions Memorial Park, San Diego, CA",
+   "url": "https://www.eventbrite.com/e/1331419113409?aff=ebdiglgoogleliveevents",
+   "tags": [
+    "Beach & outdoors"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [
+    "Beach & outdoors"
+   ],
+   "first_seen": "2026-12-15T22:00:09-08:00",
+   "last_seen": "2026-12-15T22:00:09-08:00"
+  },
+  {
    "id": "b9465b31dc46",
    "title": "Adults Only Holiday Scavenger Hunt: The Search For The Missing Elf",
    "date": "2026-12-19",
@@ -1413,6 +1435,26 @@
    ],
    "first_seen": "2026-11-27T13:27:45-08:00",
    "last_seen": "2026-12-15T02:10:08-08:00"
+  },
+  {
+   "id": "a376568773e7",
+   "title": "Beachfront Yoga + Sound Bath",
+   "date": "2026-12-19",
+   "time": "10:00",
+   "end_date": null,
+   "venue": "Saratoga Park",
+   "where": "Saratoga Park, San Diego, CA",
+   "url": "https://www.facebook.com/events/saratoga-park-5134-saratoga-avenue-san-diego-ca-92107-us/beachfront-yoga-sound-bath/1124844396612098/",
+   "tags": [
+    "Beach & outdoors"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [
+    "Beach & outdoors"
+   ],
+   "first_seen": "2026-12-15T22:00:09-08:00",
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "5380c8e2d703",
@@ -1573,7 +1615,7 @@
     "Family & kids"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-12T20:40:59-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "63461906adfc",
@@ -1614,6 +1656,26 @@
    ],
    "first_seen": "2026-12-04T12:59:24-08:00",
    "last_seen": "2026-12-04T12:59:24-08:00"
+  },
+  {
+   "id": "1096864c93c0",
+   "title": "Rose Creek Guided Bird Stroll",
+   "date": "2026-12-19",
+   "time": "14:45",
+   "end_date": null,
+   "venue": "Mission Bay High School",
+   "where": "Mission Bay High School, San Diego, CA",
+   "url": "https://www.instagram.com/p/DUbvTyVkVyi/",
+   "tags": [
+    "Beach & outdoors"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [
+    "Beach & outdoors"
+   ],
+   "first_seen": "2026-12-15T22:00:09-08:00",
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "d8efd7bd4f3e",
@@ -1674,7 +1736,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "c223f2ec91fe",
@@ -1692,7 +1754,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-11T21:58:09-08:00",
-   "last_seen": "2026-12-11T21:58:09-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "f21bd5167f15",
@@ -1733,7 +1795,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "b1a423614589",
@@ -1771,7 +1833,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "469046677327",
@@ -1832,7 +1894,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "ed4471afbe1a",
@@ -1886,7 +1948,7 @@
    "text": "Music Alternative Alternative Rock Music Rock",
    "hint": [],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "fecea2fbb5c1",
@@ -1904,7 +1966,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-13T19:51:49-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "001a0b569463",
@@ -1922,7 +1984,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-13T19:51:49-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "b2a1ef5e7d42",
@@ -1940,7 +2002,27 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-11-24T14:36:05-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
+  },
+  {
+   "id": "e7dc0bc9f1ee",
+   "title": "SDRVC Outdoor Yoga with Susan at the Birdwing",
+   "date": "2026-12-19",
+   "time": null,
+   "end_date": null,
+   "venue": "San Dieguito Lagoon Staging Area",
+   "where": "San Dieguito Lagoon Staging Area, Del Mar, CA",
+   "url": "https://www.mindbodybadass.com/outdoor-yoga-san-diego/",
+   "tags": [
+    "Beach & outdoors"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [
+    "Beach & outdoors"
+   ],
+   "first_seen": "2026-12-15T22:00:09-08:00",
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "cb1f08a0ada6",
@@ -1960,7 +2042,7 @@
     "Beach & outdoors"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "0aec9058b4dd",
@@ -1982,6 +2064,26 @@
    ],
    "first_seen": "2026-11-25T13:49:53-08:00",
    "last_seen": "2026-11-25T13:49:53-08:00"
+  },
+  {
+   "id": "1f634a6d5f25",
+   "title": "Bird Drawing Workshop with Art FORM",
+   "date": "2026-12-20",
+   "time": "08:00",
+   "end_date": null,
+   "venue": "Grant Park",
+   "where": "Grant Park, San Diego, CA",
+   "url": "https://sandiegoriver.org/event/bird-walk-at-grant-park-5/",
+   "tags": [
+    "Beach & outdoors"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [
+    "Beach & outdoors"
+   ],
+   "first_seen": "2026-12-15T22:00:09-08:00",
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "49f229ebcd8d",
@@ -2017,7 +2119,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-11T21:58:09-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "487a66ca3d08",
@@ -2075,7 +2177,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "59faa7a83fe5",
@@ -2093,7 +2195,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "639b66c6197c",
@@ -2149,7 +2251,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-15T02:10:08-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "9e6569096ad3",
@@ -2215,7 +2317,7 @@
    "end_date": null,
    "venue": "Art Scene West",
    "where": "Art Scene West, San Diego, CA",
-   "url": "https://www.eventbrite.com/e/2003474685717?aff=ebdiglgoogleliveevents",
+   "url": "https://www.artscenewest.com/painting-events-san-diego/p/art-studio-painting-class",
    "tags": [
     "Around town"
    ],
@@ -2223,7 +2325,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "4b24abe222dc",
@@ -2241,7 +2343,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-15T02:10:08-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "234fb619bb45",
@@ -2282,7 +2384,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "35e843cae5eb",
@@ -2300,7 +2402,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-15T02:10:08-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "29aa54450142",
@@ -2320,7 +2422,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-30T18:36:59-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "37d54c1b24a2",
@@ -2356,7 +2458,7 @@
    "text": "Music Rock Jazz-Rock Music Alternative Indie Rock Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-11-30T18:36:59-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "a30863fc679b",
@@ -2374,7 +2476,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-11T21:58:09-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "34840eec771b",
@@ -2412,7 +2514,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "0b38190d12f1",
@@ -2547,7 +2649,7 @@
    "text": "Music Folk Americana Music Alternative Music Alternative",
    "hint": [],
    "first_seen": "2026-12-02T02:59:20-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "b84013a325fe",
@@ -2588,7 +2690,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-02T02:59:20-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "8acbaa71f04b",
@@ -2608,7 +2710,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-02T02:59:20-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "1f4a54fbd7b5",
@@ -2626,7 +2728,7 @@
    "text": "Music Alternative Alternative Rock",
    "hint": [],
    "first_seen": "2026-12-02T02:59:20-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "ecaa2dfb8ced",
@@ -2666,7 +2768,7 @@
     "Beach & outdoors"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "0ae56be33ac8",
@@ -2687,7 +2789,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-03T07:08:39-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "347a176c317f",
@@ -2707,7 +2809,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-03T07:08:39-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "7dfbee511ebb",
@@ -2728,7 +2830,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-04T12:59:24-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "1f8f3d724654",
@@ -2769,7 +2871,7 @@
     "Beach & outdoors"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "bcee340f2d47",
@@ -2789,7 +2891,7 @@
     "Beach & outdoors"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "85bb0fead742",
@@ -2850,7 +2952,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-06T12:43:35-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "ef7273789aad",
@@ -2870,7 +2972,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "cd75351368c1",
@@ -2944,7 +3046,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-13T19:51:49-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "95f2806093dd",
@@ -2965,7 +3067,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-06T12:43:35-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "3f98c1cc2dd1",
@@ -2983,7 +3085,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "f8b26fcf9c9e",
@@ -3060,7 +3162,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "5dcc84582c7e",
@@ -3101,7 +3203,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "2c4173b76f3d",
@@ -3142,7 +3244,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "b34ee44253a4",
@@ -3162,7 +3264,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "8286671290f9",
@@ -3185,6 +3287,24 @@
    "last_seen": "2026-12-05T12:41:40-08:00"
   },
   {
+   "id": "fb76719c3934",
+   "title": "Little Italy Mercato",
+   "date": "2026-12-30",
+   "time": "01:30",
+   "end_date": null,
+   "venue": "Little Italy Mercato Farmers' Market",
+   "where": "Little Italy Mercato Farmers' Market, San Diego, CA",
+   "url": "https://www.yelp.com/events/san-diego-little-italy-mercato-70",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-15T22:00:09-08:00",
+   "last_seen": "2026-12-15T22:00:09-08:00"
+  },
+  {
    "id": "f14f990ce652",
    "title": "How the Grinch Stole Christmas (Touring)",
    "date": "2026-12-30",
@@ -3203,7 +3323,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "6c69360b5dbb",
@@ -3223,7 +3343,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "105627e2ddf6",
@@ -3241,7 +3361,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "03a65e88877d",
@@ -3282,7 +3402,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-10T21:58:36-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "388049221abc",
@@ -3322,7 +3442,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-10T21:58:36-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "129837c44f44",
@@ -3382,7 +3502,7 @@
     "Beach & outdoors"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-09T19:20:36-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "fe04e695774c",
@@ -3402,7 +3522,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-11T21:58:09-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "51878ff8891f",
@@ -3444,6 +3564,26 @@
    "last_seen": "2026-11-25T13:49:53-08:00"
   },
   {
+   "id": "7f271f2976cc",
+   "title": "Beach Yoga",
+   "date": "2027-01-02",
+   "time": "09:00",
+   "end_date": null,
+   "venue": "Cuvier Park",
+   "where": "Cuvier Park, San Diego, CA",
+   "url": null,
+   "tags": [
+    "Beach & outdoors"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [
+    "Beach & outdoors"
+   ],
+   "first_seen": "2026-12-15T22:00:09-08:00",
+   "last_seen": "2026-12-15T22:00:09-08:00"
+  },
+  {
    "id": "509e22c98ae7",
    "title": "Botanical Wonderland",
    "date": "2027-01-02",
@@ -3479,7 +3619,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "2e2dd7a877c6",
@@ -3497,7 +3637,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "cbfeffb4c522",
@@ -3517,7 +3657,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "b69b8fb48d30",
@@ -3611,7 +3751,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-13T19:51:49-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "aa198aeef958",
@@ -3629,7 +3769,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-11-27T13:27:45-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "2f7902b8e58a",
@@ -3730,6 +3870,26 @@
    ],
    "first_seen": "2026-11-24T14:36:05-08:00",
    "last_seen": "2026-11-24T14:36:05-08:00"
+  },
+  {
+   "id": "948a5f3f6946",
+   "title": "Music of Nature",
+   "date": "2027-01-09",
+   "time": "12:00",
+   "end_date": null,
+   "venue": "San Dieguito County Park",
+   "where": "San Dieguito County Park, Del Mar, CA",
+   "url": null,
+   "tags": [
+    "Beach & outdoors"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [
+    "Beach & outdoors"
+   ],
+   "first_seen": "2026-12-15T22:00:09-08:00",
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "7d2cc6d36556",
@@ -3883,7 +4043,7 @@
     "YMCA"
    ],
    "first_seen": "2026-12-02T02:59:20-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "2acc78e9abb5",
@@ -3945,6 +4105,27 @@
    ],
    "first_seen": "2026-12-11T21:58:09-08:00",
    "last_seen": "2026-12-11T21:58:09-08:00"
+  },
+  {
+   "id": "03f0c5e5e200",
+   "title": "Family Discovery Walk - Sensing Nature",
+   "date": "2027-01-16",
+   "time": "13:00",
+   "end_date": null,
+   "venue": "Kumeyaay Lake Campground",
+   "where": "Kumeyaay Lake Campground, San Diego, CA",
+   "url": null,
+   "tags": [
+    "Family & kids",
+    "Beach & outdoors"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [
+    "Beach & outdoors"
+   ],
+   "first_seen": "2026-12-15T22:00:09-08:00",
+   "last_seen": "2026-12-15T22:00:09-08:00"
   },
   {
    "id": "29539bbe2627",
@@ -4125,10 +4306,6 @@
   "made": "2026-12-15T02:10:08-08:00",
   "summary": "The week is packed with holiday-season standouts, from The Grinch at the Old Globe to Jungle Bells-era Balboa Park programming and punk and alternative-rock shows. Saturday looks best, stacking a Polar Express family morning at the Model Railroad Museum with Gulls hockey that evening. Sunday's early Cars & Coffee adds a classic car-meet finale.",
   "picks": [
-   {
-    "id": "bc076728f817",
-    "why": "The Old Globe's holiday staging of Dr. Seuss's Grinch in Balboa Park, a Tuesday-evening seasonal theatre outing with music and costumes made for families."
-   },
    {
     "id": "2299eb5ab688",
     "why": "Wednesday-evening trivia at Novo Brazil Brewing pairs a pub-quiz night with brewery drinks and a lively competitive atmosphere."
