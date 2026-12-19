@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T09:45:31-08:00",
- "checked": "2026-12-18T09:45:31-08:00",
+ "updated": "2026-12-19T09:11:40-08:00",
+ "checked": "2026-12-19T09:11:40-08:00",
  "timezone": "America/Los_Angeles",
  "categories": [
   "Family & kids",
@@ -21,15 +21,15 @@
  "status": {
   "google": {
    "ok": true,
-   "category": "Family & kids + Local sports",
+   "category": "Car shows + Live music",
    "searches_used": 3,
-   "found": 19,
-   "searches_left_before": 163
+   "found": 23,
+   "searches_left_before": 250
   },
   "ticketmaster": {
    "ok": true,
-   "found": 83,
-   "dropped_no_interest": 83
+   "found": 80,
+   "dropped_no_interest": 79
   },
   "padres": {
    "ok": true,
@@ -37,13 +37,13 @@
   },
   "ymca": {
    "ok": true,
-   "found": 2,
+   "found": 1,
    "calendar": null,
    "ryan_news": {
     "posts": 5,
     "events": 0
    },
-   "pool": 2,
+   "pool": 1,
    "errors": [
     "Y events calendar: HTTP 403 from https://www.ymcasd.org/?post_type=tribe_events&ical=1&eventDisplay=list"
    ],
@@ -56,493 +56,6 @@
   }
  },
  "events": [
-  {
-   "id": "d1151d2e3400",
-   "title": "Ryan YMCA pool closed",
-   "date": "2026-12-14",
-   "time": null,
-   "end_date": "2026-12-18",
-   "venue": "Ryan Family YMCA",
-   "where": "Ryan Family YMCA, San Diego, CA",
-   "url": "https://tabasco-create.github.io/swim-calendar/#pool",
-   "tags": [
-    "YMCA"
-   ],
-   "source": "YMCA",
-   "text": "Due to annual cleaning and maintenance, the pool and aquatics facility at Ryan Family YMCA will be closed from Monday, December 14 through Friday December 18, 2026. Due to annual cleaning and maintenance, the pool and aquatics facility at Ryan Family YMCA will be closed from Monday, December 14 through Friday December 18, 2026. Due to annual cleaning and maintenance, the pool and aquatics facility",
-   "hint": [
-    "YMCA"
-   ],
-   "first_seen": "2026-11-15T20:37:15-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
-  },
-  {
-   "id": "58a08115f8c6",
-   "title": "StartupSD Last Fridays Co-Working Day",
-   "date": "2026-12-18",
-   "time": "08:00",
-   "end_date": null,
-   "venue": "Downtown Works - Coworking Office Space San Diego",
-   "where": "Downtown Works - Coworking Office Space San Diego, San Diego, CA",
-   "url": "https://startupsd.org/event/startupsd-last-fridays-co-working-day-presented-by-downtown-works-19/",
-   "tags": [
-    "Tech meetups"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Tech meetups"
-   ],
-   "first_seen": "2026-12-17T09:57:38-08:00",
-   "last_seen": "2026-12-17T09:57:38-08:00"
-  },
-  {
-   "id": "d9eb86c354f0",
-   "title": "Beach Yoga Experience",
-   "date": "2026-12-18",
-   "time": "09:00",
-   "end_date": null,
-   "venue": "La Jolla Shores Park",
-   "where": "La Jolla Shores Park, San Diego, CA",
-   "url": "https://www.yelp.com/events/san-diego-san-diego-beach-yoga-experience-97",
-   "tags": [
-    "Beach & outdoors"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Beach & outdoors"
-   ],
-   "first_seen": "2026-12-15T22:00:09-08:00",
-   "last_seen": "2026-12-15T22:00:09-08:00"
-  },
-  {
-   "id": "5456d8d97097",
-   "title": "San Diego Tech Mixer and Social (Tech / AI / Data / IT)",
-   "date": "2026-12-18",
-   "time": "09:30",
-   "end_date": null,
-   "venue": "Union Kitchen and Tap Gaslamp",
-   "where": "Union Kitchen and Tap Gaslamp, San Diego, CA",
-   "url": "https://www.yelp.com/events/san-diego-san-diego-tech-mixer-and-social-tech-ai-data-it-8",
-   "tags": [
-    "Tech meetups"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Tech meetups"
-   ],
-   "first_seen": "2026-12-17T09:57:38-08:00",
-   "last_seen": "2026-12-17T09:57:38-08:00"
-  },
-  {
-   "id": "d00b4ef1b946",
-   "title": "Google Apps for Everyone",
-   "date": "2026-12-18",
-   "time": "10:00",
-   "end_date": null,
-   "venue": "Otay Mesa-Nestor Branch Library",
-   "where": "Otay Mesa-Nestor Branch Library, San Diego, CA",
-   "url": "https://www.yelp.com/events/san-diego-google-apps-for-everyone-3",
-   "tags": [
-    "Tech meetups"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Tech meetups"
-   ],
-   "first_seen": "2026-12-05T12:41:40-08:00",
-   "last_seen": "2026-12-17T09:57:38-08:00"
-  },
-  {
-   "id": "fba4d4aefa6a",
-   "title": "Plant Day and Orchid Odyssey",
-   "date": "2026-12-18",
-   "time": "10:00",
-   "end_date": null,
-   "venue": "San Diego Zoo",
-   "where": "San Diego Zoo, San Diego, CA",
-   "url": "https://zoo.sandiegozoo.org/activities/botanical-tours",
-   "tags": [
-    "Balboa Park"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Balboa Park"
-   ],
-   "first_seen": "2026-11-27T13:27:45-08:00",
-   "last_seen": "2026-11-27T13:27:45-08:00"
-  },
-  {
-   "id": "a49b2b7c3109",
-   "title": "Children’s Storytime",
-   "date": "2026-12-18",
-   "time": "10:30",
-   "end_date": null,
-   "venue": "Athenaeum Music & Arts Library",
-   "where": "Athenaeum Music & Arts Library, San Diego, CA",
-   "url": "https://www.yelp.com/events/san-diego-children-s-storytime-165",
-   "tags": [
-    "Family & kids"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Family & kids"
-   ],
-   "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-12T20:40:59-08:00"
-  },
-  {
-   "id": "4efaaf45a2d9",
-   "title": "Jungle Bells",
-   "date": "2026-12-18",
-   "time": "12:00",
-   "end_date": null,
-   "venue": "San Diego Zoo",
-   "where": "San Diego Zoo, San Diego, CA",
-   "url": "https://www.facebook.com/events/2920-zoo-dr-san-diego-ca-united-states-california-92101/san-diego-zoo-jungle-bells/1164268029419753/",
-   "tags": [
-    "Balboa Park"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Balboa Park"
-   ],
-   "first_seen": "2026-12-15T02:10:08-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
-  },
-  {
-   "id": "abebd3da90c6",
-   "title": "Ocean Connectors Birding & Brews: Happy Hour Edition",
-   "date": "2026-12-18",
-   "time": "15:00",
-   "end_date": null,
-   "venue": "Novo Brazil Brewing - Imperial Beach",
-   "where": "Novo Brazil Brewing - Imperial Beach, Imperial Beach, CA",
-   "url": "https://www.sandiegoreader.com/events/2026/dec/18/ocean-connectors-birding-brews-happ-219d8b78/?et=368587",
-   "tags": [
-    "Beach & outdoors"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Beach & outdoors"
-   ],
-   "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-15T22:00:09-08:00"
-  },
-  {
-   "id": "95cd5a3de47e",
-   "title": "Berry Good Foods: Cooking Class",
-   "date": "2026-12-18",
-   "time": "16:00",
-   "end_date": null,
-   "venue": "WorldBeat Cultural Center",
-   "where": "WorldBeat Cultural Center, San Diego, CA",
-   "url": null,
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-15T02:10:08-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
-  },
-  {
-   "id": "9bf2a618b91c",
-   "title": "Intro to Computer Aided Design (CAD)",
-   "date": "2026-12-18",
-   "time": "16:00",
-   "end_date": null,
-   "venue": "San Diego Public Library - Pacific Highlands Ranch",
-   "where": "San Diego Public Library - Pacific Highlands Ranch, San Diego, CA",
-   "url": "https://www.facebook.com/pacifichighlandsranchlibrary/posts/tomorrow-join-us-for-chess-club-from-330-5pm-and-intro-to-computer-aided-design/1003846832686976/",
-   "tags": [
-    "Tech meetups"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Tech meetups"
-   ],
-   "first_seen": "2026-12-11T21:58:09-08:00",
-   "last_seen": "2026-12-17T09:57:38-08:00"
-  },
-  {
-   "id": "aefffdbe70a7",
-   "title": "STEAM Discovery Hour",
-   "date": "2026-12-18",
-   "time": "16:00",
-   "end_date": null,
-   "venue": "College-Rolando Branch Library",
-   "where": "College-Rolando Branch Library, San Diego, CA",
-   "url": "https://sandiego.events.mylibrary.digital/event?id=314862",
-   "tags": [
-    "Tech meetups"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Tech meetups"
-   ],
-   "first_seen": "2026-12-05T12:41:40-08:00",
-   "last_seen": "2026-12-05T12:41:40-08:00"
-  },
-  {
-   "id": "b1a31d0dc05b",
-   "title": "Jungle Bells Guide",
-   "date": "2026-12-18",
-   "time": "16:30",
-   "end_date": null,
-   "venue": "San Diego Zoo",
-   "where": "San Diego Zoo, San Diego, CA",
-   "url": null,
-   "tags": [
-    "Balboa Park"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Balboa Park"
-   ],
-   "first_seen": "2026-12-03T07:08:39-08:00",
-   "last_seen": "2026-12-03T07:08:39-08:00"
-  },
-  {
-   "id": "827e9b2a7af8",
-   "title": "Holiday Activity - Kids Night Out",
-   "date": "2026-12-18",
-   "time": "17:00",
-   "end_date": null,
-   "venue": "Egger-South Bay Park",
-   "where": "Egger-South Bay Park, San Diego, CA",
-   "url": "https://www.nycgovparks.org/highlights/festivals/parents-night-out",
-   "tags": [
-    "Family & kids"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Family & kids"
-   ],
-   "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-12T20:40:59-08:00"
-  },
-  {
-   "id": "55fad6bbcca4",
-   "title": "How the Grinch Stole Christmas (Touring)",
-   "date": "2026-12-18",
-   "time": "17:00",
-   "end_date": null,
-   "venue": "Old Globe Theatre",
-   "where": "Old Globe Theatre, San Diego",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvwfx",
-   "tags": [
-    "Balboa Park",
-    "Arts & museums"
-   ],
-   "source": "Ticketmaster",
-   "text": "Arts & Theatre Theatre Musical",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
-  },
-  {
-   "id": "ba64fe8fad92",
-   "title": "Nat at Night",
-   "date": "2026-12-18",
-   "time": "17:00",
-   "end_date": null,
-   "venue": "San Diego Natural History Museum",
-   "where": "San Diego Natural History Museum, San Diego, CA",
-   "url": null,
-   "tags": [
-    "Balboa Park"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Balboa Park"
-   ],
-   "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-12-15T02:10:08-08:00"
-  },
-  {
-   "id": "8e650d40e11c",
-   "title": "Pub Event: Two Scientists Walk into a Bar",
-   "date": "2026-12-18",
-   "time": "17:00",
-   "end_date": null,
-   "venue": "Barley & Sword Brewing Company",
-   "where": "Barley & Sword Brewing Company, San Diego, CA",
-   "url": "https://barleyandswordbrewingcompany.squarespace.com/events/pub-event-two-scientists-walk-into-a-bar-1",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-15T22:00:09-08:00",
-   "last_seen": "2026-12-16T13:14:11-08:00"
-  },
-  {
-   "id": "2f6b7fa61b14",
-   "title": "On The Spot Dating Holiday Show",
-   "date": "2026-12-18",
-   "time": "18:30",
-   "end_date": null,
-   "venue": "Hilton San Diego Gaslamp Quarter",
-   "where": "Hilton San Diego Gaslamp Quarter, San Diego, CA",
-   "url": "https://www.eventbrite.com/e/2005244017837?aff=ebdiglgoogleliveevents",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-16T13:14:11-08:00"
-  },
-  {
-   "id": "301798f07afe",
-   "title": "The Vandals",
-   "date": "2026-12-18",
-   "time": "18:30",
-   "end_date": null,
-   "venue": "The Observatory North Park",
-   "where": "The Observatory North Park, San Diego",
-   "url": "https://www.ticketmaster.com/the-vandals-san-diego-california-12-18-2026/event/0B006542ABCE66DA",
-   "tags": [
-    "Live music"
-   ],
-   "source": "Ticketmaster",
-   "text": "Music Rock Alternative Rock",
-   "hint": [],
-   "first_seen": "2026-11-25T13:49:53-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
-  },
-  {
-   "id": "38c9f22d1a36",
-   "title": "Matt McCusker: The Healing Frequency Tour",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "end_date": null,
-   "venue": "Balboa Theatre",
-   "where": "Balboa Theatre, San Diego",
-   "url": "https://www.ticketmaster.com/matt-mccusker-the-healing-frequency-tour-san-diego-california-12-18-2026/event/0A0064CFBF758BB3",
-   "tags": [
-    "Arts & museums"
-   ],
-   "source": "Ticketmaster",
-   "text": "Arts & Theatre Comedy Comedy",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
-  },
-  {
-   "id": "ef2f58f3c82a",
-   "title": "Snow in San Diego",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "end_date": null,
-   "venue": "The Guild Hotel, San Diego Downtown, a Tribute Portfolio Hotel",
-   "where": "The Guild Hotel, San Diego Downtown, a Tribute Portfolio Hotel, San Diego, CA",
-   "url": "https://ma.to/event/snow-in-san-diego-at-the-guild-18-dec-2026",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-15T02:10:08-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
-  },
-  {
-   "id": "ba286280fb1a",
-   "title": "Anthony Jeselnik: Wrath of Man",
-   "date": "2026-12-18",
-   "time": "19:30",
-   "end_date": null,
-   "venue": "Jacobs Music Center",
-   "where": "Jacobs Music Center, San Diego",
-   "url": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-san-diego-california-12-18-2026/event/0A0064F6018DE04B",
-   "tags": [
-    "Arts & museums"
-   ],
-   "source": "Ticketmaster",
-   "text": "Arts & Theatre Comedy Comedy",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
-  },
-  {
-   "id": "d1cd503fdbe8",
-   "title": "Golden State Ballet Presents The Nutcracker",
-   "date": "2026-12-18",
-   "time": "19:30",
-   "end_date": null,
-   "venue": "San Diego Civic Theatre",
-   "where": "San Diego Civic Theatre, San Diego",
-   "url": "https://www.ticketmaster.com/golden-state-ballet-presents-the-nutcracker-san-diego-california-12-18-2026/event/0A0064B6BEA5A3B8",
-   "tags": [
-    "Arts & museums"
-   ],
-   "source": "Ticketmaster",
-   "text": "Arts & Theatre Dance Dance",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
-  },
-  {
-   "id": "e80aaba9a36c",
-   "title": "Ziggy Shuffledust and The Spiders From Mars",
-   "date": "2026-12-18",
-   "time": "20:30",
-   "end_date": null,
-   "venue": "Casbah",
-   "where": "Casbah, San Diego, CA",
-   "url": null,
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-11-25T13:49:53-08:00",
-   "last_seen": "2026-12-07T18:18:14-08:00"
-  },
-  {
-   "id": "11873b2c24e7",
-   "title": "Gin Blossoms",
-   "date": "2026-12-18",
-   "time": "21:00",
-   "end_date": null,
-   "venue": "Belly Up Tavern",
-   "where": "Belly Up Tavern, Solana Beach",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ7FJ",
-   "tags": [
-    "Live music"
-   ],
-   "source": "Ticketmaster",
-   "text": "Music Alternative Alternative Rock",
-   "hint": [],
-   "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
-  },
   {
    "id": "1ef9cf32b8a8",
    "title": "Community Dive",
@@ -837,7 +350,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-13T19:51:49-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "63461906adfc",
@@ -935,7 +448,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-17T09:57:38-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "beb56cd6ea9d",
@@ -976,7 +489,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "c223f2ec91fe",
@@ -1035,7 +548,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-28T12:20:01-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "b1a423614589",
@@ -1073,7 +586,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "469046677327",
@@ -1134,7 +647,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "ed4471afbe1a",
@@ -1206,7 +719,7 @@
    "text": "Music Alternative Alternative Rock Music Rock",
    "hint": [],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "07645814d4ec",
@@ -1224,7 +737,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-17T09:57:38-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "71e4e738fcfe",
@@ -1263,7 +776,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-13T19:51:49-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "f66b8dad2c0e",
@@ -1281,7 +794,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-17T09:57:38-08:00",
-   "last_seen": "2026-12-17T09:57:38-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "001a0b569463",
@@ -1416,6 +929,24 @@
    "last_seen": "2026-12-16T13:14:11-08:00"
   },
   {
+   "id": "e7df1a8cf59d",
+   "title": "Random Acts of Kindness Spree in San Diego",
+   "date": "2026-12-20",
+   "time": "11:00",
+   "end_date": null,
+   "venue": "Waterfront Park",
+   "where": "Waterfront Park, San Diego, CA",
+   "url": null,
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-19T09:11:40-08:00",
+   "last_seen": "2026-12-19T09:11:40-08:00"
+  },
+  {
    "id": "b4738abf9cb1",
    "title": "Holiday Sourdough Workshop",
    "date": "2026-12-20",
@@ -1431,7 +962,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-11T21:58:09-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "487a66ca3d08",
@@ -1454,6 +985,24 @@
    "last_seen": "2026-12-09T19:20:36-08:00"
   },
   {
+   "id": "35d6ce475152",
+   "title": "Posada del Tianguis",
+   "date": "2026-12-20",
+   "time": "12:00",
+   "end_date": null,
+   "venue": "Centro Cultural de la Raza",
+   "where": "Centro Cultural de la Raza, San Diego, CA",
+   "url": "https://metrowest-events.vercel.app/sandiego/san-diego/centro-cultural-de-la-raza/tianguis-de-la-raza-2026-12-20",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-15T02:10:08-08:00",
+   "last_seen": "2026-12-19T09:11:40-08:00"
+  },
+  {
    "id": "e918febd2922",
    "title": "The Nutcracker - San Diego's Favorite Holiday Tradition",
    "date": "2026-12-20",
@@ -1471,7 +1020,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "639b66c6197c",
@@ -1548,24 +1097,6 @@
    "last_seen": "2026-12-15T02:10:08-08:00"
   },
   {
-   "id": "35d6ce475152",
-   "title": "Posada del Tianguis",
-   "date": "2026-12-20",
-   "time": "14:00",
-   "end_date": null,
-   "venue": "Centro Cultural de la Raza",
-   "where": "Centro Cultural de la Raza, San Diego, CA",
-   "url": "https://www.instagram.com/centrocultural/",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-15T02:10:08-08:00",
-   "last_seen": "2026-12-17T09:57:38-08:00"
-  },
-  {
    "id": "5426811c93f8",
    "title": "Spreckels Organ Society Concerts",
    "date": "2026-12-20",
@@ -1619,7 +1150,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-18T09:45:31-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "4b24abe222dc",
@@ -1640,6 +1171,24 @@
    "last_seen": "2026-12-18T09:45:31-08:00"
   },
   {
+   "id": "2102071171d1",
+   "title": "Boats N' Lights",
+   "date": "2026-12-20",
+   "time": "17:00",
+   "end_date": null,
+   "venue": "Mike Hess Brewing - Seaport Village",
+   "where": "Mike Hess Brewing - Seaport Village, San Diego, CA",
+   "url": "https://www.facebook.com/events/mike-hess-brewing-seaport-village-879-west-harbor-drive-san-diego-ca-92101-us/boats-n-lights-2026/2305973316854162/",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-19T09:11:40-08:00",
+   "last_seen": "2026-12-19T09:11:40-08:00"
+  },
+  {
    "id": "af3748680ac4",
    "title": "How the Grinch Stole Christmas",
    "date": "2026-12-20",
@@ -1658,7 +1207,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-29T12:41:35-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "35e843cae5eb",
@@ -1679,6 +1228,24 @@
    "last_seen": "2026-12-17T09:57:38-08:00"
   },
   {
+   "id": "ceed0429f713",
+   "title": "San Diego Bay Parade of Lights 2026: Holiday Yacht Party",
+   "date": "2026-12-20",
+   "time": "17:00",
+   "end_date": null,
+   "venue": "Point Loma Sportfishing",
+   "where": "Point Loma Sportfishing, San Diego, CA",
+   "url": "https://www.eventbrite.com/e/2006888516577?aff=ebdiglgoogleliveevents",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-19T09:11:40-08:00",
+   "last_seen": "2026-12-19T09:11:40-08:00"
+  },
+  {
    "id": "29aa54450142",
    "title": "Golden State Ballet Presents The Nutcracker",
    "date": "2026-12-20",
@@ -1696,7 +1263,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-30T18:36:59-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "37d54c1b24a2",
@@ -1732,7 +1299,7 @@
    "text": "Music Rock Jazz-Rock Music Alternative Indie Rock Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-11-30T18:36:59-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "ae8df99754e8",
@@ -1750,7 +1317,25 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-17T09:57:38-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
+  },
+  {
+   "id": "21a9f99f65a0",
+   "title": "Pokémon Terrarium Workshop : Build Your Own Mini Pokémon World | San Diego",
+   "date": "2026-12-20",
+   "time": "19:00",
+   "end_date": null,
+   "venue": "Caffè Calabria",
+   "where": "Caffè Calabria, San Diego, CA",
+   "url": "https://www.eventbrite.com/e/2004454331865?aff=ebdiglgoogleliveevents",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-19T09:11:40-08:00",
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "59faa7a83fe5",
@@ -1789,6 +1374,24 @@
    "last_seen": "2026-12-16T13:14:11-08:00"
   },
   {
+   "id": "7fa42b272d4b",
+   "title": "San Diego Bay Parade of Lights",
+   "date": "2026-12-20",
+   "time": null,
+   "end_date": null,
+   "venue": "Blue Wave Bar & Grill",
+   "where": "Blue Wave Bar & Grill, San Diego, CA",
+   "url": "https://www.portofsandiego.org/press-releases/general-press-releases/san-diego-bay-parade-lights-ready-dazzle-spectators-54th-year",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-19T09:11:40-08:00",
+   "last_seen": "2026-12-19T09:11:40-08:00"
+  },
+  {
    "id": "33a08c0971a9",
    "title": "San Sebastian 9-Course Pintxos Crawl",
    "date": "2026-12-20",
@@ -1804,7 +1407,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "0b38190d12f1",
@@ -1939,7 +1542,7 @@
    "text": "Music Folk Americana Music Alternative Music Alternative",
    "hint": [],
    "first_seen": "2026-12-02T02:59:20-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "9456931ae467",
@@ -2018,7 +1621,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-02T02:59:20-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "8acbaa71f04b",
@@ -2038,7 +1641,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-02T02:59:20-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "1f4a54fbd7b5",
@@ -2056,7 +1659,7 @@
    "text": "Music Alternative Alternative Rock",
    "hint": [],
    "first_seen": "2026-12-02T02:59:20-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "ecaa2dfb8ced",
@@ -2096,7 +1699,7 @@
     "Beach & outdoors"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "0ae56be33ac8",
@@ -2117,7 +1720,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-03T07:08:39-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "347a176c317f",
@@ -2137,7 +1740,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-03T07:08:39-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "7dfbee511ebb",
@@ -2158,7 +1761,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-04T12:59:24-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "1f8f3d724654",
@@ -2217,7 +1820,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-18T09:45:31-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "8821d49b23a4",
@@ -2232,12 +1835,12 @@
     "YMCA"
    ],
    "source": "YMCA",
-   "text": "Christmas Eve | Thursday, Dec. 24 All branches will close at 1:00pm (opening hours remain the same) Christmas Day | Friday, Dec. 25 All branches closed. New Years Eve | Thursday, Dec. 31 All branches will close at 1:00pm (opening hours remain the same). New Years Day | Friday, Jan. 1 All branches wi",
+   "text": "Thursday, Dec. 24: All branches will close at 1:00pm (opening hours remain the same) Friday, Dec. 25: All branches closed. Thursday, Dec. 31: All branches will close at 1:00pm (opening hours remain the same). Friday, Jan. 1: All branches will have limited operating hours from 7:00am-1:00pm. Christmas Eve | Thursday, Dec. 24 All branches will close at 1:00pm (opening hours remain the same) Christma",
    "hint": [
     "YMCA"
    ],
    "first_seen": "2026-12-18T09:45:31-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "bcee340f2d47",
@@ -2275,7 +1878,25 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-17T09:57:38-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
+  },
+  {
+   "id": "b6865bfe65d8",
+   "title": "Snow in San Diego",
+   "date": "2026-12-25",
+   "time": "19:00",
+   "end_date": null,
+   "venue": "The Guild Hotel, San Diego Downtown, a Tribute Portfolio Hotel",
+   "where": "The Guild Hotel, San Diego Downtown, a Tribute Portfolio Hotel, San Diego, CA",
+   "url": "https://ma.to/event/snow-in-san-diego-at-the-guild-25-dec-2026",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-19T09:11:40-08:00",
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "85bb0fead742",
@@ -2294,6 +1915,24 @@
    "hint": [],
    "first_seen": "2026-12-15T02:10:08-08:00",
    "last_seen": "2026-12-15T02:10:08-08:00"
+  },
+  {
+   "id": "6b9171858831",
+   "title": "Community Dive",
+   "date": "2026-12-26",
+   "time": "09:00",
+   "end_date": null,
+   "venue": "Kellogg Park",
+   "where": "Kellogg Park, San Diego, CA",
+   "url": "https://www.focus-freedive.com/event-details/saturday-community-dive-2026-12-26-09-00",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-19T09:11:40-08:00",
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "6d841cc0c354",
@@ -2338,6 +1977,24 @@
    "last_seen": "2026-12-17T09:57:38-08:00"
   },
   {
+   "id": "2859d91ee7b2",
+   "title": "Painting Party with Art Scene West",
+   "date": "2026-12-26",
+   "time": "16:00",
+   "end_date": null,
+   "venue": "Art Scene West",
+   "where": "Art Scene West, San Diego, CA",
+   "url": "https://www.facebook.com/events/art-scene-west-803-west-harbor-drive-san-diego-ca-92101-us/painting-party-with-art-scene-west/1791273525422142/",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-19T09:11:40-08:00",
+   "last_seen": "2026-12-19T09:11:40-08:00"
+  },
+  {
    "id": "eaaf249058f1",
    "title": "How the Grinch Stole Christmas (Touring)",
    "date": "2026-12-26",
@@ -2356,7 +2013,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-06T12:43:35-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "ef7273789aad",
@@ -2376,7 +2033,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "cd75351368c1",
@@ -2433,7 +2090,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-06T12:43:35-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "3f98c1cc2dd1",
@@ -2451,7 +2108,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "f8b26fcf9c9e",
@@ -2528,7 +2185,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "5dcc84582c7e",
@@ -2569,7 +2226,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "a5a8164e2e1a",
@@ -2589,7 +2246,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "b34ee44253a4",
@@ -2609,7 +2266,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "8286671290f9",
@@ -2688,7 +2345,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "6c69360b5dbb",
@@ -2708,7 +2365,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "105627e2ddf6",
@@ -2726,7 +2383,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "03a65e88877d",
@@ -2767,7 +2424,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-10T21:58:36-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "0fef778dc2ac",
@@ -2787,7 +2444,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-10T21:58:36-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "efbb29a63fd1",
@@ -2865,7 +2522,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-11T21:58:09-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "51878ff8891f",
@@ -2962,7 +2619,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "2e2dd7a877c6",
@@ -3000,7 +2657,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "b69b8fb48d30",
@@ -3076,7 +2733,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-13T19:51:49-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "aa198aeef958",
@@ -3213,7 +2870,7 @@
    "text": "Music Alternative Indie Rock Music Alternative Alternative",
    "hint": [],
    "first_seen": "2026-12-17T09:57:38-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "1f79937deee2",
@@ -3232,6 +2889,80 @@
    "hint": [],
    "first_seen": "2026-12-16T13:14:11-08:00",
    "last_seen": "2026-12-16T13:14:11-08:00"
+  },
+  {
+   "id": "54d80c6aa006",
+   "title": "In the End - Linkin Park Experience",
+   "date": "2027-01-08",
+   "time": "19:00",
+   "end_date": null,
+   "venue": "House of Blues San Diego",
+   "where": "House of Blues San Diego, San Diego",
+   "url": "https://www.ticketmaster.com/in-the-end-linkin-park-experience-san-diego-california-01-08-2027/event/0A0065667BC052B7",
+   "tags": [
+    "Live music"
+   ],
+   "source": "Ticketmaster",
+   "text": "Music Rock Alternative Rock",
+   "hint": [],
+   "first_seen": "2026-12-19T09:11:40-08:00",
+   "last_seen": "2026-12-19T09:11:40-08:00"
+  },
+  {
+   "id": "5b30d7176bb3",
+   "title": "NURSE JOHN: AGAINST MEDICAL ADVICE: READMITTED",
+   "date": "2027-01-08",
+   "time": "19:00",
+   "end_date": null,
+   "venue": "San Diego Civic Theatre",
+   "where": "San Diego Civic Theatre, San Diego",
+   "url": "https://www.ticketmaster.com/nurse-john-against-medical-advice-readmitted-san-diego-california-01-08-2027/event/0A006562C6036EA4",
+   "tags": [
+    "Arts & museums"
+   ],
+   "source": "Ticketmaster",
+   "text": "Arts & Theatre Comedy Comedy",
+   "hint": [
+    "Arts & museums"
+   ],
+   "first_seen": "2026-12-19T09:11:40-08:00",
+   "last_seen": "2026-12-19T09:11:40-08:00"
+  },
+  {
+   "id": "6c5a0c775057",
+   "title": "San Diego Gulls vs. Springfield Thunderbirds",
+   "date": "2027-01-08",
+   "time": "19:00",
+   "end_date": null,
+   "venue": "Pechanga Arena San Diego",
+   "where": "Pechanga Arena San Diego, San Diego",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JFGS",
+   "tags": [
+    "Local sports"
+   ],
+   "source": "Ticketmaster",
+   "text": "Sports Hockey Minor League",
+   "hint": [],
+   "first_seen": "2026-12-19T09:11:40-08:00",
+   "last_seen": "2026-12-19T09:11:40-08:00"
+  },
+  {
+   "id": "82a6427191e9",
+   "title": "The English Beat, The Amalgamated",
+   "date": "2027-01-08",
+   "time": "21:00",
+   "end_date": null,
+   "venue": "Belly Up",
+   "where": "Belly Up, Solana Beach",
+   "url": "https://www.ticketweb.com/event/the-english-beat-the-amalgamated-belly-up-tickets/14359954",
+   "tags": [
+    "Live music"
+   ],
+   "source": "Ticketmaster",
+   "text": "Music Alternative British Ska Music Alternative Alternative Rock",
+   "hint": [],
+   "first_seen": "2026-12-19T09:11:40-08:00",
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "948a5f3f6946",
@@ -3271,7 +3002,7 @@
     "Food & beer"
    ],
    "first_seen": "2026-11-26T13:43:36-08:00",
-   "last_seen": "2026-12-18T09:45:31-08:00"
+   "last_seen": "2026-12-19T09:11:40-08:00"
   },
   {
    "id": "ac905cd0b3f8",
@@ -3709,10 +3440,6 @@
   "made": "2026-12-15T02:10:08-08:00",
   "summary": "The week is packed with holiday-season standouts, from The Grinch at the Old Globe to Jungle Bells-era Balboa Park programming and punk and alternative-rock shows. Saturday looks best, stacking a Polar Express family morning at the Model Railroad Museum with Gulls hockey that evening. Sunday's early Cars & Coffee adds a classic car-meet finale.",
   "picks": [
-   {
-    "id": "301798f07afe",
-    "why": "The Vandals bring their long-running punk-rock energy to The Observatory North Park on Friday evening for a loud, alternative-rock club show."
-   },
    {
     "id": "189847e94980",
     "why": "San Diego Gulls host Coachella Valley Firebirds at Pechanga Arena on Saturday evening, a minor-league hockey matchup with fast action and arena energy."
