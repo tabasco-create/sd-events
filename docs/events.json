@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T11:08:46-08:00",
- "checked": "2026-12-23T11:08:46-08:00",
+ "updated": "2026-12-24T10:56:58-08:00",
+ "checked": "2026-12-24T10:56:58-08:00",
  "timezone": "America/Los_Angeles",
  "categories": [
   "Family & kids",
@@ -21,15 +21,15 @@
  "status": {
   "google": {
    "ok": true,
-   "category": "Makers & knives + Tech meetups",
+   "category": "Family & kids + Local sports",
    "searches_used": 3,
    "found": 25,
-   "searches_left_before": 238
+   "searches_left_before": 235
   },
   "ticketmaster": {
    "ok": true,
-   "found": 56,
-   "dropped_no_interest": 70
+   "found": 49,
+   "dropped_no_interest": 66
   },
   "padres": {
    "ok": true,
@@ -55,105 +55,6 @@
   }
  },
  "events": [
-  {
-   "id": "ecaa2dfb8ced",
-   "title": "City Ballet of San Diego - The Nutcracker",
-   "date": "2026-12-23",
-   "time": "14:00",
-   "end_date": null,
-   "venue": "The Centre",
-   "where": "The Centre, Escondido, CA",
-   "url": null,
-   "tags": [
-    "Arts & museums"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-12-10T21:58:36-08:00",
-   "last_seen": "2026-12-10T21:58:36-08:00"
-  },
-  {
-   "id": "ee510d80309e",
-   "title": "The King Tide Series: Sunset Cliffs Tidepool Adventure",
-   "date": "2026-12-23",
-   "time": "14:30",
-   "end_date": null,
-   "venue": "Sunset Cliffs Natural Park",
-   "where": "Sunset Cliffs Natural Park, San Diego, CA",
-   "url": "https://www.eventbrite.com/e/2005736549011?aff=ebdiglgoogleliveevents",
-   "tags": [
-    "Beach & outdoors"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Beach & outdoors"
-   ],
-   "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
-  },
-  {
-   "id": "0ae56be33ac8",
-   "title": "How the Grinch Stole Christmas",
-   "date": "2026-12-23",
-   "time": "17:00",
-   "end_date": null,
-   "venue": "Old Globe Theatre",
-   "where": "Old Globe Theatre, San Diego",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7z0S",
-   "tags": [
-    "Balboa Park",
-    "Arts & museums"
-   ],
-   "source": "Ticketmaster",
-   "text": "Arts & Theatre",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-12-03T07:08:39-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
-  },
-  {
-   "id": "347a176c317f",
-   "title": "Golden State Ballet Presents The Nutcracker",
-   "date": "2026-12-23",
-   "time": "17:30",
-   "end_date": null,
-   "venue": "San Diego Civic Theatre",
-   "where": "San Diego Civic Theatre, San Diego",
-   "url": "https://www.ticketmaster.com/golden-state-ballet-presents-the-nutcracker-san-diego-california-12-23-2026/event/0A0064B6BEC7A3EE",
-   "tags": [
-    "Arts & museums"
-   ],
-   "source": "Ticketmaster",
-   "text": "Arts & Theatre Dance Dance",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-12-03T07:08:39-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
-  },
-  {
-   "id": "4a923ece842a",
-   "title": "Calling all Volunteers – Join Hands at Living Coast Discovery Center for Impactful Community Action",
-   "date": "2026-12-23",
-   "time": null,
-   "end_date": null,
-   "venue": "Living Coast Discovery Center",
-   "where": "Living Coast Discovery Center, Chula Vista, CA",
-   "url": null,
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-22T11:27:56-08:00",
-   "last_seen": "2026-12-22T11:27:56-08:00"
-  },
   {
    "id": "dcec89ff4db4",
    "title": "Holidays at the Museum",
@@ -189,7 +90,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-23T11:08:46-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "7dfbee511ebb",
@@ -210,7 +111,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-04T12:59:24-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "1f8f3d724654",
@@ -272,8 +173,8 @@
    "last_seen": "2026-12-20T09:24:33-08:00"
   },
   {
-   "id": "fae4c1b836ef",
-   "title": "Sabor Thursdays",
+   "id": "ce39c724330e",
+   "title": "Sabor Thursdays At Sevilla Nightclub",
    "date": "2026-12-24",
    "time": "19:00",
    "end_date": null,
@@ -286,8 +187,8 @@
    "source": "Google",
    "text": "",
    "hint": [],
-   "first_seen": "2026-12-21T13:10:02-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "first_seen": "2026-12-24T10:56:58-08:00",
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "db698c571e09",
@@ -325,7 +226,7 @@
     "YMCA"
    ],
    "first_seen": "2026-12-18T09:45:31-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "bcee340f2d47",
@@ -363,7 +264,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-17T09:57:38-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "b6865bfe65d8",
@@ -381,7 +282,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-19T09:11:40-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "85bb0fead742",
@@ -477,7 +378,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "2859d91ee7b2",
@@ -495,7 +396,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-19T09:11:40-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "eaaf249058f1",
@@ -516,7 +417,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-06T12:43:35-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "ef7273789aad",
@@ -536,7 +437,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-11-21T11:28:46-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "cd75351368c1",
@@ -557,6 +458,24 @@
    "last_seen": "2026-12-13T19:51:49-08:00"
   },
   {
+   "id": "97a5afea4fdc",
+   "title": "Salsa y Bachata",
+   "date": "2026-12-26",
+   "time": "20:30",
+   "end_date": null,
+   "venue": "Tango Del Rey",
+   "where": "Tango Del Rey, San Diego, CA",
+   "url": "https://www.salsavida.com/event/san-diego/salsa-bachata-fridays-at-tango-del-rey/",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-24T10:56:58-08:00",
+   "last_seen": "2026-12-24T10:56:58-08:00"
+  },
+  {
    "id": "b198f0ecc1f8",
    "title": "Milonga Buenos Amigos",
    "date": "2026-12-26",
@@ -572,7 +491,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "f327460942cb",
@@ -590,7 +509,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-21T13:10:02-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "dbedb5ab9a8f",
@@ -608,7 +527,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "7d6b9b357a90",
@@ -626,7 +545,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "35c6d971a11f",
@@ -680,7 +599,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-21T13:10:02-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "95f2806093dd",
@@ -701,7 +620,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-06T12:43:35-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "bb1e1ec1ce53",
@@ -737,7 +656,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-21T13:10:02-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "3f98c1cc2dd1",
@@ -755,7 +674,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "f8b26fcf9c9e",
@@ -850,7 +769,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "5dcc84582c7e",
@@ -891,7 +810,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "a5a8164e2e1a",
@@ -911,7 +830,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "b34ee44253a4",
@@ -931,7 +850,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "8286671290f9",
@@ -1010,7 +929,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "6c69360b5dbb",
@@ -1030,7 +949,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "105627e2ddf6",
@@ -1048,7 +967,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "dcd80731fb14",
@@ -1104,7 +1023,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "6e36a92b05e5",
@@ -1125,7 +1044,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-10T21:58:36-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "0fef778dc2ac",
@@ -1145,7 +1064,25 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-10T21:58:36-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
+  },
+  {
+   "id": "480b8645df21",
+   "title": "Margaritas & Mingle Founders & Entrepreneurs Networking Event",
+   "date": "2026-12-31",
+   "time": "17:00",
+   "end_date": null,
+   "venue": "Hideaway Pacific Beach",
+   "where": "Hideaway Pacific Beach, San Diego, CA",
+   "url": "https://sdtechscene.org/calendar/category/startups-founders/day/2026-12-31/",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-24T10:56:58-08:00",
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "68c841d649f8",
@@ -1163,7 +1100,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-23T11:08:46-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "efbb29a63fd1",
@@ -1217,7 +1154,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-22T11:27:56-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "874c959567c7",
@@ -1277,7 +1214,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-11T21:58:09-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "51878ff8891f",
@@ -1374,7 +1311,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "2e2dd7a877c6",
@@ -1392,7 +1329,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "cbfeffb4c522",
@@ -1412,7 +1349,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "b69b8fb48d30",
@@ -1448,7 +1385,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-21T13:10:02-08:00",
-   "last_seen": "2026-12-22T11:27:56-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "ac6b76fe600a",
@@ -1488,7 +1425,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-13T19:51:49-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "aa198aeef958",
@@ -1625,7 +1562,7 @@
    "text": "Music Alternative Indie Rock Music Reggae Reggae Music Alternative Alternative",
    "hint": [],
    "first_seen": "2026-12-22T11:27:56-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "1f79937deee2",
@@ -1661,7 +1598,7 @@
    "text": "Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-12-19T09:11:40-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "5b30d7176bb3",
@@ -1681,7 +1618,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-19T09:11:40-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "6c5a0c775057",
@@ -1699,7 +1636,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-19T09:11:40-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "82a6427191e9",
@@ -1717,7 +1654,7 @@
    "text": "Music Alternative British Ska Music Alternative Alternative Rock",
    "hint": [],
    "first_seen": "2026-12-19T09:11:40-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "948a5f3f6946",
@@ -1757,7 +1694,7 @@
     "Food & beer"
    ],
    "first_seen": "2026-11-26T13:43:36-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "3202badff7a7",
@@ -1797,7 +1734,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "a823e4142198",
@@ -1815,7 +1752,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "972b26dfd292",
@@ -1833,7 +1770,7 @@
    "text": "Music Alternative British Ska Music Reggae Reggae",
    "hint": [],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "4aff6e0c9e6e",
@@ -1851,7 +1788,7 @@
    "text": "Music Rock Punk",
    "hint": [],
    "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "f35161caaf7f",
@@ -1870,7 +1807,7 @@
    "text": "Music Alternative Alternative Rock Music Rock Adult Contemporary Music Hip-Hop/Rap Hip-Hop/Rap Music Dance/Electronic World Dance",
    "hint": [],
    "first_seen": "2026-12-21T13:10:02-08:00",
-   "last_seen": "2026-12-23T11:08:46-08:00"
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "a50959abaafa",
@@ -1989,6 +1926,24 @@
    "last_seen": "2026-12-17T09:57:38-08:00"
   },
   {
+   "id": "056914641782",
+   "title": "Drumtastic! Feat. Sol e Mar | Kainga Music | Antonio Econom & Friends - A celebration to the roots of the Rhythm Makers",
+   "date": "2027-01-13",
+   "time": "19:00",
+   "end_date": null,
+   "venue": "Belly Up",
+   "where": "Belly Up, Solana Beach",
+   "url": "https://www.ticketweb.com/event/drumtastic-feat-sol-e-mar-belly-up-tickets/15050623",
+   "tags": [
+    "Makers & knives"
+   ],
+   "source": "Ticketmaster",
+   "text": "Music World World Music World World Music World World",
+   "hint": [],
+   "first_seen": "2026-12-24T10:56:58-08:00",
+   "last_seen": "2026-12-24T10:56:58-08:00"
+  },
+  {
    "id": "f5b95af8d8bd",
    "title": "Dr. Martin Luther King Jr. Human Dignity Award Breakfast",
    "date": "2027-01-15",
@@ -2089,6 +2044,26 @@
    ],
    "first_seen": "2026-12-15T22:00:09-08:00",
    "last_seen": "2026-12-15T22:00:09-08:00"
+  },
+  {
+   "id": "ecdf6d32295f",
+   "title": "Coachella Valley Firebirds at San Diego Gulls",
+   "date": "2027-01-16",
+   "time": "18:00",
+   "end_date": null,
+   "venue": "Pechanga Arena San Diego",
+   "where": "Pechanga Arena San Diego, San Diego, CA",
+   "url": null,
+   "tags": [
+    "Local sports"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [
+    "Local sports"
+   ],
+   "first_seen": "2026-12-24T10:56:58-08:00",
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "29539bbe2627",
@@ -2302,6 +2277,46 @@
    ],
    "first_seen": "2026-12-11T21:58:09-08:00",
    "last_seen": "2026-12-17T09:57:38-08:00"
+  },
+  {
+   "id": "da98d3ed2029",
+   "title": "Bakersfield Condors at San Diego Gulls",
+   "date": "2027-01-26",
+   "time": "19:00",
+   "end_date": null,
+   "venue": "Pechanga Arena San Diego",
+   "where": "Pechanga Arena San Diego, San Diego, CA",
+   "url": null,
+   "tags": [
+    "Local sports"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [
+    "Local sports"
+   ],
+   "first_seen": "2026-12-24T10:56:58-08:00",
+   "last_seen": "2026-12-24T10:56:58-08:00"
+  },
+  {
+   "id": "867e13ec90d2",
+   "title": "Colorado Eagles at San Diego Gulls",
+   "date": "2027-01-30",
+   "time": "18:00",
+   "end_date": null,
+   "venue": "Pechanga Arena San Diego",
+   "where": "Pechanga Arena San Diego, San Diego, CA",
+   "url": null,
+   "tags": [
+    "Local sports"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [
+    "Local sports"
+   ],
+   "first_seen": "2026-12-24T10:56:58-08:00",
+   "last_seen": "2026-12-24T10:56:58-08:00"
   },
   {
    "id": "0f3117cc327d",
