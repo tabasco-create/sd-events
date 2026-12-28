@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T10:07:55-08:00",
- "checked": "2026-12-27T10:07:55-08:00",
+ "updated": "2026-12-28T14:43:14-08:00",
+ "checked": "2026-12-28T14:43:14-08:00",
  "timezone": "America/Los_Angeles",
  "categories": [
   "Family & kids",
@@ -21,15 +21,15 @@
  "status": {
   "google": {
    "ok": true,
-   "category": "Balboa Park + Beach & outdoors",
+   "category": "Beach cleanups + Arts & museums",
    "searches_used": 3,
-   "found": 24,
-   "searches_left_before": 226
+   "found": 15,
+   "searches_left_before": 223
   },
   "ticketmaster": {
    "ok": true,
-   "found": 49,
-   "dropped_no_interest": 88
+   "found": 45,
+   "dropped_no_interest": 100
   },
   "padres": {
    "ok": true,
@@ -55,281 +55,6 @@
   }
  },
  "events": [
-  {
-   "id": "8b4eb5a1ccb4",
-   "title": "Casual Magic the Gathering Players",
-   "date": "2026-12-27",
-   "time": "09:00",
-   "end_date": null,
-   "venue": "Ocean Beach Brewery",
-   "where": "Ocean Beach Brewery, San Diego, CA",
-   "url": null,
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-26T09:44:50-08:00"
-  },
-  {
-   "id": "35c6d971a11f",
-   "title": "Open Studios",
-   "date": "2026-12-27",
-   "time": "09:30",
-   "end_date": null,
-   "venue": "Woodward Contemporary",
-   "where": "Woodward Contemporary, San Diego, CA",
-   "url": "https://www.stubhub.com/kr/open-studios-san-diego-tickets-12-27-2026/event/162690478/",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-21T13:10:02-08:00",
-   "last_seen": "2026-12-22T11:27:56-08:00"
-  },
-  {
-   "id": "5dd5b0fc50a5",
-   "title": "Ask A Muslim?",
-   "date": "2026-12-27",
-   "time": "10:00",
-   "end_date": null,
-   "venue": "Zoro Garden",
-   "where": "Zoro Garden, San Diego, CA",
-   "url": null,
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-26T09:44:50-08:00"
-  },
-  {
-   "id": "e49c6e046c44",
-   "title": "Bluegrass Sunday Jam",
-   "date": "2026-12-27",
-   "time": "13:00",
-   "end_date": null,
-   "venue": "Duck Foot Brewing",
-   "where": "Duck Foot Brewing, San Diego, CA",
-   "url": "https://www.eventbrite.ie/e/bluegrass-sunday-jam-tickets-2006136978707?aff=ebdsoporgprofile",
-   "tags": [
-    "Food & beer"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Food & beer"
-   ],
-   "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-26T09:44:50-08:00"
-  },
-  {
-   "id": "5d476a5b3331",
-   "title": "Swing Dance Club Sunday Dance",
-   "date": "2026-12-27",
-   "time": "13:00",
-   "end_date": null,
-   "venue": "San Diego Dance Headquarters",
-   "where": "San Diego Dance Headquarters, San Diego, CA",
-   "url": "https://www.instagram.com/dancehqsd/",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-13T19:51:49-08:00",
-   "last_seen": "2026-12-16T13:14:11-08:00"
-  },
-  {
-   "id": "761ab80a4232",
-   "title": "Ultimate Drag Queen Bingo & Drag Show",
-   "date": "2026-12-27",
-   "time": "13:30",
-   "end_date": null,
-   "venue": "Drag Queen Show San Diego - Illusions Drag Dinner & Drag Brunch San Diego",
-   "where": "Drag Queen Show San Diego - Illusions Drag Dinner & Drag Brunch San Diego, San Diego, CA",
-   "url": "https://www.eventbrite.com/d/ca--san-diego/drag-show/",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-21T13:10:02-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
-  },
-  {
-   "id": "95f2806093dd",
-   "title": "How the Grinch Stole Christmas",
-   "date": "2026-12-27",
-   "time": "14:00",
-   "end_date": null,
-   "venue": "Old Globe Theatre",
-   "where": "Old Globe Theatre, San Diego",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAZeK",
-   "tags": [
-    "Balboa Park",
-    "Arts & museums"
-   ],
-   "source": "Ticketmaster",
-   "text": "Arts & Theatre",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-12-06T12:43:35-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
-  },
-  {
-   "id": "96554646ee91",
-   "title": "Painting Party with Art Scene West",
-   "date": "2026-12-27",
-   "time": "15:00",
-   "end_date": null,
-   "venue": "Art Scene West",
-   "where": "Art Scene West, San Diego, CA",
-   "url": "https://www.eventbrite.com/e/2003474687723?aff=ebdiglgoogleliveevents",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-27T10:07:55-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
-  },
-  {
-   "id": "e1da752bdd81",
-   "title": "Guilty Party",
-   "date": "2026-12-27",
-   "time": "16:00",
-   "end_date": null,
-   "venue": "McGuffie's Live",
-   "where": "McGuffie's Live, San Diego, CA",
-   "url": null,
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-26T09:44:50-08:00"
-  },
-  {
-   "id": "bb1e1ec1ce53",
-   "title": "San Diego Mind On Basketball",
-   "date": "2026-12-27",
-   "time": "16:00",
-   "end_date": null,
-   "venue": "Logan Memorial Educational Campus",
-   "where": "Logan Memorial Educational Campus, San Diego, CA",
-   "url": "https://allevents.in/san-diego/san-diego-mind-on-basketball-december-27th-2026-tickets/80005844545189",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-21T13:10:02-08:00",
-   "last_seen": "2026-12-22T11:27:56-08:00"
-  },
-  {
-   "id": "494172fdd5de",
-   "title": "Salsa and Bachata dancing. Lesson and dancing",
-   "date": "2026-12-27",
-   "time": "17:00",
-   "end_date": null,
-   "venue": "Feast and Fareway",
-   "where": "Feast and Fareway, Coronado, CA",
-   "url": "https://www.facebook.com/events/feast-fareway/salsa-and-bachata-dancing-in-coronado-located-on-the-golf-course-lesson-and-danc/1437923261336137/",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-21T13:10:02-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
-  },
-  {
-   "id": "3f98c1cc2dd1",
-   "title": "San Diego Gulls vs. Tucson Roadrunners",
-   "date": "2026-12-27",
-   "time": "17:00",
-   "end_date": null,
-   "venue": "Pechanga Arena San Diego",
-   "where": "Pechanga Arena San Diego, San Diego",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JFGM",
-   "tags": [
-    "Local sports"
-   ],
-   "source": "Ticketmaster",
-   "text": "Sports Hockey Minor League",
-   "hint": [],
-   "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
-  },
-  {
-   "id": "f8b26fcf9c9e",
-   "title": "Sunday 12/27 at 5pm",
-   "date": "2026-12-27",
-   "time": "17:00",
-   "end_date": null,
-   "venue": "Art Scene West",
-   "where": "Art Scene West, San Diego, CA",
-   "url": null,
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-11T21:58:09-08:00",
-   "last_seen": "2026-12-13T19:51:49-08:00"
-  },
-  {
-   "id": "3968a5b30abb",
-   "title": "Saloon Sunday Line Dancing",
-   "date": "2026-12-27",
-   "time": "19:00",
-   "end_date": null,
-   "venue": "U-31",
-   "where": "U-31, San Diego, CA",
-   "url": "https://ma.to/event/saloon-sunday-line-dancing-27-dec-2026",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-22T11:27:56-08:00",
-   "last_seen": "2026-12-22T11:27:56-08:00"
-  },
-  {
-   "id": "69f52ce2ed2e",
-   "title": "The Best of San Diego",
-   "date": "2026-12-27",
-   "time": "19:00",
-   "end_date": null,
-   "venue": "The Comedy Store - La Jolla",
-   "where": "The Comedy Store - La Jolla, San Diego, CA",
-   "url": "https://thecomedystore.com/la-jolla/calendar/show/4571/2026-10-29t200000-0700-the-best-of-san-diego-thu-8pm1",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-13T19:51:49-08:00",
-   "last_seen": "2026-12-13T19:51:49-08:00"
-  },
   {
    "id": "2e99394ae6be",
    "title": "Ebenezer Scrooges Big Christmas Show",
@@ -369,7 +94,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "5dcc84582c7e",
@@ -431,7 +156,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "2c4173b76f3d",
@@ -472,7 +197,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "b34ee44253a4",
@@ -492,7 +217,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "8286671290f9",
@@ -591,7 +316,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "4fcc23018284",
@@ -692,7 +417,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "105627e2ddf6",
@@ -710,7 +435,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "dcd80731fb14",
@@ -746,7 +471,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-26T09:44:50-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "6e36a92b05e5",
@@ -767,7 +492,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-10T21:58:36-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "0fef778dc2ac",
@@ -787,7 +512,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-10T21:58:36-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "480b8645df21",
@@ -805,7 +530,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-24T10:56:58-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "b126401a8075",
@@ -841,7 +566,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-25T10:50:51-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "8bf278ca5ac9",
@@ -859,7 +584,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-25T10:50:51-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "68c841d649f8",
@@ -877,7 +602,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-23T11:08:46-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "efbb29a63fd1",
@@ -913,7 +638,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-25T10:50:51-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "830032291bde",
@@ -967,7 +692,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-26T09:44:50-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "874c959567c7",
@@ -1037,7 +762,7 @@
    "end_date": null,
    "venue": "Drag Queen Show San Diego - Illusions Drag Dinner & Drag Brunch San Diego",
    "where": "Drag Queen Show San Diego - Illusions Drag Dinner & Drag Brunch San Diego, San Diego, CA",
-   "url": null,
+   "url": "https://www.eventbrite.com/e/drag-bingo-san-diego-ultimate-drag-queen-bingo-drag-show-in-san-diego-tickets-1323743996929",
    "tags": [
     "Around town"
    ],
@@ -1045,7 +770,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "fe04e695774c",
@@ -1065,7 +790,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-11T21:58:09-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "51878ff8891f",
@@ -1179,7 +904,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-27T10:07:55-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "0ed6799fa73e",
@@ -1238,7 +963,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "2e2dd7a877c6",
@@ -1256,7 +981,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "cbfeffb4c522",
@@ -1276,7 +1001,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "b69b8fb48d30",
@@ -1312,7 +1037,25 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-27T10:07:55-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
+  },
+  {
+   "id": "e082122929f9",
+   "title": "Painting Party with Art Scene West",
+   "date": "2027-01-03",
+   "time": "15:00",
+   "end_date": null,
+   "venue": "Art Scene West",
+   "where": "Art Scene West, San Diego, CA",
+   "url": "https://www.eventbrite.com/e/2003474689729?aff=ebdiglgoogleliveevents",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-28T14:43:14-08:00",
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "888b81256fdf",
@@ -1330,7 +1073,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-21T13:10:02-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "ac6b76fe600a",
@@ -1370,7 +1113,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-13T19:51:49-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "aa198aeef958",
@@ -1487,7 +1230,7 @@
    "text": "Music Alternative Indie Rock Music Reggae Reggae Music Alternative Alternative",
    "hint": [],
    "first_seen": "2026-12-22T11:27:56-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "1f79937deee2",
@@ -1525,7 +1268,7 @@
    "text": "Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-12-19T09:11:40-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "5b30d7176bb3",
@@ -1545,7 +1288,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-19T09:11:40-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "6c5a0c775057",
@@ -1563,7 +1306,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-19T09:11:40-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "82a6427191e9",
@@ -1581,7 +1324,7 @@
    "text": "Music Alternative British Ska Music Alternative Alternative Rock",
    "hint": [],
    "first_seen": "2026-12-19T09:11:40-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "948a5f3f6946",
@@ -1621,7 +1364,7 @@
     "Food & beer"
    ],
    "first_seen": "2026-11-26T13:43:36-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "3202badff7a7",
@@ -1661,7 +1404,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "a823e4142198",
@@ -1679,7 +1422,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "972b26dfd292",
@@ -1697,7 +1440,7 @@
    "text": "Music Alternative British Ska Music Reggae Reggae",
    "hint": [],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "4aff6e0c9e6e",
@@ -1715,7 +1458,7 @@
    "text": "Music Rock Punk",
    "hint": [],
    "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "f35161caaf7f",
@@ -1734,7 +1477,7 @@
    "text": "Music Alternative Alternative Rock Music Rock Adult Contemporary Music Hip-Hop/Rap Hip-Hop/Rap Music Dance/Electronic World Dance",
    "hint": [],
    "first_seen": "2026-12-21T13:10:02-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "a50959abaafa",
@@ -1890,7 +1633,7 @@
    "text": "Music World World Music World World Music World World",
    "hint": [],
    "first_seen": "2026-12-24T10:56:58-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "8bf8578511d1",
@@ -1908,7 +1651,7 @@
    "text": "Music Folk Alternative Folk",
    "hint": [],
    "first_seen": "2026-12-25T10:50:51-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "f5b95af8d8bd",
@@ -1966,7 +1709,7 @@
    "text": "Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "2acc78e9abb5",
@@ -2006,7 +1749,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "8c99a90cd53f",
@@ -2047,7 +1790,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "382f1244f770",
@@ -2126,7 +1869,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-27T10:07:55-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "56cf3fc0a4a3",
@@ -2146,7 +1889,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-27T10:07:55-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "10be638b2432",
@@ -2164,7 +1907,7 @@
    "text": "Music Dance/Electronic Amapiano",
    "hint": [],
    "first_seen": "2026-12-27T10:07:55-08:00",
-   "last_seen": "2026-12-27T10:07:55-08:00"
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "29539bbe2627",
@@ -2185,6 +1928,26 @@
    ],
    "first_seen": "2026-12-10T21:58:36-08:00",
    "last_seen": "2026-12-10T21:58:36-08:00"
+  },
+  {
+   "id": "dab7142919d3",
+   "title": "Ali Wong Live",
+   "date": "2027-01-17",
+   "time": "19:00",
+   "end_date": null,
+   "venue": "San Diego Civic Theatre",
+   "where": "San Diego Civic Theatre, San Diego",
+   "url": "https://www.ticketmaster.com/ali-wong-live-san-diego-california-01-17-2027/event/0A0065830DB4CD6C",
+   "tags": [
+    "Arts & museums"
+   ],
+   "source": "Ticketmaster",
+   "text": "Arts & Theatre Comedy Comedy",
+   "hint": [
+    "Arts & museums"
+   ],
+   "first_seen": "2026-12-28T14:43:14-08:00",
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "a5abb66b4209",
@@ -2221,6 +1984,24 @@
    "hint": [],
    "first_seen": "2026-12-07T18:18:14-08:00",
    "last_seen": "2026-12-07T18:18:14-08:00"
+  },
+  {
+   "id": "62c3871b6bbf",
+   "title": "Club 90s: Glee Night",
+   "date": "2027-01-17",
+   "time": "20:30",
+   "end_date": null,
+   "venue": "The Observatory North Park",
+   "where": "The Observatory North Park, San Diego, CA",
+   "url": "https://app.discotech.me/san-diego/the-observatory",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-28T14:43:14-08:00",
+   "last_seen": "2026-12-28T14:43:14-08:00"
   },
   {
    "id": "ac90c3239a14",
