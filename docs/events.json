@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T14:43:14-08:00",
- "checked": "2026-12-28T14:43:14-08:00",
+ "updated": "2026-12-29T12:09:50-08:00",
+ "checked": "2026-12-29T12:09:50-08:00",
  "timezone": "America/Los_Angeles",
  "categories": [
   "Family & kids",
@@ -21,15 +21,15 @@
  "status": {
   "google": {
    "ok": true,
-   "category": "Beach cleanups + Arts & museums",
+   "category": "Makers & knives + Tech meetups",
    "searches_used": 3,
-   "found": 15,
-   "searches_left_before": 223
+   "found": 18,
+   "searches_left_before": 220
   },
   "ticketmaster": {
    "ok": true,
-   "found": 45,
-   "dropped_no_interest": 100
+   "found": 43,
+   "dropped_no_interest": 101
   },
   "padres": {
    "ok": true,
@@ -56,88 +56,6 @@
  },
  "events": [
   {
-   "id": "2e99394ae6be",
-   "title": "Ebenezer Scrooges Big Christmas Show",
-   "date": "2026-12-28",
-   "time": "12:00",
-   "end_date": null,
-   "venue": "Sheryl and Harvey White Theatre",
-   "where": "Sheryl and Harvey White Theatre, San Diego, CA",
-   "url": null,
-   "tags": [
-    "Arts & museums"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-12-10T21:58:36-08:00",
-   "last_seen": "2026-12-10T21:58:36-08:00"
-  },
-  {
-   "id": "7a44835ab6db",
-   "title": "How the Grinch Stole Christmas",
-   "date": "2026-12-28",
-   "time": "17:00",
-   "end_date": null,
-   "venue": "Old Globe Theatre",
-   "where": "Old Globe Theatre, San Diego",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAZef",
-   "tags": [
-    "Balboa Park",
-    "Arts & museums"
-   ],
-   "source": "Ticketmaster",
-   "text": "Arts & Theatre",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
-  },
-  {
-   "id": "5dcc84582c7e",
-   "title": "Grim",
-   "date": "2026-12-28",
-   "time": "20:00",
-   "end_date": null,
-   "venue": "Mandell Weiss Theatre",
-   "where": "Mandell Weiss Theatre, San Diego, CA",
-   "url": null,
-   "tags": [
-    "Arts & museums"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-12-10T21:58:36-08:00",
-   "last_seen": "2026-12-10T21:58:36-08:00"
-  },
-  {
-   "id": "af359ccf7811",
-   "title": "Trivia Mondays + Industry Night + Case of the Mondays",
-   "date": "2026-12-28",
-   "time": null,
-   "end_date": null,
-   "venue": "Mike Hess Brewing—Imperial Beach",
-   "where": "Mike Hess Brewing—Imperial Beach, Imperial Beach, CA",
-   "url": "https://www.mikehessbrewing.com/event/trivia-in-imperial-beach-ib-3/2025-01-27/",
-   "tags": [
-    "Food & beer",
-    "Trivia"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Food & beer"
-   ],
-   "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-26T09:44:50-08:00"
-  },
-  {
    "id": "c2e0b4927c33",
    "title": "How the Grinch Stole Christmas",
    "date": "2026-12-29",
@@ -156,7 +74,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "2c4173b76f3d",
@@ -197,7 +115,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "b34ee44253a4",
@@ -217,7 +135,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "8286671290f9",
@@ -316,7 +234,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "4fcc23018284",
@@ -417,7 +335,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "105627e2ddf6",
@@ -435,7 +353,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "dcd80731fb14",
@@ -471,7 +389,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "6e36a92b05e5",
@@ -492,7 +410,25 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-10T21:58:36-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
+  },
+  {
+   "id": "08b392f26e12",
+   "title": "San Diego Toreros Women's Basketball vs. St. Marys Gaels",
+   "date": "2026-12-31",
+   "time": "14:00",
+   "end_date": null,
+   "venue": "Jenny Craig Pavilion at University of San Diego",
+   "where": "Jenny Craig Pavilion at University of San Diego, San Diego, CA",
+   "url": "https://www.stubhub.com/E-162880320?pcid=PSUSAEVECONALLEF426C5CF9E&ps_p=8&ps_placement=eventfeed&ps=vn-36779%7Cev-162880320%7Ccy-6206&ps_ev=162880320&efp=29.37&efl=15403032330&eft=1798546466",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-29T12:09:50-08:00",
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "0fef778dc2ac",
@@ -512,7 +448,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-10T21:58:36-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "480b8645df21",
@@ -530,25 +466,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-24T10:56:58-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
-  },
-  {
-   "id": "b126401a8075",
-   "title": "Midnight Disco NYE",
-   "date": "2026-12-31",
-   "time": "19:00",
-   "end_date": null,
-   "venue": "Coasterra",
-   "where": "Coasterra, San Diego, CA",
-   "url": "https://www.bandsintown.com/e/109252192?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-25T10:50:51-08:00",
-   "last_seen": "2026-12-26T09:44:50-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "09d17c61955e",
@@ -566,7 +484,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-25T10:50:51-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "8bf278ca5ac9",
@@ -576,7 +494,7 @@
    "end_date": null,
    "venue": "Mic Drop Comedy",
    "where": "Mic Drop Comedy, San Diego, CA",
-   "url": "https://www.facebook.com/events/mic-drop-comedy-san-diego/san-diego-december-31st-7pm-945pm/1538175094263488/",
+   "url": "https://www.micdropcomedysandiego.com/shows/383338",
    "tags": [
     "Around town"
    ],
@@ -584,7 +502,25 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-25T10:50:51-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
+  },
+  {
+   "id": "b126401a8075",
+   "title": "Midnight Disco NYE",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "end_date": null,
+   "venue": "Coasterra",
+   "where": "Coasterra, San Diego, CA",
+   "url": "https://www.bandsintown.com/e/109252192?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-25T10:50:51-08:00",
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "68c841d649f8",
@@ -602,7 +538,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-23T11:08:46-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "efbb29a63fd1",
@@ -638,7 +574,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-25T10:50:51-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "830032291bde",
@@ -656,7 +592,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-26T09:44:50-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "bfce4744f661",
@@ -692,7 +628,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "874c959567c7",
@@ -770,7 +706,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "fe04e695774c",
@@ -790,7 +726,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-11T21:58:09-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "51878ff8891f",
@@ -963,7 +899,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "2e2dd7a877c6",
@@ -981,7 +917,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "cbfeffb4c522",
@@ -1001,25 +937,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
-  },
-  {
-   "id": "b69b8fb48d30",
-   "title": "Starcrawler",
-   "date": "2027-01-02",
-   "time": "20:30",
-   "end_date": null,
-   "venue": "Casbah",
-   "where": "Casbah, San Diego, CA",
-   "url": "https://www.bandsintown.com/e/109116404?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-11-25T13:49:53-08:00",
-   "last_seen": "2026-12-07T18:18:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "18f35eb4b2de",
@@ -1037,7 +955,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-27T10:07:55-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "e082122929f9",
@@ -1055,7 +973,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-28T14:43:14-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "888b81256fdf",
@@ -1073,7 +991,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-21T13:10:02-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "ac6b76fe600a",
@@ -1113,7 +1031,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-13T19:51:49-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "aa198aeef958",
@@ -1230,7 +1148,25 @@
    "text": "Music Alternative Indie Rock Music Reggae Reggae Music Alternative Alternative",
    "hint": [],
    "first_seen": "2026-12-22T11:27:56-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
+  },
+  {
+   "id": "48f3edf0c615",
+   "title": "Trivia",
+   "date": "2027-01-06",
+   "time": "20:00",
+   "end_date": null,
+   "venue": "The Duck Dive",
+   "where": "The Duck Dive, San Diego, CA",
+   "url": "https://www.facebook.com/events/the-duck-dive-4650-mission-boulevard-san-diego-ca-92109-us/trivia-at-the-duck-dive/4539925069616421/",
+   "tags": [
+    "Trivia"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-29T12:09:50-08:00",
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "1f79937deee2",
@@ -1268,7 +1204,7 @@
    "text": "Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-12-19T09:11:40-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "5b30d7176bb3",
@@ -1288,7 +1224,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-19T09:11:40-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "6c5a0c775057",
@@ -1306,7 +1242,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-19T09:11:40-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "82a6427191e9",
@@ -1324,7 +1260,7 @@
    "text": "Music Alternative British Ska Music Alternative Alternative Rock",
    "hint": [],
    "first_seen": "2026-12-19T09:11:40-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "948a5f3f6946",
@@ -1364,7 +1300,7 @@
     "Food & beer"
    ],
    "first_seen": "2026-11-26T13:43:36-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "3202badff7a7",
@@ -1404,7 +1340,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "a823e4142198",
@@ -1422,7 +1358,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "972b26dfd292",
@@ -1440,7 +1376,25 @@
    "text": "Music Alternative British Ska Music Reggae Reggae",
    "hint": [],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
+  },
+  {
+   "id": "335e07977082",
+   "title": "Random Acts of Kindness Spree",
+   "date": "2027-01-10",
+   "time": "11:00",
+   "end_date": null,
+   "venue": "Waterfront Park",
+   "where": "Waterfront Park, San Diego, CA",
+   "url": "https://www.eventbrite.com/e/1996853003086?aff=ebdiglgoogleliveevents",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2026-12-29T12:09:50-08:00",
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "4aff6e0c9e6e",
@@ -1458,7 +1412,7 @@
    "text": "Music Rock Punk",
    "hint": [],
    "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "f35161caaf7f",
@@ -1477,7 +1431,7 @@
    "text": "Music Alternative Alternative Rock Music Rock Adult Contemporary Music Hip-Hop/Rap Hip-Hop/Rap Music Dance/Electronic World Dance",
    "hint": [],
    "first_seen": "2026-12-21T13:10:02-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "a50959abaafa",
@@ -1538,24 +1492,6 @@
    ],
    "first_seen": "2026-12-26T09:44:50-08:00",
    "last_seen": "2026-12-26T09:44:50-08:00"
-  },
-  {
-   "id": "76fc98fb32a6",
-   "title": "Hypno Toads with VURV",
-   "date": "2027-01-11",
-   "time": "20:00",
-   "end_date": null,
-   "venue": "Casbah",
-   "where": "Casbah, San Diego, CA",
-   "url": null,
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "5efa2c4bae3a",
@@ -1633,7 +1569,7 @@
    "text": "Music World World Music World World Music World World",
    "hint": [],
    "first_seen": "2026-12-24T10:56:58-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "8bf8578511d1",
@@ -1651,7 +1587,7 @@
    "text": "Music Folk Alternative Folk",
    "hint": [],
    "first_seen": "2026-12-25T10:50:51-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "f5b95af8d8bd",
@@ -1709,7 +1645,7 @@
    "text": "Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "2acc78e9abb5",
@@ -1749,7 +1685,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "8c99a90cd53f",
@@ -1790,7 +1726,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "382f1244f770",
@@ -1869,7 +1805,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-27T10:07:55-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "56cf3fc0a4a3",
@@ -1889,7 +1825,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-27T10:07:55-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "10be638b2432",
@@ -1907,7 +1843,7 @@
    "text": "Music Dance/Electronic Amapiano",
    "hint": [],
    "first_seen": "2026-12-27T10:07:55-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "29539bbe2627",
@@ -1947,43 +1883,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-28T14:43:14-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
-  },
-  {
-   "id": "a5abb66b4209",
-   "title": "Pepper",
-   "date": "2027-01-17",
-   "time": "20:00",
-   "end_date": null,
-   "venue": "Belly Up Tavern",
-   "where": "Belly Up Tavern, Solana Beach, CA",
-   "url": null,
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-07T18:18:14-08:00"
-  },
-  {
-   "id": "40126d794331",
-   "title": "Teenage Bottlerocket, Brendan Kelly, Sorry Baby",
-   "date": "2027-01-17",
-   "time": "20:00",
-   "end_date": null,
-   "venue": "Casbah",
-   "where": "Casbah, San Diego, CA",
-   "url": null,
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-07T18:18:14-08:00"
+   "last_seen": "2026-12-29T12:09:50-08:00"
   },
   {
    "id": "62c3871b6bbf",
@@ -2002,24 +1902,6 @@
    "hint": [],
    "first_seen": "2026-12-28T14:43:14-08:00",
    "last_seen": "2026-12-28T14:43:14-08:00"
-  },
-  {
-   "id": "ac90c3239a14",
-   "title": "Dogs",
-   "date": "2027-01-17",
-   "time": null,
-   "end_date": null,
-   "venue": "Belly Up Tavern",
-   "where": "Belly Up Tavern, Solana Beach, CA",
-   "url": "https://eventseeker.com/solana-beach/555203226-dogs?page=1",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "8eb242b0e2e0",
@@ -2103,24 +1985,6 @@
    ],
    "first_seen": "2026-12-26T09:44:50-08:00",
    "last_seen": "2026-12-26T09:44:50-08:00"
-  },
-  {
-   "id": "b043f47d92c9",
-   "title": "The Drowns",
-   "date": "2027-01-21",
-   "time": "19:00",
-   "end_date": null,
-   "venue": "Soda Bar",
-   "where": "Soda Bar, San Diego, CA",
-   "url": null,
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-07T18:18:14-08:00"
   },
   {
    "id": "41ec0eae90fc",
