@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T12:09:50-08:00",
- "checked": "2026-12-29T12:09:50-08:00",
+ "updated": "2026-12-30T11:43:40-08:00",
+ "checked": "2026-12-30T11:43:40-08:00",
  "timezone": "America/Los_Angeles",
  "categories": [
   "Family & kids",
@@ -21,14 +21,14 @@
  "status": {
   "google": {
    "ok": true,
-   "category": "Makers & knives + Tech meetups",
+   "category": "Family & kids + Local sports",
    "searches_used": 3,
-   "found": 18,
-   "searches_left_before": 220
+   "found": 19,
+   "searches_left_before": 217
   },
   "ticketmaster": {
    "ok": true,
-   "found": 43,
+   "found": 38,
    "dropped_no_interest": 101
   },
   "padres": {
@@ -55,88 +55,6 @@
   }
  },
  "events": [
-  {
-   "id": "c2e0b4927c33",
-   "title": "How the Grinch Stole Christmas",
-   "date": "2026-12-29",
-   "time": "17:00",
-   "end_date": null,
-   "venue": "Old Globe Theatre",
-   "where": "Old Globe Theatre, San Diego",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAZe4",
-   "tags": [
-    "Balboa Park",
-    "Arts & museums"
-   ],
-   "source": "Ticketmaster",
-   "text": "Arts & Theatre",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
-  },
-  {
-   "id": "2c4173b76f3d",
-   "title": "Trivia Tuesday",
-   "date": "2026-12-29",
-   "time": "18:30",
-   "end_date": null,
-   "venue": "TapRoom Beer Company",
-   "where": "TapRoom Beer Company, San Diego, CA",
-   "url": "https://www.facebook.com/events/taproom-beer-company-el-cajon-boulevard-san-diego-ca-usa-2000-el-cajon-boulevard/trivia-tuesday-at-taproom/29726495740302290/",
-   "tags": [
-    "Food & beer",
-    "Trivia"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Food & beer"
-   ],
-   "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-26T09:44:50-08:00"
-  },
-  {
-   "id": "a5a8164e2e1a",
-   "title": "Elf the Musical (Touring)",
-   "date": "2026-12-29",
-   "time": "19:00",
-   "end_date": null,
-   "venue": "San Diego Civic Theatre",
-   "where": "San Diego Civic Theatre, San Diego",
-   "url": "https://www.ticketmaster.com/elf-the-musical-touring-san-diego-california-12-29-2026/event/0A0064DE7B123C3D",
-   "tags": [
-    "Arts & museums"
-   ],
-   "source": "Ticketmaster",
-   "text": "Arts & Theatre Theatre Musical",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
-  },
-  {
-   "id": "b34ee44253a4",
-   "title": "The Jinkx & DeLa Holiday Show",
-   "date": "2026-12-29",
-   "time": "19:00",
-   "end_date": null,
-   "venue": "Balboa Theatre",
-   "where": "Balboa Theatre, San Diego",
-   "url": "https://www.ticketmaster.com/the-jinkx-dela-holiday-show-san-diego-california-12-29-2026/event/0A0064DBD6C4B032",
-   "tags": [
-    "Arts & museums"
-   ],
-   "source": "Ticketmaster",
-   "text": "Arts & Theatre Performance Art Performance Art",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
-  },
   {
    "id": "8286671290f9",
    "title": "Tech Coffee Meetup",
@@ -234,7 +152,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "4fcc23018284",
@@ -273,7 +191,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-25T10:50:51-08:00",
-   "last_seen": "2026-12-25T10:50:51-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "4d096ec2f480",
@@ -335,7 +253,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "105627e2ddf6",
@@ -353,7 +271,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-09T19:20:36-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "dcd80731fb14",
@@ -389,7 +307,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "6e36a92b05e5",
@@ -410,7 +328,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-10T21:58:36-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "08b392f26e12",
@@ -448,7 +366,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-10T21:58:36-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "480b8645df21",
@@ -458,7 +376,7 @@
    "end_date": null,
    "venue": "Hideaway Pacific Beach",
    "where": "Hideaway Pacific Beach, San Diego, CA",
-   "url": "https://sdtechscene.org/calendar/category/startups-founders/day/2026-12-31/",
+   "url": "https://6amcity.com/ca/san-diego/events/margaritas-and-mingle-founders-and-entrepreneurs-networking-event-f0908fb3",
    "tags": [
     "Around town"
    ],
@@ -466,7 +384,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-24T10:56:58-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "09d17c61955e",
@@ -494,7 +412,7 @@
    "end_date": null,
    "venue": "Mic Drop Comedy",
    "where": "Mic Drop Comedy, San Diego, CA",
-   "url": "https://www.micdropcomedysandiego.com/shows/383338",
+   "url": "https://www.facebook.com/events/mic-drop-comedy-san-diego/san-diego-december-31st-7pm-945pm/1538175094263488/",
    "tags": [
     "Around town"
    ],
@@ -502,7 +420,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-25T10:50:51-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "b126401a8075",
@@ -520,7 +438,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-25T10:50:51-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "68c841d649f8",
@@ -538,7 +456,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-23T11:08:46-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "efbb29a63fd1",
@@ -574,7 +492,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-25T10:50:51-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "830032291bde",
@@ -592,7 +510,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "bfce4744f661",
@@ -706,7 +624,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "fe04e695774c",
@@ -726,7 +644,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-11T21:58:09-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "51878ff8891f",
@@ -899,7 +817,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "2e2dd7a877c6",
@@ -937,7 +855,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "18f35eb4b2de",
@@ -947,7 +865,7 @@
    "end_date": null,
    "venue": "Sevilla Nightclub of San Diego",
    "where": "Sevilla Nightclub of San Diego, San Diego, CA",
-   "url": null,
+   "url": "https://www.facebook.com/events/sevilla-nightclub-of-san-diego-353-fifth-avenue-san-diego-ca-92101-us/san-diego-latin-nights-fridays-saturdays-at-sevilla-nightclub/1644722823785039/",
    "tags": [
     "Around town"
    ],
@@ -955,7 +873,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-27T10:07:55-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "e082122929f9",
@@ -973,7 +891,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-28T14:43:14-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "888b81256fdf",
@@ -991,7 +909,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-21T13:10:02-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "ac6b76fe600a",
@@ -1031,7 +949,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-13T19:51:49-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "aa198aeef958",
@@ -1148,7 +1066,7 @@
    "text": "Music Alternative Indie Rock Music Reggae Reggae Music Alternative Alternative",
    "hint": [],
    "first_seen": "2026-12-22T11:27:56-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "48f3edf0c615",
@@ -1166,7 +1084,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-29T12:09:50-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "1f79937deee2",
@@ -1204,7 +1122,7 @@
    "text": "Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-12-19T09:11:40-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "5b30d7176bb3",
@@ -1224,7 +1142,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-19T09:11:40-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "6c5a0c775057",
@@ -1242,7 +1160,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-19T09:11:40-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "82a6427191e9",
@@ -1260,7 +1178,7 @@
    "text": "Music Alternative British Ska Music Alternative Alternative Rock",
    "hint": [],
    "first_seen": "2026-12-19T09:11:40-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "948a5f3f6946",
@@ -1300,7 +1218,7 @@
     "Food & beer"
    ],
    "first_seen": "2026-11-26T13:43:36-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "3202badff7a7",
@@ -1340,7 +1258,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "a823e4142198",
@@ -1358,7 +1276,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "972b26dfd292",
@@ -1376,7 +1294,7 @@
    "text": "Music Alternative British Ska Music Reggae Reggae",
    "hint": [],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "335e07977082",
@@ -1412,7 +1330,7 @@
    "text": "Music Rock Punk",
    "hint": [],
    "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "f35161caaf7f",
@@ -1431,7 +1349,7 @@
    "text": "Music Alternative Alternative Rock Music Rock Adult Contemporary Music Hip-Hop/Rap Hip-Hop/Rap Music Dance/Electronic World Dance",
    "hint": [],
    "first_seen": "2026-12-21T13:10:02-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "a50959abaafa",
@@ -1569,7 +1487,7 @@
    "text": "Music World World Music World World Music World World",
    "hint": [],
    "first_seen": "2026-12-24T10:56:58-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "8bf8578511d1",
@@ -1587,7 +1505,7 @@
    "text": "Music Folk Alternative Folk",
    "hint": [],
    "first_seen": "2026-12-25T10:50:51-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "f5b95af8d8bd",
@@ -1645,7 +1563,7 @@
    "text": "Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "2acc78e9abb5",
@@ -1685,7 +1603,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "8c99a90cd53f",
@@ -1726,7 +1644,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "382f1244f770",
@@ -1805,7 +1723,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-27T10:07:55-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "56cf3fc0a4a3",
@@ -1825,7 +1743,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-27T10:07:55-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "10be638b2432",
@@ -1843,7 +1761,7 @@
    "text": "Music Dance/Electronic Amapiano",
    "hint": [],
    "first_seen": "2026-12-27T10:07:55-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "29539bbe2627",
@@ -1883,7 +1801,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-28T14:43:14-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "62c3871b6bbf",
@@ -1924,6 +1842,26 @@
    ],
    "first_seen": "2026-12-17T09:57:38-08:00",
    "last_seen": "2026-12-26T09:44:50-08:00"
+  },
+  {
+   "id": "e30de89a5966",
+   "title": "Jeff Arcuri: The Road Trip Tour",
+   "date": "2027-01-19",
+   "time": "19:30",
+   "end_date": null,
+   "venue": "The Magnolia",
+   "where": "The Magnolia, El Cajon",
+   "url": "https://www.ticketmaster.com/jeff-arcuri-the-road-trip-tour-el-cajon-california-01-19-2027/event/0B0064D1D8E64F13",
+   "tags": [
+    "Arts & museums"
+   ],
+   "source": "Ticketmaster",
+   "text": "Arts & Theatre Comedy Comedy",
+   "hint": [
+    "Arts & museums"
+   ],
+   "first_seen": "2026-12-30T11:43:40-08:00",
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "8b29f03da020",
@@ -2064,7 +2002,7 @@
     "Local sports"
    ],
    "first_seen": "2026-12-24T10:56:58-08:00",
-   "last_seen": "2026-12-24T10:56:58-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "867e13ec90d2",
@@ -2084,7 +2022,7 @@
     "Local sports"
    ],
    "first_seen": "2026-12-24T10:56:58-08:00",
-   "last_seen": "2026-12-24T10:56:58-08:00"
+   "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
    "id": "424d10b6429c",
