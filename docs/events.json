@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T11:58:56-08:00",
- "checked": "2026-12-31T11:58:56-08:00",
+ "updated": "2027-01-01T12:04:19-08:00",
+ "checked": "2027-01-01T12:04:19-08:00",
  "timezone": "America/Los_Angeles",
  "categories": [
   "Family & kids",
@@ -21,15 +21,15 @@
  "status": {
   "google": {
    "ok": true,
-   "category": "Car shows + Live music",
+   "category": "Food & beer + Trivia",
    "searches_used": 3,
-   "found": 37,
-   "searches_left_before": 214
+   "found": 27,
+   "searches_left_before": 211
   },
   "ticketmaster": {
    "ok": true,
-   "found": 34,
-   "dropped_no_interest": 101
+   "found": 33,
+   "dropped_no_interest": 94
   },
   "padres": {
    "ok": true,
@@ -51,267 +51,10 @@
   },
   "picks": {
    "ok": false,
-   "error": "OpenRouter: meta/muse-ember-1.1:free: HTTP 404 no free endpoint (check openrouter.ai > Settings > Privacy) {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: meta/muse-ember-1.1\",\"code\":404},\"user_id\":\" / google/gemma-4-31b-it:free: HTTP 400 {\"error\":{\"message\":\"Provider returned error\",\"code\":400,\"metadata\":{\"raw\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 400,\\n    \\\"message\\\": \\\"API key not valid. Please"
+   "error": "OpenRouter: meta/muse-ember-1.1:free: HTTP 404 no free endpoint (check openrouter.ai > Settings > Privacy) {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: meta/muse-ember-1.1\",\"code\":404},\"user_id\":\" / google/gemma-4-31b-it:free: HTTP 401 {\"error\":{\"message\":\"Provider returned error\",\"code\":401,\"metadata\":{\"raw\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 401,\\n    \\\"message\\\": \\\"The bound service account"
   }
  },
  "events": [
-  {
-   "id": "b2e2b00e9914",
-   "title": "San Diego Tango Festival #16",
-   "date": "2026-12-31",
-   "time": "11:00",
-   "end_date": null,
-   "venue": "San Diego Tango Festival",
-   "where": "San Diego Tango Festival, San Diego, CA",
-   "url": "https://www.facebook.com/events/san-diego-tango-festival/san-diego-tango-festival-16/1247191527580695/",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-30T11:43:40-08:00"
-  },
-  {
-   "id": "6e36a92b05e5",
-   "title": "How the Grinch Stole Christmas (Touring)",
-   "date": "2026-12-31",
-   "time": "14:00",
-   "end_date": null,
-   "venue": "Old Globe Theatre",
-   "where": "Old Globe Theatre, San Diego",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvSG7",
-   "tags": [
-    "Balboa Park",
-    "Arts & museums"
-   ],
-   "source": "Ticketmaster",
-   "text": "Arts & Theatre Theatre Musical",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-12-10T21:58:36-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
-  },
-  {
-   "id": "08b392f26e12",
-   "title": "San Diego Toreros Women's Basketball vs. St. Marys Gaels",
-   "date": "2026-12-31",
-   "time": "14:00",
-   "end_date": null,
-   "venue": "Jenny Craig Pavilion at University of San Diego",
-   "where": "Jenny Craig Pavilion at University of San Diego, San Diego, CA",
-   "url": "https://www.stubhub.com/E-162880320?pcid=PSUSAEVECONALLEF426C5CF9E&ps_p=8&ps_placement=eventfeed&ps=vn-36779%7Cev-162880320%7Ccy-6206&ps_ev=162880320&efp=29.37&efl=15403032330&eft=1798546466",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-29T12:09:50-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
-  },
-  {
-   "id": "0fef778dc2ac",
-   "title": "Elf the Musical (Touring)",
-   "date": "2026-12-31",
-   "time": "17:00",
-   "end_date": null,
-   "venue": "San Diego Civic Theatre",
-   "where": "San Diego Civic Theatre, San Diego",
-   "url": "https://www.ticketmaster.com/elf-the-musical-touring-san-diego-california-12-31-2026/event/0A0064DE7B1D3C46",
-   "tags": [
-    "Arts & museums"
-   ],
-   "source": "Ticketmaster",
-   "text": "Arts & Theatre Theatre Musical",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-12-10T21:58:36-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
-  },
-  {
-   "id": "480b8645df21",
-   "title": "Margaritas & Mingle Founders & Entrepreneurs Networking Event",
-   "date": "2026-12-31",
-   "time": "17:00",
-   "end_date": null,
-   "venue": "Hideaway Pacific Beach",
-   "where": "Hideaway Pacific Beach, San Diego, CA",
-   "url": "https://6amcity.com/ca/san-diego/events/margaritas-and-mingle-founders-and-entrepreneurs-networking-event-f0908fb3",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-24T10:56:58-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
-  },
-  {
-   "id": "b126401a8075",
-   "title": "Midnight Disco NYE",
-   "date": "2026-12-31",
-   "time": "17:00",
-   "end_date": null,
-   "venue": "Coasterra",
-   "where": "Coasterra, San Diego, CA",
-   "url": "https://www.bandsintown.com/e/109252192?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-25T10:50:51-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
-  },
-  {
-   "id": "09d17c61955e",
-   "title": "Sabor Thursdays",
-   "date": "2026-12-31",
-   "time": "19:00",
-   "end_date": null,
-   "venue": "Sevilla Nightclub of San Diego",
-   "where": "Sevilla Nightclub of San Diego, San Diego, CA",
-   "url": "https://app.discotech.me/events/36741034-sabor-thursdays-at-sevilla-nightclub",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-25T10:50:51-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
-  },
-  {
-   "id": "8bf278ca5ac9",
-   "title": "San Diego",
-   "date": "2026-12-31",
-   "time": "19:00",
-   "end_date": null,
-   "venue": "Mic Drop Comedy",
-   "where": "Mic Drop Comedy, San Diego, CA",
-   "url": "https://www.facebook.com/events/mic-drop-comedy-san-diego/san-diego-december-31st-7pm-945pm/1538175094263488/",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-25T10:50:51-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
-  },
-  {
-   "id": "68c841d649f8",
-   "title": "NYE Experience Crawl",
-   "date": "2026-12-31",
-   "time": "20:00",
-   "end_date": null,
-   "venue": "Good Night John Boy",
-   "where": "Good Night John Boy, San Diego, CA",
-   "url": "https://www.eventbrite.com/e/2007127252643?aff=ebdiglgoogleliveevents",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-23T11:08:46-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
-  },
-  {
-   "id": "efbb29a63fd1",
-   "title": "San Diego NYE Party",
-   "date": "2026-12-31",
-   "time": "20:00",
-   "end_date": null,
-   "venue": "SD Club Hop",
-   "where": "SD Club Hop, San Diego, CA",
-   "url": "https://easeassociation.com/events/?_evDiscoveryPath=/event/3910056-new-years-eve-san-diego-nye-bar-crawl-all-access-party-pass",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-17T09:57:38-08:00",
-   "last_seen": "2026-12-17T09:57:38-08:00"
-  },
-  {
-   "id": "5800c2a9b57d",
-   "title": "NYE Salsa & Bachata dancing event",
-   "date": "2026-12-31",
-   "time": "20:30",
-   "end_date": null,
-   "venue": "Handlery Hotel San Diego",
-   "where": "Handlery Hotel San Diego, San Diego, CA",
-   "url": "https://www.facebook.com/events/handlery-hotel-san-diego/nye-2027-salsa-bachata-dancing-event/1002876765510381/",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-25T10:50:51-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
-  },
-  {
-   "id": "830032291bde",
-   "title": "Firehouse Swing Dance",
-   "date": "2026-12-31",
-   "time": "21:00",
-   "end_date": null,
-   "venue": "Champion Ballroom Academy",
-   "where": "Champion Ballroom Academy, San Diego, CA",
-   "url": "https://www.facebook.com/TheFirehouseSwingDance/",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
-  },
-  {
-   "id": "bfce4744f661",
-   "title": "NYE Soirée",
-   "date": "2026-12-31",
-   "time": "21:00",
-   "end_date": null,
-   "venue": "Parq Nightclub",
-   "where": "Parq Nightclub, San Diego, CA",
-   "url": "https://www.instagram.com/reel7/reel/Dgy7NbCSfIw/",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-22T11:27:56-08:00",
-   "last_seen": "2026-12-25T10:50:51-08:00"
-  },
-  {
-   "id": "73a6c1ce38ab",
-   "title": "Tango Festival",
-   "date": "2026-12-31",
-   "time": null,
-   "end_date": null,
-   "venue": "Wyndham San Diego Bayside",
-   "where": "Wyndham San Diego Bayside, San Diego, CA",
-   "url": "https://www.sandiego.org/events-festivals/san-diego-tango-festival/c879fdc8d35111f1a7f2",
-   "tags": [
-    "Around town"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [],
-   "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
-  },
   {
    "id": "874c959567c7",
    "title": "1st Fridays Tech Coffee Meetup",
@@ -388,7 +131,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "fe04e695774c",
@@ -408,7 +151,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-11T21:58:09-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "51878ff8891f",
@@ -543,7 +286,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-27T10:07:55-08:00",
-   "last_seen": "2026-12-28T14:43:14-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "0ed6799fa73e",
@@ -602,7 +345,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "2e2dd7a877c6",
@@ -640,7 +383,28 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-12T20:40:59-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
+  },
+  {
+   "id": "a66296779e60",
+   "title": "Kensington Comedy Night",
+   "date": "2027-01-02",
+   "time": "19:30",
+   "end_date": null,
+   "venue": "Mission Brewing - Kensington",
+   "where": "Mission Brewing - Kensington, San Diego, CA",
+   "url": "https://www.eventbrite.com/e/1988357935109?aff=ebdiglgoogleliveevents",
+   "tags": [
+    "Food & beer",
+    "Arts & museums"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [
+    "Food & beer"
+   ],
+   "first_seen": "2027-01-01T12:04:19-08:00",
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "d6e565620554",
@@ -696,7 +460,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-27T10:07:55-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "e082122929f9",
@@ -714,7 +478,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-28T14:43:14-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "888b81256fdf",
@@ -732,7 +496,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-21T13:10:02-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "130802d387dc",
@@ -752,7 +516,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-13T19:51:49-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "aa198aeef958",
@@ -811,24 +575,25 @@
    "last_seen": "2026-12-17T09:57:38-08:00"
   },
   {
-   "id": "35cebb433a9f",
-   "title": "The Nutcracker — Educational Field Trip Shows",
+   "id": "cffeaf3efbf0",
+   "title": "Trivia Mondays + Industry Night + Case of the Mondays",
    "date": "2027-01-04",
    "time": null,
    "end_date": null,
-   "venue": "Poway Center for the Performing Arts",
-   "where": "Poway Center for the Performing Arts, Poway, CA",
-   "url": null,
+   "venue": "Mike Hess Brewing—Imperial Beach",
+   "where": "Mike Hess Brewing—Imperial Beach, Imperial Beach, CA",
+   "url": "https://www.mikehessbrewing.com/events/",
    "tags": [
-    "Arts & museums"
+    "Food & beer",
+    "Trivia"
    ],
    "source": "Google",
    "text": "",
    "hint": [
-    "Arts & museums"
+    "Food & beer"
    ],
-   "first_seen": "2026-12-04T12:59:24-08:00",
-   "last_seen": "2026-12-10T21:58:36-08:00"
+   "first_seen": "2027-01-01T12:04:19-08:00",
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "a8c84686395f",
@@ -869,6 +634,26 @@
    "last_seen": "2026-12-31T11:58:56-08:00"
   },
   {
+   "id": "900bc1b12629",
+   "title": "21+ Casual Chess & Board Games",
+   "date": "2027-01-06",
+   "time": "18:30",
+   "end_date": null,
+   "venue": "Groundswell Brew Tasting Room (Chula Vista)",
+   "where": "Groundswell Brew Tasting Room (Chula Vista), Chula Vista, CA",
+   "url": "https://www.eventbrite.com/e/2005976644142?aff=ebdiglgoogleliveevents",
+   "tags": [
+    "Food & beer"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [
+    "Food & beer"
+   ],
+   "first_seen": "2027-01-01T12:04:19-08:00",
+   "last_seen": "2027-01-01T12:04:19-08:00"
+  },
+  {
    "id": "d682051a217d",
    "title": "Monthly Social for Makers, Tinkerers & Creatives",
    "date": "2027-01-06",
@@ -905,7 +690,7 @@
    "text": "Music Alternative Indie Rock Music Reggae Reggae Music Alternative Alternative",
    "hint": [],
    "first_seen": "2026-12-22T11:27:56-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "48f3edf0c615",
@@ -923,7 +708,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-29T12:09:50-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "1f79937deee2",
@@ -961,7 +746,7 @@
    "text": "Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-12-19T09:11:40-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "5b30d7176bb3",
@@ -981,7 +766,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-19T09:11:40-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "6c5a0c775057",
@@ -999,7 +784,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-19T09:11:40-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "82a6427191e9",
@@ -1017,7 +802,7 @@
    "text": "Music Alternative British Ska Music Alternative Alternative Rock",
    "hint": [],
    "first_seen": "2026-12-19T09:11:40-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "948a5f3f6946",
@@ -1057,7 +842,7 @@
     "Food & beer"
    ],
    "first_seen": "2026-11-26T13:43:36-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "3202badff7a7",
@@ -1097,7 +882,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "a823e4142198",
@@ -1115,7 +900,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "972b26dfd292",
@@ -1133,7 +918,7 @@
    "text": "Music Alternative British Ska Music Reggae Reggae",
    "hint": [],
    "first_seen": "2026-12-20T09:24:33-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "335e07977082",
@@ -1151,7 +936,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-29T12:09:50-08:00",
-   "last_seen": "2026-12-29T12:09:50-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "4aff6e0c9e6e",
@@ -1169,7 +954,7 @@
    "text": "Music Rock Punk",
    "hint": [],
    "first_seen": "2026-12-07T18:18:14-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "f35161caaf7f",
@@ -1188,27 +973,7 @@
    "text": "Music Alternative Alternative Rock Music Rock Adult Contemporary Music Hip-Hop/Rap Hip-Hop/Rap Music Dance/Electronic World Dance",
    "hint": [],
    "first_seen": "2026-12-21T13:10:02-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
-  },
-  {
-   "id": "a50959abaafa",
-   "title": "Sunday Company",
-   "date": "2027-01-10",
-   "time": "19:30",
-   "end_date": null,
-   "venue": "National Comedy Theatre",
-   "where": "National Comedy Theatre, San Diego, CA",
-   "url": null,
-   "tags": [
-    "Arts & museums"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-12-10T21:58:36-08:00",
-   "last_seen": "2026-12-10T21:58:36-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "657408b63424",
@@ -1238,7 +1003,7 @@
    "end_date": null,
    "venue": "TapRoom Beer Company",
    "where": "TapRoom Beer Company, San Diego, CA",
-   "url": null,
+   "url": "https://www.yelp.com/events/san-diego-the-hoppy-dice-game-night-4",
    "tags": [
     "Food & beer"
    ],
@@ -1248,7 +1013,7 @@
     "Food & beer"
    ],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-26T09:44:50-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "76fc98fb32a6",
@@ -1326,7 +1091,7 @@
    "text": "Music World World Music World World Music World World",
    "hint": [],
    "first_seen": "2026-12-24T10:56:58-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "53bad68c5859",
@@ -1380,7 +1145,7 @@
    "text": "Music Folk Alternative Folk",
    "hint": [],
    "first_seen": "2026-12-25T10:50:51-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "f5b95af8d8bd",
@@ -1410,7 +1175,7 @@
    "end_date": null,
    "venue": "Little Bird Brewing",
    "where": "Little Bird Brewing, San Diego, CA",
-   "url": null,
+   "url": "https://boozenbrains.com/",
    "tags": [
     "Food & beer"
    ],
@@ -1420,7 +1185,7 @@
     "Food & beer"
    ],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-26T09:44:50-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "9b84e10898dc",
@@ -1438,7 +1203,7 @@
    "text": "Music Rock Alternative Rock",
    "hint": [],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "2acc78e9abb5",
@@ -1478,28 +1243,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
-  },
-  {
-   "id": "8c99a90cd53f",
-   "title": "Museum As A Stage: Living Legacy",
-   "date": "2027-01-15",
-   "time": "19:00",
-   "end_date": null,
-   "venue": "The San Diego Museum of Art",
-   "where": "The San Diego Museum of Art, San Diego, CA",
-   "url": null,
-   "tags": [
-    "Balboa Park",
-    "Arts & museums"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-12-10T21:58:36-08:00",
-   "last_seen": "2026-12-10T21:58:36-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "763b52b8a04f",
@@ -1522,6 +1266,24 @@
    "last_seen": "2026-12-31T11:58:56-08:00"
   },
   {
+   "id": "1fa9dc754403",
+   "title": "8th Annual Massive Official Onesie Bar Crawl and Ball",
+   "date": "2027-01-15",
+   "time": "21:00",
+   "end_date": null,
+   "venue": "TORO",
+   "where": "TORO, San Diego, CA",
+   "url": "https://www.eventbrite.com/e/1981060549432?aff=ebdiglgoogleliveevents",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2027-01-01T12:04:19-08:00",
+   "last_seen": "2027-01-01T12:04:19-08:00"
+  },
+  {
    "id": "b49ee725a2d7",
    "title": "Tim Dillon",
    "date": "2027-01-15",
@@ -1539,7 +1301,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "382f1244f770",
@@ -1618,7 +1380,7 @@
    "text": "Sports Hockey Minor League",
    "hint": [],
    "first_seen": "2026-12-27T10:07:55-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "56cf3fc0a4a3",
@@ -1638,7 +1400,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-27T10:07:55-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "10be638b2432",
@@ -1656,27 +1418,7 @@
    "text": "Music Dance/Electronic Amapiano",
    "hint": [],
    "first_seen": "2026-12-27T10:07:55-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
-  },
-  {
-   "id": "29539bbe2627",
-   "title": "Ballet of Lights: Sleeping Beauty",
-   "date": "2027-01-16",
-   "time": null,
-   "end_date": null,
-   "venue": "Joan B. Kroc Theatre",
-   "where": "Joan B. Kroc Theatre, San Diego, CA",
-   "url": null,
-   "tags": [
-    "Arts & museums"
-   ],
-   "source": "Google",
-   "text": "",
-   "hint": [
-    "Arts & museums"
-   ],
-   "first_seen": "2026-12-10T21:58:36-08:00",
-   "last_seen": "2026-12-10T21:58:36-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "9d06916fa41c",
@@ -1718,7 +1460,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-28T14:43:14-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "830b755e0eba",
@@ -1754,7 +1496,7 @@
    "text": "",
    "hint": [],
    "first_seen": "2026-12-28T14:43:14-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "ac90c3239a14",
@@ -1773,6 +1515,26 @@
    "hint": [],
    "first_seen": "2026-12-31T11:58:56-08:00",
    "last_seen": "2026-12-31T11:58:56-08:00"
+  },
+  {
+   "id": "09f6e39a8776",
+   "title": "Find Your Party",
+   "date": "2027-01-19",
+   "time": "18:00",
+   "end_date": null,
+   "venue": "AleSmith Brewing Company",
+   "where": "AleSmith Brewing Company, San Diego, CA",
+   "url": null,
+   "tags": [
+    "Food & beer"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [
+    "Food & beer"
+   ],
+   "first_seen": "2027-01-01T12:04:19-08:00",
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "8eb242b0e2e0",
@@ -1814,7 +1576,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-30T11:43:40-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "178b37fffb5e",
@@ -1852,7 +1614,7 @@
     "Food & beer"
    ],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-26T09:44:50-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "a624cb5fab76",
@@ -1882,7 +1644,7 @@
    "end_date": null,
    "venue": "Novo Brazil Brewing - Lane Ave",
    "where": "Novo Brazil Brewing - Lane Ave, Chula Vista, CA",
-   "url": null,
+   "url": "https://www.facebook.com/events/901-lane-ave-chula-vista-ca-91914/trivia-nights-at-novo-lane-ave/1431805549067633/",
    "tags": [
     "Food & beer",
     "Trivia"
@@ -1893,7 +1655,7 @@
     "Food & beer"
    ],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-26T09:44:50-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "676423c9bdf4",
@@ -1911,7 +1673,7 @@
    "text": "Music Alternative Alternative Music Rock Alternative Rock Music Alternative Alternative",
    "hint": [],
    "first_seen": "2026-12-31T11:58:56-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "ce4058a3a083",
@@ -1931,7 +1693,7 @@
     "Arts & museums"
    ],
    "first_seen": "2026-12-31T11:58:56-08:00",
-   "last_seen": "2026-12-31T11:58:56-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "11c535a00ba1",
@@ -1952,6 +1714,44 @@
    "last_seen": "2026-12-31T11:58:56-08:00"
   },
   {
+   "id": "8dc254d10e5d",
+   "title": "Jeff Arcuri: The Road Trip Tour",
+   "date": "2027-01-21",
+   "time": "19:30",
+   "end_date": null,
+   "venue": "The Magnolia",
+   "where": "The Magnolia, El Cajon",
+   "url": "https://www.ticketmaster.com/jeff-arcuri-the-road-trip-tour-el-cajon-california-01-21-2027/event/0B0064D1D8F04F18",
+   "tags": [
+    "Arts & museums"
+   ],
+   "source": "Ticketmaster",
+   "text": "Arts & Theatre Comedy Comedy",
+   "hint": [
+    "Arts & museums"
+   ],
+   "first_seen": "2027-01-01T12:04:19-08:00",
+   "last_seen": "2027-01-01T12:04:19-08:00"
+  },
+  {
+   "id": "2dcd87f94303",
+   "title": "Dogs In A Pile, Three Legged Dog",
+   "date": "2027-01-21",
+   "time": "20:00",
+   "end_date": null,
+   "venue": "Belly Up",
+   "where": "Belly Up, Solana Beach",
+   "url": "https://www.ticketweb.com/event/dogs-in-a-pile-three-belly-up-tickets/14367574",
+   "tags": [
+    "Live music"
+   ],
+   "source": "Ticketmaster",
+   "text": "Music Rock Rock Music Alternative Alternative",
+   "hint": [],
+   "first_seen": "2027-01-01T12:04:19-08:00",
+   "last_seen": "2027-01-01T12:04:19-08:00"
+  },
+  {
    "id": "41ec0eae90fc",
    "title": "Papas Pacific Island BBQ",
    "date": "2027-01-22",
@@ -1959,7 +1759,7 @@
    "end_date": null,
    "venue": "Duck Foot Brewing",
    "where": "Duck Foot Brewing, San Diego, CA",
-   "url": null,
+   "url": "https://duckfootbeer.com/event/2027-01-22/",
    "tags": [
     "Food & beer"
    ],
@@ -1969,7 +1769,7 @@
     "Food & beer"
    ],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-26T09:44:50-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "26b9ea1be8c4",
@@ -2068,6 +1868,24 @@
    "last_seen": "2026-12-30T11:43:40-08:00"
   },
   {
+   "id": "f4aa690dfaf9",
+   "title": "Business Speed Networking Live",
+   "date": "2027-01-27",
+   "time": "17:00",
+   "end_date": null,
+   "venue": "Gaslamp Quarter",
+   "where": "Gaslamp Quarter, San Diego, CA",
+   "url": "https://www.eventbrite.com/e/2003918720838?aff=ebdiglgoogleliveevents",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2027-01-01T12:04:19-08:00",
+   "last_seen": "2027-01-01T12:04:19-08:00"
+  },
+  {
    "id": "8255daa2e1b6",
    "title": "\"Coffee, Networking & Success: Entrepreneurs and Investors Unite\"",
    "date": "2027-01-28",
@@ -2124,6 +1942,24 @@
    "last_seen": "2026-12-31T11:58:56-08:00"
   },
   {
+   "id": "aca7a7a53e7c",
+   "title": "Indigenous Ocean Day",
+   "date": "2027-01-31",
+   "time": "09:00",
+   "end_date": null,
+   "venue": "Birch Aquarium",
+   "where": "Birch Aquarium, San Diego, CA",
+   "url": "https://aquarium.ucsd.edu/events/indigenous-ocean-day",
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2027-01-01T12:04:19-08:00",
+   "last_seen": "2027-01-01T12:04:19-08:00"
+  },
+  {
    "id": "424d10b6429c",
    "title": "BizBaz Mini Convention",
    "date": "2027-01-31",
@@ -2131,7 +1967,7 @@
    "end_date": null,
    "venue": "AleSmith Brewing Company",
    "where": "AleSmith Brewing Company, San Diego, CA",
-   "url": null,
+   "url": "https://www.eventbrite.com/e/2005675356984?aff=ebdiglgoogleliveevents",
    "tags": [
     "Food & beer"
    ],
@@ -2141,7 +1977,7 @@
     "Food & beer"
    ],
    "first_seen": "2026-12-26T09:44:50-08:00",
-   "last_seen": "2026-12-26T09:44:50-08:00"
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "0f3117cc327d",
@@ -2164,6 +2000,24 @@
    "last_seen": "2026-12-23T11:08:46-08:00"
   },
   {
+   "id": "da0195a96bfa",
+   "title": "Saturday 2/6 at 1pm",
+   "date": "2027-02-06",
+   "time": "13:00",
+   "end_date": null,
+   "venue": "Art Scene West",
+   "where": "Art Scene West, San Diego, CA",
+   "url": null,
+   "tags": [
+    "Around town"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [],
+   "first_seen": "2027-01-01T12:04:19-08:00",
+   "last_seen": "2027-01-01T12:04:19-08:00"
+  },
+  {
    "id": "54ff8690dce6",
    "title": "Death Valley Girls, Julez and the Rollerz, The Dimes",
    "date": "2027-02-06",
@@ -2180,6 +2034,47 @@
    "hint": [],
    "first_seen": "2026-12-31T11:58:56-08:00",
    "last_seen": "2026-12-31T11:58:56-08:00"
+  },
+  {
+   "id": "98f37a5393bb",
+   "title": "Merchant Maker's...",
+   "date": "2027-02-09",
+   "time": "17:00",
+   "end_date": null,
+   "venue": "McGregor's Bar and Grill",
+   "where": "McGregor's Bar and Grill, San Diego, CA",
+   "url": "https://www.bandsintown.com/e/109195481?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event",
+   "tags": [
+    "Food & beer",
+    "Makers & knives"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [
+    "Food & beer"
+   ],
+   "first_seen": "2027-01-01T12:04:19-08:00",
+   "last_seen": "2027-01-01T12:04:19-08:00"
+  },
+  {
+   "id": "bc1d83ae75a8",
+   "title": "SD Networking Events Business Networking Mixer",
+   "date": "2027-02-11",
+   "time": "17:00",
+   "end_date": null,
+   "venue": "Villains Brewing Company",
+   "where": "Villains Brewing Company, San Diego, CA",
+   "url": "https://www.eventbrite.com/e/2004487224247?aff=ebdiglgoogleliveevents",
+   "tags": [
+    "Food & beer"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [
+    "Food & beer"
+   ],
+   "first_seen": "2027-01-01T12:04:19-08:00",
+   "last_seen": "2027-01-01T12:04:19-08:00"
   },
   {
    "id": "2e1f510a4457",
@@ -2238,6 +2133,26 @@
    ],
    "first_seen": "2026-12-31T11:58:56-08:00",
    "last_seen": "2026-12-31T11:58:56-08:00"
+  },
+  {
+   "id": "3d6aae98065b",
+   "title": "Booze n Brains",
+   "date": "2027-02-14",
+   "time": "11:00",
+   "end_date": null,
+   "venue": "Little Bird Brewing",
+   "where": "Little Bird Brewing, San Diego, CA",
+   "url": null,
+   "tags": [
+    "Food & beer"
+   ],
+   "source": "Google",
+   "text": "",
+   "hint": [
+    "Food & beer"
+   ],
+   "first_seen": "2027-01-01T12:04:19-08:00",
+   "last_seen": "2027-01-01T12:04:19-08:00"
   }
  ]
 }
